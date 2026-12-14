@@ -1,0 +1,473 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>DontBlock</WindowOpeningMode>
+	<Group>Vertical</Group>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ОК" id="26">
+				<Type>CommandBarButton</Type>
+				<DefaultButton>true</DefaultButton>
+				<SkipOnInput>false</SkipOnInput>
+				<CommandName>0</CommandName>
+				<ButtonImportance>Main</ButtonImportance>
+				<ExtendedTooltip name="ОКExtendedTooltip" id="56"/>
+			</Button>
+			<Button name="ВидыЦенВидыЦенВыбратьВсе" id="36">
+				<Type>CommandBarButton</Type>
+				<SkipOnInput>false</SkipOnInput>
+				<CommandName>0</CommandName>
+				<ExtendedTooltip name="ВидыЦенВидыЦенВыбратьВсеExtendedTooltip" id="57"/>
+			</Button>
+			<Button name="ВидыЦенВидыЦенИсключитьВсе" id="37">
+				<Type>CommandBarButton</Type>
+				<SkipOnInput>false</SkipOnInput>
+				<CommandName>0</CommandName>
+				<ExtendedTooltip name="ВидыЦенВидыЦенИсключитьВсеExtendedTooltip" id="58"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<ChildItems>
+		<Table name="ВидыЦен" id="27">
+			<Representation>List</Representation>
+			<SkipOnInput>false</SkipOnInput>
+			<ChangeRowSet>false</ChangeRowSet>
+			<ChangeRowOrder>false</ChangeRowOrder>
+			<RowSelectionMode>Cell</RowSelectionMode>
+			<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Виды цен</v8:content>
+				</v8:item>
+			</Title>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ВидыЦенКонтекстноеМеню" id="28"/>
+			<AutoCommandBar name="ВидыЦенКоманднаяПанель" id="29">
+				<Autofill>false</Autofill>
+			</AutoCommandBar>
+			<ExtendedTooltip name="ВидыЦенExtendedTooltip" id="59"/>
+			<SearchStringAddition name="ВидыЦенСтрокаПоиска" id="72">
+				<AdditionSource>
+					<Item>ВидыЦен</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ВидыЦенСтрокаПоискаКонтекстноеМеню" id="73"/>
+				<ExtendedTooltip name="ВидыЦенСтрокаПоискаРасширеннаяПодсказка" id="74"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ВидыЦенСостояниеПросмотра" id="75">
+				<AdditionSource>
+					<Item>ВидыЦен</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<HorizontalLocation>Left</HorizontalLocation>
+				<ContextMenu name="ВидыЦенСостояниеПросмотраКонтекстноеМеню" id="76"/>
+				<ExtendedTooltip name="ВидыЦенСостояниеПросмотраРасширеннаяПодсказка" id="77"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ВидыЦенУправлениеПоиском" id="78">
+				<AdditionSource>
+					<Item>ВидыЦен</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ВидыЦенУправлениеПоискомКонтекстноеМеню" id="79"/>
+				<ExtendedTooltip name="ВидыЦенУправлениеПоискомРасширеннаяПодсказка" id="80"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<CheckBoxField name="ВидыЦенПересчитать" id="34">
+					<TitleLocation>None</TitleLocation>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
+					<ContextMenu name="ВидыЦенПересчитатьКонтекстноеМеню" id="35"/>
+					<ExtendedTooltip name="ВидыЦенПересчитатьExtendedTooltip" id="60"/>
+				</CheckBoxField>
+				<InputField name="ВидыЦенСсылка" id="30">
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
+					<ContextMenu name="ВидыЦенСсылкаКонтекстноеМеню" id="31"/>
+					<ExtendedTooltip name="ВидыЦенСсылкаExtendedTooltip" id="61"/>
+				</InputField>
+				<PictureField name="ВидыЦенИндексКартинки" id="54">
+					<TitleLocation>None</TitleLocation>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
+					<ValuesPicture>
+						<xr:Ref>CommonPicture.СпособыЗаданияЦен</xr:Ref>
+						<xr:LoadTransparent>false</xr:LoadTransparent>
+					</ValuesPicture>
+					<FileDragMode>AsFile</FileDragMode>
+					<ContextMenu name="ВидыЦенИндексКартинкиКонтекстноеМеню" id="55"/>
+					<ExtendedTooltip name="ВидыЦенИндексКартинкиExtendedTooltip" id="62"/>
+				</PictureField>
+				<InputField name="ВидыЦенСпособЗаданияЦены" id="32">
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
+					<ContextMenu name="ВидыЦенСпособЗаданияЦеныКонтекстноеМеню" id="33"/>
+					<ExtendedTooltip name="ВидыЦенСпособЗаданияЦеныExtendedTooltip" id="63"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<UsualGroup name="ГруппаПараметрыПересчетаСтарыхЦен" id="44">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Параметры пересчета старых цен</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаПараметрыПересчетаСтарыхЦенExtendedTooltip" id="64"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаПараметрыЗагрузкиСтарыхЦен" id="51">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Параметры загрузки старых цен</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Horizontal</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаПараметрыЗагрузкиСтарыхЦенExtendedTooltip" id="65"/>
+					<ChildItems>
+						<InputField name="ДатаСтарыхЦен" id="45">
+							<ContextMenu name="ДатаСтарыхЦенКонтекстноеМеню" id="46"/>
+							<ExtendedTooltip name="ДатаСтарыхЦенExtendedTooltip" id="66"/>
+						</InputField>
+						<InputField name="ПроцентИзмененияЦены" id="47">
+							<ContextMenu name="ПроцентИзмененияЦеныКонтекстноеМеню" id="48"/>
+							<ExtendedTooltip name="ПроцентИзмененияЦеныExtendedTooltip" id="67"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<CheckBoxField name="ПрименятьОкругление" id="49">
+					<TitleLocation>Right</TitleLocation>
+					<ContextMenu name="ПрименятьОкруглениеКонтекстноеМеню" id="50"/>
+					<ExtendedTooltip name="ПрименятьОкруглениеExtendedTooltip" id="68"/>
+				</CheckBoxField>
+			</ChildItems>
+		</UsualGroup>
+		<RadioButtonField name="ТолькоВыделенныеСтроки" id="42">
+			<RadioButtonType>Auto</RadioButtonType>
+			<ChoiceList>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Все</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:decimal">0</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Только выделенные</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:decimal">1</Value>
+					</xr:Value>
+				</xr:Item>
+			</ChoiceList>
+			<ContextMenu name="ТолькоВыделенныеСтрокиКонтекстноеМеню" id="43"/>
+			<ExtendedTooltip name="ТолькоВыделенныеСтрокиExtendedTooltip" id="69"/>
+		</RadioButtonField>
+		<RadioButtonField name="ТолькоНезаполненные" id="40">
+			<RadioButtonType>Auto</RadioButtonType>
+			<ChoiceList>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Все</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:decimal">0</Value>
+					</xr:Value>
+				</xr:Item>
+				<xr:Item>
+					<xr:Presentation/>
+					<xr:CheckState>0</xr:CheckState>
+					<xr:Value xsi:type="FormChoiceListDesTimeValue">
+						<Presentation>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Только незаполненные</v8:content>
+							</v8:item>
+						</Presentation>
+						<Value xsi:type="xs:decimal">1</Value>
+					</xr:Value>
+				</xr:Item>
+			</ChoiceList>
+			<ContextMenu name="ТолькоНезаполненныеКонтекстноеМеню" id="41"/>
+			<ExtendedTooltip name="ТолькоНезаполненныеExtendedTooltip" id="70"/>
+		</RadioButtonField>
+		<LabelDecoration name="НадписьОкругление" id="52">
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<SkipOnInput>false</SkipOnInput>
+			<Title formatted="false">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Округление выполняется согласно правилам округления, заданным для вида цен</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="НадписьОкруглениеКонтекстноеМеню" id="53"/>
+			<ExtendedTooltip name="НадписьОкруглениеExtendedTooltip" id="71"/>
+		</LabelDecoration>
+	</ChildItems>
+	<Attributes/>
+	<BaseForm version="2.21">
+		<WindowOpeningMode>DontBlock</WindowOpeningMode>
+		<Group>Vertical</Group>
+		<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+			<ChildItems>
+				<Button name="ОК" id="26">
+					<Type>CommandBarButton</Type>
+					<DefaultButton>true</DefaultButton>
+					<SkipOnInput>false</SkipOnInput>
+					<CommandName>0</CommandName>
+					<ButtonImportance>Main</ButtonImportance>
+					<ExtendedTooltip name="ОКExtendedTooltip" id="56"/>
+				</Button>
+				<Button name="ВидыЦенВидыЦенВыбратьВсе" id="36">
+					<Type>CommandBarButton</Type>
+					<SkipOnInput>false</SkipOnInput>
+					<CommandName>0</CommandName>
+					<ExtendedTooltip name="ВидыЦенВидыЦенВыбратьВсеExtendedTooltip" id="57"/>
+				</Button>
+				<Button name="ВидыЦенВидыЦенИсключитьВсе" id="37">
+					<Type>CommandBarButton</Type>
+					<SkipOnInput>false</SkipOnInput>
+					<CommandName>0</CommandName>
+					<ExtendedTooltip name="ВидыЦенВидыЦенИсключитьВсеExtendedTooltip" id="58"/>
+				</Button>
+			</ChildItems>
+		</AutoCommandBar>
+		<ChildItems>
+			<Table name="ВидыЦен" id="27">
+				<Representation>List</Representation>
+				<SkipOnInput>false</SkipOnInput>
+				<ChangeRowSet>false</ChangeRowSet>
+				<ChangeRowOrder>false</ChangeRowOrder>
+				<RowSelectionMode>Cell</RowSelectionMode>
+				<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
+				<AutoInsertNewRow>true</AutoInsertNewRow>
+				<EnableStartDrag>true</EnableStartDrag>
+				<EnableDrag>true</EnableDrag>
+				<FileDragMode>AsFile</FileDragMode>
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Виды цен</v8:content>
+					</v8:item>
+				</Title>
+				<RowFilter xsi:nil="true"/>
+				<ContextMenu name="ВидыЦенКонтекстноеМеню" id="28"/>
+				<AutoCommandBar name="ВидыЦенКоманднаяПанель" id="29">
+					<Autofill>false</Autofill>
+				</AutoCommandBar>
+				<ExtendedTooltip name="ВидыЦенExtendedTooltip" id="59"/>
+				<SearchStringAddition name="ВидыЦенСтрокаПоиска" id="72">
+					<AdditionSource>
+						<Item>ВидыЦен</Item>
+						<Type>SearchStringRepresentation</Type>
+					</AdditionSource>
+					<ContextMenu name="ВидыЦенСтрокаПоискаКонтекстноеМеню" id="73"/>
+					<ExtendedTooltip name="ВидыЦенСтрокаПоискаРасширеннаяПодсказка" id="74"/>
+				</SearchStringAddition>
+				<ViewStatusAddition name="ВидыЦенСостояниеПросмотра" id="75">
+					<AdditionSource>
+						<Item>ВидыЦен</Item>
+						<Type>ViewStatusRepresentation</Type>
+					</AdditionSource>
+					<HorizontalLocation>Left</HorizontalLocation>
+					<ContextMenu name="ВидыЦенСостояниеПросмотраКонтекстноеМеню" id="76"/>
+					<ExtendedTooltip name="ВидыЦенСостояниеПросмотраРасширеннаяПодсказка" id="77"/>
+				</ViewStatusAddition>
+				<SearchControlAddition name="ВидыЦенУправлениеПоиском" id="78">
+					<AdditionSource>
+						<Item>ВидыЦен</Item>
+						<Type>SearchControl</Type>
+					</AdditionSource>
+					<ContextMenu name="ВидыЦенУправлениеПоискомКонтекстноеМеню" id="79"/>
+					<ExtendedTooltip name="ВидыЦенУправлениеПоискомРасширеннаяПодсказка" id="80"/>
+				</SearchControlAddition>
+				<ChildItems>
+					<CheckBoxField name="ВидыЦенПересчитать" id="34">
+						<TitleLocation>None</TitleLocation>
+						<EditMode>EnterOnInput</EditMode>
+						<AutoEditMode>true</AutoEditMode>
+						<ContextMenu name="ВидыЦенПересчитатьКонтекстноеМеню" id="35"/>
+						<ExtendedTooltip name="ВидыЦенПересчитатьExtendedTooltip" id="60"/>
+					</CheckBoxField>
+					<InputField name="ВидыЦенСсылка" id="30">
+						<ReadOnly>true</ReadOnly>
+						<EditMode>EnterOnInput</EditMode>
+						<AutoEditMode>true</AutoEditMode>
+						<ContextMenu name="ВидыЦенСсылкаКонтекстноеМеню" id="31"/>
+						<ExtendedTooltip name="ВидыЦенСсылкаExtendedTooltip" id="61"/>
+					</InputField>
+					<PictureField name="ВидыЦенИндексКартинки" id="54">
+						<TitleLocation>None</TitleLocation>
+						<EditMode>EnterOnInput</EditMode>
+						<AutoEditMode>true</AutoEditMode>
+						<ValuesPicture>
+							<xr:Ref>CommonPicture.СпособыЗаданияЦен</xr:Ref>
+							<xr:LoadTransparent>false</xr:LoadTransparent>
+						</ValuesPicture>
+						<FileDragMode>AsFile</FileDragMode>
+						<ContextMenu name="ВидыЦенИндексКартинкиКонтекстноеМеню" id="55"/>
+						<ExtendedTooltip name="ВидыЦенИндексКартинкиExtendedTooltip" id="62"/>
+					</PictureField>
+					<InputField name="ВидыЦенСпособЗаданияЦены" id="32">
+						<ReadOnly>true</ReadOnly>
+						<EditMode>EnterOnInput</EditMode>
+						<AutoEditMode>true</AutoEditMode>
+						<ContextMenu name="ВидыЦенСпособЗаданияЦеныКонтекстноеМеню" id="33"/>
+						<ExtendedTooltip name="ВидыЦенСпособЗаданияЦеныExtendedTooltip" id="63"/>
+					</InputField>
+				</ChildItems>
+			</Table>
+			<UsualGroup name="ГруппаПараметрыПересчетаСтарыхЦен" id="44">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Параметры пересчета старых цен</v8:content>
+					</v8:item>
+				</Title>
+				<Group>Vertical</Group>
+				<Behavior>Usual</Behavior>
+				<Representation>None</Representation>
+				<ShowTitle>false</ShowTitle>
+				<ExtendedTooltip name="ГруппаПараметрыПересчетаСтарыхЦенExtendedTooltip" id="64"/>
+				<ChildItems>
+					<UsualGroup name="ГруппаПараметрыЗагрузкиСтарыхЦен" id="51">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Параметры загрузки старых цен</v8:content>
+							</v8:item>
+						</Title>
+						<Group>Horizontal</Group>
+						<Behavior>Usual</Behavior>
+						<Representation>None</Representation>
+						<ShowTitle>false</ShowTitle>
+						<ExtendedTooltip name="ГруппаПараметрыЗагрузкиСтарыхЦенExtendedTooltip" id="65"/>
+						<ChildItems>
+							<InputField name="ДатаСтарыхЦен" id="45">
+								<ContextMenu name="ДатаСтарыхЦенКонтекстноеМеню" id="46"/>
+								<ExtendedTooltip name="ДатаСтарыхЦенExtendedTooltip" id="66"/>
+							</InputField>
+							<InputField name="ПроцентИзмененияЦены" id="47">
+								<ContextMenu name="ПроцентИзмененияЦеныКонтекстноеМеню" id="48"/>
+								<ExtendedTooltip name="ПроцентИзмененияЦеныExtendedTooltip" id="67"/>
+							</InputField>
+						</ChildItems>
+					</UsualGroup>
+					<CheckBoxField name="ПрименятьОкругление" id="49">
+						<TitleLocation>Right</TitleLocation>
+						<ContextMenu name="ПрименятьОкруглениеКонтекстноеМеню" id="50"/>
+						<ExtendedTooltip name="ПрименятьОкруглениеExtendedTooltip" id="68"/>
+					</CheckBoxField>
+				</ChildItems>
+			</UsualGroup>
+			<RadioButtonField name="ТолькоВыделенныеСтроки" id="42">
+				<RadioButtonType>Auto</RadioButtonType>
+				<ChoiceList>
+					<xr:Item>
+						<xr:Presentation/>
+						<xr:CheckState>0</xr:CheckState>
+						<xr:Value xsi:type="FormChoiceListDesTimeValue">
+							<Presentation>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Все</v8:content>
+								</v8:item>
+							</Presentation>
+							<Value xsi:type="xs:decimal">0</Value>
+						</xr:Value>
+					</xr:Item>
+					<xr:Item>
+						<xr:Presentation/>
+						<xr:CheckState>0</xr:CheckState>
+						<xr:Value xsi:type="FormChoiceListDesTimeValue">
+							<Presentation>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Только выделенные</v8:content>
+								</v8:item>
+							</Presentation>
+							<Value xsi:type="xs:decimal">1</Value>
+						</xr:Value>
+					</xr:Item>
+				</ChoiceList>
+				<ContextMenu name="ТолькоВыделенныеСтрокиКонтекстноеМеню" id="43"/>
+				<ExtendedTooltip name="ТолькоВыделенныеСтрокиExtendedTooltip" id="69"/>
+			</RadioButtonField>
+			<RadioButtonField name="ТолькоНезаполненные" id="40">
+				<RadioButtonType>Auto</RadioButtonType>
+				<ChoiceList>
+					<xr:Item>
+						<xr:Presentation/>
+						<xr:CheckState>0</xr:CheckState>
+						<xr:Value xsi:type="FormChoiceListDesTimeValue">
+							<Presentation>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Все</v8:content>
+								</v8:item>
+							</Presentation>
+							<Value xsi:type="xs:decimal">0</Value>
+						</xr:Value>
+					</xr:Item>
+					<xr:Item>
+						<xr:Presentation/>
+						<xr:CheckState>0</xr:CheckState>
+						<xr:Value xsi:type="FormChoiceListDesTimeValue">
+							<Presentation>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Только незаполненные</v8:content>
+								</v8:item>
+							</Presentation>
+							<Value xsi:type="xs:decimal">1</Value>
+						</xr:Value>
+					</xr:Item>
+				</ChoiceList>
+				<ContextMenu name="ТолькоНезаполненныеКонтекстноеМеню" id="41"/>
+				<ExtendedTooltip name="ТолькоНезаполненныеExtendedTooltip" id="70"/>
+			</RadioButtonField>
+			<LabelDecoration name="НадписьОкругление" id="52">
+				<AutoMaxWidth>false</AutoMaxWidth>
+				<SkipOnInput>false</SkipOnInput>
+				<Title formatted="false">
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Округление выполняется согласно правилам округления, заданным для вида цен</v8:content>
+					</v8:item>
+				</Title>
+				<ContextMenu name="НадписьОкруглениеКонтекстноеМеню" id="53"/>
+				<ExtendedTooltip name="НадписьОкруглениеExtendedTooltip" id="71"/>
+			</LabelDecoration>
+		</ChildItems>
+		<Attributes/>
+	</BaseForm>
+</Form>

@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<InformationRegister uuid="7f583dd5-1ca1-4412-89ba-438590975ca8">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.ГрафикПлатежей" category="Record">
+				<xr:TypeId>33ded774-0331-432f-a994-b28249701d8d</xr:TypeId>
+				<xr:ValueId>40df435b-c4ee-49eb-9f32-de3c69e4e454</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.ГрафикПлатежей" category="Manager">
+				<xr:TypeId>8d215753-45f3-472f-bf4b-e22eec65c592</xr:TypeId>
+				<xr:ValueId>6ae5d799-7dad-4818-a9e9-b807e8ed6f10</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.ГрафикПлатежей" category="Selection">
+				<xr:TypeId>86f61a9b-d121-42b5-8cf5-cf82f47c8a5a</xr:TypeId>
+				<xr:ValueId>36e9b4cd-4b66-4bfb-b7b2-e0fee32789b9</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.ГрафикПлатежей" category="List">
+				<xr:TypeId>f3c69541-f15a-4072-b6f4-e007b24e10aa</xr:TypeId>
+				<xr:ValueId>ac161623-69ac-4297-8331-0088061ba0ff</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.ГрафикПлатежей" category="RecordSet">
+				<xr:TypeId>fe9651e0-a276-4e82-90b4-6a446d9132ca</xr:TypeId>
+				<xr:ValueId>59af6a40-90e9-4268-b2e9-c9ec59fe8218</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.ГрафикПлатежей" category="RecordKey">
+				<xr:TypeId>8056a5c9-df29-427d-a59b-dd36a879c128</xr:TypeId>
+				<xr:ValueId>6b1bf558-291b-4c6c-8721-251b4349e3da</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.ГрафикПлатежей" category="RecordManager">
+				<xr:TypeId>96ff0a74-cbe9-4fbf-b141-182e2eae3415</xr:TypeId>
+				<xr:ValueId>8fe67008-399d-489b-b5ea-471591a3f6c5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ManagerModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ГрафикПлатежей</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>a63d239c-2646-4ee8-8171-17bbb2a8ccda</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Nonperiodical</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects/>
+	</InformationRegister>
+</MetaDataObject>

@@ -1,0 +1,337 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
+	<Group>Vertical</Group>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаОбъединениеЗаказаИСтатуса" id="50">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа объединение заказа и статуса</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа объединение заказа и статуса</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаОбъединениеЗаказаИСтатусаРасширеннаяПодсказка" id="51"/>
+			<ChildItems>
+				<InputField name="Заказ" id="1">
+					<DataPath>Запись.Заказ</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="ЗаказКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="ЗаказРасширеннаяПодсказка" id="3"/>
+				</InputField>
+				<InputField name="Статус" id="4">
+					<DataPath>Запись.Статус</DataPath>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<MaxWidth>20</MaxWidth>
+					<ContextMenu name="СтатусКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="СтатусРасширеннаяПодсказка" id="6"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаДанныеСогласования" id="19">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа данные согласования</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа данные согласования</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаДанныеСогласованияРасширеннаяПодсказка" id="20"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаДанныеСогласованияОтделомПродаж" id="21">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Согласование отделом продаж</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа данные согласования отделом продаж</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>StrongSeparation</Representation>
+					<ExtendedTooltip name="ГруппаДанныеСогласованияОтделомПродажРасширеннаяПодсказка" id="22"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаОбъединениеДатыИОтветственногоЗаСогласованиеОтделаПродаж" id="23">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа объединение даты и ответственного за согласование отдела продаж</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа объединение даты и ответственного за согласование отдела продаж</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаОбъединениеДатыИОтветственногоЗаСогласованиеОтделаПродажРасширеннаяПодсказка" id="24"/>
+							<ChildItems>
+								<InputField name="ДатаСогласованияОтделомПродаж" id="7">
+									<DataPath>Запись.ДатаСогласованияОтделомПродаж</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Дата</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ДатаСогласованияОтделомПродажКонтекстноеМеню" id="8"/>
+									<ExtendedTooltip name="ДатаСогласованияОтделомПродажРасширеннаяПодсказка" id="9"/>
+								</InputField>
+								<InputField name="ОтветственныйЗаСогласованиеОтделомПродаж" id="10">
+									<DataPath>Запись.ОтветственныйЗаСогласованиеОтделомПродаж</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Ответственный</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ОтветственныйЗаСогласованиеОтделомПродажКонтекстноеМеню" id="11"/>
+									<ExtendedTooltip name="ОтветственныйЗаСогласованиеОтделомПродажРасширеннаяПодсказка" id="12"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<Table name="ТоварныйСоставНаМоментСогласованияОтделомПродаж" id="25">
+							<Representation>List</Representation>
+							<ChangeRowSet>false</ChangeRowSet>
+							<ChangeRowOrder>false</ChangeRowOrder>
+							<RowSelectionMode>Cell</RowSelectionMode>
+							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>ТоварныйСоставНаМоментСогласованияОтделомПродаж</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ТоварныйСоставНаМоментСогласованияОтделомПродажКонтекстноеМеню" id="26"/>
+							<AutoCommandBar name="ТоварныйСоставНаМоментСогласованияОтделомПродажКоманднаяПанель" id="27">
+								<ChildItems>
+									<Button name="ТоварныйСоставНаМоментСогласованияОтделомПродажКнопкаНадпись" id="81">
+										<Type>CommandBarHyperlink</Type>
+										<CommandName>Form.Command.ТоварныйСостав</CommandName>
+										<TextColor>style:AccentColor</TextColor>
+										<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+										<ExtendedTooltip name="ТоварныйСоставНаМоментСогласованияОтделомПродажКнопкаНадписьРасширеннаяПодсказка" id="82"/>
+									</Button>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ТоварныйСоставНаМоментСогласованияОтделомПродажРасширеннаяПодсказка" id="28"/>
+							<SearchStringAddition name="ТоварныйСоставНаМоментСогласованияОтделомПродажСтрокаПоиска" id="29">
+								<AdditionSource>
+									<Item>ТоварныйСоставНаМоментСогласованияОтделомПродаж</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ТоварныйСоставНаМоментСогласованияОтделомПродажСтрокаПоискаКонтекстноеМеню" id="30"/>
+								<ExtendedTooltip name="ТоварныйСоставНаМоментСогласованияОтделомПродажСтрокаПоискаРасширеннаяПодсказка" id="31"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ТоварныйСоставНаМоментСогласованияОтделомПродажСостояниеПросмотра" id="32">
+								<AdditionSource>
+									<Item>ТоварныйСоставНаМоментСогласованияОтделомПродаж</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ТоварныйСоставНаМоментСогласованияОтделомПродажСостояниеПросмотраКонтекстноеМеню" id="33"/>
+								<ExtendedTooltip name="ТоварныйСоставНаМоментСогласованияОтделомПродажСостояниеПросмотраРасширеннаяПодсказка" id="34"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ТоварныйСоставНаМоментСогласованияОтделомПродажУправлениеПоиском" id="35">
+								<AdditionSource>
+									<Item>ТоварныйСоставНаМоментСогласованияОтделомПродаж</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ТоварныйСоставНаМоментСогласованияОтделомПродажУправлениеПоискомКонтекстноеМеню" id="36"/>
+								<ExtendedTooltip name="ТоварныйСоставНаМоментСогласованияОтделомПродажУправлениеПоискомРасширеннаяПодсказка" id="37"/>
+							</SearchControlAddition>
+						</Table>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаДанныеСогласованияОтделомЗакупок" id="52">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Согласование отделом закупок</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа данные согласования отделом закупок</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>HorizontalIfPossible</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>StrongSeparation</Representation>
+					<ExtendedTooltip name="ГруппаДанныеСогласованияОтделомЗакупокРасширеннаяПодсказка" id="53"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаОбъединениеДатыИОтветственногоЗаСогласованиеОтделаЗакупок" id="54">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа объединение даты и ответственного за согласование отдела закупок</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа объединение даты и ответственного за согласование отдела продаж</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаОбъединениеДатыИОтветственногоЗаСогласованиеОтделаЗакупокРасширеннаяПодсказка" id="55"/>
+							<ChildItems>
+								<InputField name="ДатаСогласованияОтделомЗакупок" id="13">
+									<DataPath>Запись.ДатаСогласованияОтделомЗакупок</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Дата</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ДатаСогласованияОтделомЗакупокКонтекстноеМеню" id="14"/>
+									<ExtendedTooltip name="ДатаСогласованияОтделомЗакупокРасширеннаяПодсказка" id="15"/>
+								</InputField>
+								<InputField name="ОтветственныйЗаСогласованиеОтделомЗакупок" id="16">
+									<DataPath>Запись.ОтветственныйЗаСогласованиеОтделомЗакупок</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Ответственный</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ОтветственныйЗаСогласованиеОтделомЗакупокКонтекстноеМеню" id="17"/>
+									<ExtendedTooltip name="ОтветственныйЗаСогласованиеОтделомЗакупокРасширеннаяПодсказка" id="18"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<Table name="ТоварныйСоставНаМоментСогласованияОтделомЗакупок" id="56">
+							<Representation>List</Representation>
+							<ChangeRowSet>false</ChangeRowSet>
+							<ChangeRowOrder>false</ChangeRowOrder>
+							<RowSelectionMode>Cell</RowSelectionMode>
+							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<DataPath>ТоварныйСоставНаМоментСогласованияОтделомЗакупок</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ТоварныйСоставНаМоментСогласованияОтделомЗакупокКонтекстноеМеню" id="57"/>
+							<AutoCommandBar name="ТоварныйСоставНаМоментСогласованияОтделомЗакупокКоманднаяПанель" id="58">
+								<ChildItems>
+									<Button name="ТоварныйСоставНаМоментСогласованияОтделомЗакупокКнопкаНадпись" id="83">
+										<Type>CommandBarHyperlink</Type>
+										<CommandName>Form.Command.ТоварныйСостав</CommandName>
+										<TextColor>style:AccentColor</TextColor>
+										<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+										<ExtendedTooltip name="ТоварныйСоставНаМоментСогласованияОтделомЗакупокКнопкаНадписьРасширеннаяПодсказка" id="84"/>
+									</Button>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ТоварныйСоставНаМоментСогласованияОтделомЗакупокРасширеннаяПодсказка" id="59"/>
+							<SearchStringAddition name="ТоварныйСоставНаМоментСогласованияОтделомЗакупокСтрокаПоиска" id="60">
+								<AdditionSource>
+									<Item>ТоварныйСоставНаМоментСогласованияОтделомЗакупок</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ТоварныйСоставНаМоментСогласованияОтделомЗакупокСтрокаПоискаКонтекстноеМеню" id="61"/>
+								<ExtendedTooltip name="ТоварныйСоставНаМоментСогласованияОтделомЗакупокСтрокаПоискаРасширеннаяПодсказка" id="62"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ТоварныйСоставНаМоментСогласованияОтделомЗакупокСостояниеПросмотра" id="63">
+								<AdditionSource>
+									<Item>ТоварныйСоставНаМоментСогласованияОтделомЗакупок</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ТоварныйСоставНаМоментСогласованияОтделомЗакупокСостояниеПросмотраКонтекстноеМеню" id="64"/>
+								<ExtendedTooltip name="ТоварныйСоставНаМоментСогласованияОтделомЗакупокСостояниеПросмотраРасширеннаяПодсказка" id="65"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ТоварныйСоставНаМоментСогласованияОтделомЗакупокУправлениеПоиском" id="66">
+								<AdditionSource>
+									<Item>ТоварныйСоставНаМоментСогласованияОтделомЗакупок</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ТоварныйСоставНаМоментСогласованияОтделомЗакупокУправлениеПоискомКонтекстноеМеню" id="67"/>
+								<ExtendedTooltip name="ТоварныйСоставНаМоментСогласованияОтделомЗакупокУправлениеПоискомРасширеннаяПодсказка" id="68"/>
+							</SearchControlAddition>
+						</Table>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Запись" id="1">
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordManager.ЮИК_СтатусыСогласованияОбъемовЗакупки</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ТоварныйСоставНаМоментСогласованияОтделомПродаж" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Товарный состав на момент согласования отделом продаж</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ТоварныйСоставНаМоментСогласованияОтделомЗакупок" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Товарный состав на момент согласования отделом закупок</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ТоварныйСостав" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Товарный состав:</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Товарный состав</v8:content>
+				</v8:item>
+			</ToolTip>
+		</Command>
+	</Commands>
+</Form>

@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<AccumulationRegister uuid="d82c7a72-daeb-4ebf-bac1-73b09b8fdaf0">
+		<InternalInfo>
+			<xr:GeneratedType name="AccumulationRegisterRecord.ПартииПрочихРасходов" category="Record">
+				<xr:TypeId>c5b4d0e7-8604-47c3-8357-3becb3ad0a83</xr:TypeId>
+				<xr:ValueId>15604bf6-c688-4c60-a7d5-025a678c0a32</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterManager.ПартииПрочихРасходов" category="Manager">
+				<xr:TypeId>19a65914-ee33-4c47-80ec-510b3ed64cc4</xr:TypeId>
+				<xr:ValueId>3e081367-83eb-4c1f-b745-fd36545588fa</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterSelection.ПартииПрочихРасходов" category="Selection">
+				<xr:TypeId>ed44dea9-e7ba-4339-af69-0ed88ca72421</xr:TypeId>
+				<xr:ValueId>1c58ef22-1331-41d6-b20c-4f40664ad85e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterList.ПартииПрочихРасходов" category="List">
+				<xr:TypeId>b16cfe38-c0e6-4e21-a529-69048f51e3af</xr:TypeId>
+				<xr:ValueId>13272def-dd71-42e8-9f09-456e7a649683</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterRecordSet.ПартииПрочихРасходов" category="RecordSet">
+				<xr:TypeId>d6115b2c-d935-4db7-98ad-698f2e7f7442</xr:TypeId>
+				<xr:ValueId>94a9d27f-4ea2-4317-8520-bc42f345488f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterRecordKey.ПартииПрочихРасходов" category="RecordKey">
+				<xr:TypeId>07401af0-f17a-49f4-b6ef-cdff54dfd5d2</xr:TypeId>
+				<xr:ValueId>130509fe-ae12-4fa5-8e65-01ad9c3af5b3</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ПартииПрочихРасходов</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>3d832226-d2ca-4c79-b910-f8e82d7c328d</ExtendedConfigurationObject>
+			<RegisterType>Balance</RegisterType>
+		</Properties>
+		<ChildObjects/>
+	</AccumulationRegister>
+</MetaDataObject>

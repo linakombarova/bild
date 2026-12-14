@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Enum uuid="71f84d79-49a4-44f5-91fd-86cd88713b86">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ВариантыДействийПоРасхождениямВАктеПослеПриемки" category="Ref">
+				<xr:TypeId>becbf607-4c58-4435-9fc3-869798a1b056</xr:TypeId>
+				<xr:ValueId>b9fd73f3-e746-44a0-b4c1-ad6a5b0f1ed5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ВариантыДействийПоРасхождениямВАктеПослеПриемки" category="Manager">
+				<xr:TypeId>1705a1ae-3e88-4fbb-a7d5-1d783d084851</xr:TypeId>
+				<xr:ValueId>5c456834-dad2-44b1-b357-0094d359c9a3</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ВариантыДействийПоРасхождениямВАктеПослеПриемки" category="List">
+				<xr:TypeId>a2236485-d636-44b7-86b6-255c612633e1</xr:TypeId>
+				<xr:ValueId>d7a634e4-800a-4877-a7f2-076e293de5dd</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВариантыДействийПоРасхождениямВАктеПослеПриемки</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>a0d23ed1-bf0e-492c-a81b-0b3c33369250</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<Form>ФормаВыбора</Form>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

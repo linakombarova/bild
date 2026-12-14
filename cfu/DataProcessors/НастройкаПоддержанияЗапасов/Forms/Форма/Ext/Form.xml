@@ -1,0 +1,1747 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>DontBlock</WindowOpeningMode>
+	<AutoTitle>false</AutoTitle>
+	<Group>Vertical</Group>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<ChildItems>
+		<UsualGroup name="ГруппаПоддержаниеЗапасов" id="518">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поддержание запасов</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаПоддержаниеЗапасовРасширеннаяПодсказка" id="519"/>
+			<ChildItems>
+				<UsualGroup name="Отборы" id="120">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отборы</v8:content>
+						</v8:item>
+					</Title>
+					<VerticalStretch>false</VerticalStretch>
+					<Group>Horizontal</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ОтборыРасширеннаяПодсказка" id="121"/>
+					<ChildItems>
+						<InputField name="Формат" id="136">
+							<TitleLocation>Top</TitleLocation>
+							<Width>22</Width>
+							<HorizontalStretch>false</HorizontalStretch>
+							<ClearButton>true</ClearButton>
+							<OpenButton>false</OpenButton>
+							<InputHint>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Все</v8:content>
+								</v8:item>
+							</InputHint>
+							<ContextMenu name="ФорматКонтекстноеМеню" id="137"/>
+							<ExtendedTooltip name="ФорматРасширеннаяПодсказка" id="138"/>
+						</InputField>
+						<InputField name="Склад" id="549">
+							<TitleLocation>Top</TitleLocation>
+							<Width>22</Width>
+							<HorizontalStretch>false</HorizontalStretch>
+							<ClearButton>true</ClearButton>
+							<OpenButton>false</OpenButton>
+							<InputHint>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Все</v8:content>
+								</v8:item>
+							</InputHint>
+							<ContextMenu name="СкладКонтекстноеМеню" id="550"/>
+							<ExtendedTooltip name="СкладРасширеннаяПодсказка" id="551"/>
+						</InputField>
+						<InputField name="ТоварнаяКатегория" id="139">
+							<TitleLocation>Top</TitleLocation>
+							<Width>22</Width>
+							<HorizontalStretch>false</HorizontalStretch>
+							<ClearButton>true</ClearButton>
+							<OpenButton>false</OpenButton>
+							<InputHint>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Все</v8:content>
+								</v8:item>
+							</InputHint>
+							<ContextMenu name="ТоварнаяКатегорияКонтекстноеМеню" id="140"/>
+							<ExtendedTooltip name="ТоварнаяКатегорияРасширеннаяПодсказка" id="141"/>
+						</InputField>
+						<LabelField name="СостояниеРекомендаций" id="938">
+							<TitleLocation>None</TitleLocation>
+							<VerticalAlign>Bottom</VerticalAlign>
+							<VerticalStretch>true</VerticalStretch>
+							<TextColor>style:ТекстИнформационнойНадписи</TextColor>
+							<ContextMenu name="СостояниеРекомендацийКонтекстноеМеню" id="939"/>
+							<ExtendedTooltip name="СостояниеРекомендацийРасширеннаяПодсказка" id="940"/>
+						</LabelField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="Кнопки" id="930">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Кнопки</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Horizontal</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="КнопкиРасширеннаяПодсказка" id="931"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаПереключатель" id="932">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Переключатель</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Horizontal</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаПереключательРасширеннаяПодсказка" id="933"/>
+							<ChildItems>
+								<RadioButtonField name="РежимРекомендаций" id="927">
+									<TitleLocation>None</TitleLocation>
+									<RadioButtonType>Tumbler</RadioButtonType>
+									<ColumnsCount>2</ColumnsCount>
+									<ChoiceList>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Действующие параметры</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:decimal">0</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Рекомендации по изменению</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:decimal">1</Value>
+											</xr:Value>
+										</xr:Item>
+									</ChoiceList>
+									<ContextMenu name="РежимРекомендацийКонтекстноеМеню" id="928"/>
+									<ExtendedTooltip name="РежимРекомендацийРасширеннаяПодсказка" id="929"/>
+								</RadioButtonField>
+							</ChildItems>
+						</UsualGroup>
+						<CommandBar name="КомандыСпискаПоддерживаемыхЗапасов" id="934">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Команды списка поддерживаемых запасов</v8:content>
+								</v8:item>
+							</Title>
+							<CommandSource>Item.СписокПоддерживаемыхЗапасов</CommandSource>
+							<ExtendedTooltip name="КомандыСпискаПоддерживаемыхЗапасовРасширеннаяПодсказка" id="935"/>
+							<ChildItems>
+								<Popup name="КомандыДобавитьТовар" id="895">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Добавить товары</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="КомандыДобавитьТоварРасширеннаяПодсказка" id="896"/>
+									<ChildItems>
+										<Button name="СписокПоддерживаемыхЗапасовПодобратьТовары" id="897">
+											<Type>CommandBarButton</Type>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="СписокПоддерживаемыхЗапасовПодобратьТоварыРасширеннаяПодсказка" id="898"/>
+										</Button>
+										<Button name="СписокПоддерживаемыхЗапасовДобавитьТоварыПоОтбору" id="899">
+											<Type>CommandBarButton</Type>
+											<CommandName>0</CommandName>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>По отбору</v8:content>
+												</v8:item>
+											</Title>
+											<ExtendedTooltip name="СписокПоддерживаемыхЗапасовДобавитьТоварыПоОтборуРасширеннаяПодсказка" id="900"/>
+										</Button>
+										<Button name="СписокПоддерживаемыхЗапасовЗагрузитьИзВнешнегоФайла" id="901">
+											<Type>CommandBarButton</Type>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="СписокПоддерживаемыхЗапасовЗагрузитьИзВнешнегоФайлаРасширеннаяПодсказка" id="902"/>
+										</Button>
+									</ChildItems>
+								</Popup>
+								<Button name="СписокПоддерживаемыхЗапасовУдалить" id="1046">
+									<Type>CommandBarButton</Type>
+									<CommandName>0</CommandName>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Исключить из поддерживаемых запасов</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="СписокПоддерживаемыхЗапасовУдалитьРасширеннаяПодсказка" id="1047"/>
+								</Button>
+								<Popup name="КомандыГруппировка" id="214">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группировка</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="КомандыГруппировкаРасширеннаяПодсказка" id="215"/>
+									<ChildItems>
+										<Button name="Сгруппировать" id="368">
+											<Type>CommandBarButton</Type>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="СгруппироватьРасширеннаяПодсказка" id="369"/>
+										</Button>
+										<Button name="ПеренестиВГруппировку" id="148">
+											<Type>CommandBarButton</Type>
+											<Representation>PictureAndText</Representation>
+											<CommandName>0</CommandName>
+											<Picture>
+												<xr:Ref>StdPicture.MoveItem</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<ExtendedTooltip name="ПеренестиВГруппировкуРасширеннаяПодсказка" id="149"/>
+										</Button>
+										<Button name="ИсключитьИзГруппировки" id="170">
+											<Type>CommandBarButton</Type>
+											<Representation>Text</Representation>
+											<CommandName>0</CommandName>
+											<Picture>
+												<xr:Ref>CommonPicture.РазбитьСтроку</xr:Ref>
+												<xr:LoadTransparent>false</xr:LoadTransparent>
+											</Picture>
+											<ExtendedTooltip name="ИсключитьИзГруппировкиРасширеннаяПодсказка" id="171"/>
+										</Button>
+										<ButtonGroup name="СписокПоддерживаемыхЗапасовДляХарактеристик" id="905">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Список поддерживаемых запасов для характеристик</v8:content>
+												</v8:item>
+											</Title>
+											<ExtendedTooltip name="СписокПоддерживаемыхЗапасовДляХарактеристикРасширеннаяПодсказка" id="906"/>
+											<ChildItems>
+												<Button name="СписокПоддерживаемыхЗапасовДобавитьХарактеристики" id="907">
+													<Type>CommandBarButton</Type>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="СписокПоддерживаемыхЗапасовДобавитьХарактеристикиРасширеннаяПодсказка" id="908"/>
+												</Button>
+												<Button name="СписокПоддерживаемыхЗапасовУдалитьХарактеристики" id="909">
+													<Type>CommandBarButton</Type>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="СписокПоддерживаемыхЗапасовУдалитьХарактеристикиРасширеннаяПодсказка" id="910"/>
+												</Button>
+											</ChildItems>
+										</ButtonGroup>
+									</ChildItems>
+								</Popup>
+								<Popup name="КомандыЗаполнить" id="505">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Заполнить</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="КомандыЗаполнитьРасширеннаяПодсказка" id="506"/>
+									<ChildItems>
+										<Button name="ЗаполнитьМетодОбеспечения" id="112">
+											<Type>CommandBarButton</Type>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="ЗаполнитьМетодОбеспеченияРасширеннаяПодсказка" id="113"/>
+										</Button>
+										<ButtonGroup name="КомандыЗаполнитьЗапасы" id="102">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Команды заполнить запасы</v8:content>
+												</v8:item>
+											</Title>
+											<ExtendedTooltip name="КомандыЗаполнитьЗапасыРасширеннаяПодсказка" id="103"/>
+											<ChildItems>
+												<Button name="ЗаполнитьМинимальныйЗапас" id="106">
+													<Type>CommandBarButton</Type>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="ЗаполнитьМинимальныйЗапасРасширеннаяПодсказка" id="107"/>
+												</Button>
+												<Button name="ЗаполнитьМаксимальныйЗапас" id="104">
+													<Type>CommandBarButton</Type>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="ЗаполнитьМаксимальныйЗапасРасширеннаяПодсказка" id="105"/>
+												</Button>
+												<Button name="ЗаполнитьСтраховойЗапас" id="110">
+													<Type>CommandBarButton</Type>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="ЗаполнитьСтраховойЗапасРасширеннаяПодсказка" id="111"/>
+												</Button>
+												<Button name="ЗаполнитьНормуПотребления" id="108">
+													<Type>CommandBarButton</Type>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="ЗаполнитьНормуПотребленияРасширеннаяПодсказка" id="109"/>
+												</Button>
+												<Button name="ЗаполнитьОбеспечениеЗаказов" id="1027">
+													<Type>CommandBarButton</Type>
+													<CommandName>0</CommandName>
+													<ExtendedTooltip name="ЗаполнитьОбеспечениеЗаказовРасширеннаяПодсказка" id="1028"/>
+												</Button>
+											</ChildItems>
+										</ButtonGroup>
+									</ChildItems>
+								</Popup>
+								<Button name="РассчитатьРекомендацииИСтатистикуПотребления" id="1029">
+									<Type>CommandBarButton</Type>
+									<CommandName>0</CommandName>
+									<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+									<ExtendedTooltip name="РассчитатьРекомендацииИСтатистикуПотребленияРасширеннаяПодсказка" id="1030"/>
+								</Button>
+								<Button name="ОткрытьНастройкаРасчетаСреднедневногоПотребления" id="501">
+									<Type>CommandBarButton</Type>
+									<CommandName>0</CommandName>
+									<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+									<ExtendedTooltip name="ОткрытьНастройкаРасчетаСреднедневногоПотребленияРасширеннаяПодсказка" id="502"/>
+								</Button>
+								<ButtonGroup name="КомандыНастройкаСписка" id="1013">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Команды настройка списка</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="КомандыНастройкаСпискаРасширеннаяПодсказка" id="1014"/>
+									<ChildItems>
+										<Button name="СписокПоддерживаемыхЗапасовНастроитьСписокПоддерживаемыхЗапасов" id="1017">
+											<Type>CommandBarButton</Type>
+											<CommandName>0</CommandName>
+											<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+											<ExtendedTooltip name="СписокПоддерживаемыхЗапасовНастроитьСписокПоддерживаемыхЗапасовРасширеннаяПодсказка" id="1018"/>
+										</Button>
+										<Button name="СписокПоддерживаемыхЗапасовУстановитьСтандартныеНастройки" id="1015">
+											<Type>CommandBarButton</Type>
+											<CommandName>0</CommandName>
+											<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+											<ExtendedTooltip name="СписокПоддерживаемыхЗапасовУстановитьСтандартныеНастройкиРасширеннаяПодсказка" id="1016"/>
+										</Button>
+									</ChildItems>
+								</ButtonGroup>
+								<Popup name="КомандыРежимПросмотра" id="884">
+									<EnableContentChange>true</EnableContentChange>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Режим просмотра</v8:content>
+										</v8:item>
+									</Title>
+									<Picture>
+										<xr:Ref>StdPicture.ListViewMode</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<ExtendedTooltip name="КомандыРежимПросмотраРасширеннаяПодсказка" id="885"/>
+									<ChildItems>
+										<Button name="СписокПоддерживаемыхЗапасовРежимПросмотраИерархия" id="886">
+											<Type>CommandBarButton</Type>
+											<Check>true</Check>
+											<CommandName>0</CommandName>
+											<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+											<ExtendedTooltip name="СписокПоддерживаемыхЗапасовРежимПросмотраИерархияРасширеннаяПодсказка" id="887"/>
+										</Button>
+										<Button name="СписокПоддерживаемыхЗапасовРежимПросмотраСписок" id="888">
+											<Type>CommandBarButton</Type>
+											<Check>true</Check>
+											<CommandName>0</CommandName>
+											<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+											<ExtendedTooltip name="СписокПоддерживаемыхЗапасовРежимПросмотраСписокРасширеннаяПодсказка" id="889"/>
+										</Button>
+									</ChildItems>
+								</Popup>
+								<Button name="СписокПоддерживаемыхЗапасовИзменитьФорму" id="1040">
+									<Type>CommandBarButton</Type>
+									<CommandName>0</CommandName>
+									<ExtendedTooltip name="СписокПоддерживаемыхЗапасовИзменитьФормуРасширеннаяПодсказка" id="1041"/>
+								</Button>
+								<Button name="СписокПоддерживаемыхЗапасовСправка" id="1042">
+									<Type>CommandBarButton</Type>
+									<CommandName>0</CommandName>
+									<ExtendedTooltip name="СписокПоддерживаемыхЗапасовСправкаРасширеннаяПодсказка" id="1043"/>
+								</Button>
+							</ChildItems>
+						</CommandBar>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаПользовательскихНастроекСпискаПоддерживаемыхЗапасов" id="1009">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Пользовательских настроек списка поддерживаемых запасов</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа пользовательских настроек списка способов обеспечения</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>HorizontalIfPossible</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаПользовательскихНастроекСпискаПоддерживаемыхЗапасовРасширеннаяПодсказка" id="1010"/>
+				</UsualGroup>
+				<Table name="СписокПоддерживаемыхЗапасов" id="823">
+					<HeightInTableRows>5</HeightInTableRows>
+					<RowSelectionMode>Cell</RowSelectionMode>
+					<EnableStartDrag>true</EnableStartDrag>
+					<FileDragMode>AsFile</FileDragMode>
+					<RowsPicture>
+						<xr:Ref>CommonPicture.КоллекцияПараметрыПоддержанияЗапасов</xr:Ref>
+						<xr:LoadTransparent>false</xr:LoadTransparent>
+					</RowsPicture>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Список поддерживаемых запасов</v8:content>
+						</v8:item>
+					</Title>
+					<AutoRefresh>false</AutoRefresh>
+					<AutoRefreshPeriod>60</AutoRefreshPeriod>
+					<Period>
+						<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+						<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+						<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+					</Period>
+					<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+					<RestoreCurrentRow>false</RestoreCurrentRow>
+					<TopLevelParent xsi:nil="true"/>
+					<ShowRoot>true</ShowRoot>
+					<AllowRootChoice>false</AllowRootChoice>
+					<UpdateOnDataChange>Auto</UpdateOnDataChange>
+					<UserSettingsGroup>ГруппаПользовательскихНастроекСпискаПоддерживаемыхЗапасов</UserSettingsGroup>
+					<ContextMenu name="СписокПоддерживаемыхЗапасовКонтекстноеМеню" id="824">
+						<ChildItems>
+							<ButtonGroup name="СписокПоддерживаемыхЗапасовКонтекстноеМенюКоманды" id="1036">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Список поддерживаемых запасов контекстное меню команды</v8:content>
+									</v8:item>
+								</Title>
+								<ExtendedTooltip name="СписокПоддерживаемыхЗапасовКонтекстноеМенюКомандыРасширеннаяПодсказка" id="1037"/>
+								<ChildItems>
+									<Button name="СписокПоддерживаемыхЗапасовКонтекстноеМенюУдалить" id="1044">
+										<Type>CommandBarButton</Type>
+										<CommandName>0</CommandName>
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Исключить из поддерживаемых запасов</v8:content>
+											</v8:item>
+										</Title>
+										<ExtendedTooltip name="СписокПоддерживаемыхЗапасовКонтекстноеМенюУдалитьРасширеннаяПодсказка" id="1045"/>
+									</Button>
+									<Button name="СписокПоддерживаемыхЗапасовКонтекстноеМенюДобавитьХарактеристики" id="923">
+										<Type>CommandBarButton</Type>
+										<CommandName>0</CommandName>
+										<ExtendedTooltip name="СписокПоддерживаемыхЗапасовКонтекстноеМенюДобавитьХарактеристикиРасширеннаяПодсказка" id="924"/>
+									</Button>
+									<Button name="СписокПоддерживаемыхЗапасовКонтекстноеМенюУдалитьХарактеристики" id="925">
+										<Type>CommandBarButton</Type>
+										<CommandName>0</CommandName>
+										<ExtendedTooltip name="СписокПоддерживаемыхЗапасовКонтекстноеМенюУдалитьХарактеристикиРасширеннаяПодсказка" id="926"/>
+									</Button>
+								</ChildItems>
+							</ButtonGroup>
+						</ChildItems>
+					</ContextMenu>
+					<AutoCommandBar name="СписокПоддерживаемыхЗапасовКоманднаяПанель" id="825">
+						<Autofill>false</Autofill>
+					</AutoCommandBar>
+					<ExtendedTooltip name="СписокПоддерживаемыхЗапасовРасширеннаяПодсказка" id="826"/>
+					<SearchStringAddition name="СписокПоддерживаемыхЗапасовСтрокаПоиска" id="827">
+						<AdditionSource>
+							<Item>СписокПоддерживаемыхЗапасов</Item>
+							<Type>SearchStringRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="СписокПоддерживаемыхЗапасовСтрокаПоискаКонтекстноеМеню" id="828"/>
+						<ExtendedTooltip name="СписокПоддерживаемыхЗапасовСтрокаПоискаРасширеннаяПодсказка" id="829"/>
+					</SearchStringAddition>
+					<ViewStatusAddition name="СписокПоддерживаемыхЗапасовСостояниеПросмотра" id="830">
+						<AdditionSource>
+							<Item>СписокПоддерживаемыхЗапасов</Item>
+							<Type>ViewStatusRepresentation</Type>
+						</AdditionSource>
+						<HorizontalLocation>Left</HorizontalLocation>
+						<ContextMenu name="СписокПоддерживаемыхЗапасовСостояниеПросмотраКонтекстноеМеню" id="831"/>
+						<ExtendedTooltip name="СписокПоддерживаемыхЗапасовСостояниеПросмотраРасширеннаяПодсказка" id="832"/>
+					</ViewStatusAddition>
+					<SearchControlAddition name="СписокПоддерживаемыхЗапасовУправлениеПоиском" id="833">
+						<AdditionSource>
+							<Item>СписокПоддерживаемыхЗапасов</Item>
+							<Type>SearchControl</Type>
+						</AdditionSource>
+						<ContextMenu name="СписокПоддерживаемыхЗапасовУправлениеПоискомКонтекстноеМеню" id="834"/>
+						<ExtendedTooltip name="СписокПоддерживаемыхЗапасовУправлениеПоискомРасширеннаяПодсказка" id="835"/>
+					</SearchControlAddition>
+					<ChildItems>
+						<ColumnGroup name="СписокПоддерживаемыхЗапасовГруппаИерархия" id="893">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Список поддерживаемых запасов группа иерархия</v8:content>
+								</v8:item>
+							</Title>
+							<Group>InCell</Group>
+							<FixingInTable>Left</FixingInTable>
+							<ExtendedTooltip name="СписокПоддерживаемыхЗапасовГруппаИерархияРасширеннаяПодсказка" id="894"/>
+							<ChildItems>
+								<CheckBoxField name="СписокПоддерживаемыхЗапасовЭтоГруппа" id="890">
+									<Visible>false</Visible>
+									<ReadOnly>true</ReadOnly>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Это группа</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>None</TitleLocation>
+									<ToolTipRepresentation>None</ToolTipRepresentation>
+									<WarningOnEditRepresentation>DontShow</WarningOnEditRepresentation>
+									<EditMode>EnterOnInput</EditMode>
+									<ShowInHeader>false</ShowInHeader>
+									<ShowInFooter>false</ShowInFooter>
+									<AutoEditMode>true</AutoEditMode>
+									<ContextMenu name="СписокПоддерживаемыхЗапасовЭтоГруппаКонтекстноеМеню" id="891"/>
+									<ExtendedTooltip name="СписокПоддерживаемыхЗапасовЭтоГруппаРасширеннаяПодсказка" id="892"/>
+								</CheckBoxField>
+								<LabelField name="СписокПоддерживаемыхЗапасовНоменклатура" id="1019">
+									<Width>8</Width>
+									<ContextMenu name="СписокПоддерживаемыхЗапасовНоменклатураКонтекстноеМеню" id="1020"/>
+									<ExtendedTooltip name="СписокПоддерживаемыхЗапасовНоменклатураРасширеннаяПодсказка" id="1021"/>
+								</LabelField>
+								<LabelField name="СписокПоддерживаемыхЗапасовГруппировка" id="1022">
+									<ShowInHeader>false</ShowInHeader>
+									<ShowInFooter>false</ShowInFooter>
+									<Width>8</Width>
+									<ContextMenu name="СписокПоддерживаемыхЗапасовГруппировкаКонтекстноеМеню" id="1023"/>
+									<ExtendedTooltip name="СписокПоддерживаемыхЗапасовГруппировкаРасширеннаяПодсказка" id="1024"/>
+								</LabelField>
+							</ChildItems>
+						</ColumnGroup>
+						<LabelField name="СписокПоддерживаемыхЗапасовХарактеристика" id="875">
+							<FixingInTable>Left</FixingInTable>
+							<Width>12</Width>
+							<ContextMenu name="СписокПоддерживаемыхЗапасовХарактеристикаКонтекстноеМеню" id="876"/>
+							<ExtendedTooltip name="СписокПоддерживаемыхЗапасовХарактеристикаРасширеннаяПодсказка" id="877"/>
+						</LabelField>
+						<LabelField name="СписокПоддерживаемыхЗапасовЕдиницаИзмерения" id="941">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Ед. изм.</v8:content>
+								</v8:item>
+							</Title>
+							<FixingInTable>Left</FixingInTable>
+							<Width>8</Width>
+							<ContextMenu name="СписокПоддерживаемыхЗапасовЕдиницаИзмеренияКонтекстноеМеню" id="942"/>
+							<ExtendedTooltip name="СписокПоддерживаемыхЗапасовЕдиницаИзмеренияРасширеннаяПодсказка" id="943"/>
+						</LabelField>
+						<LabelField name="СписокПоддерживаемыхЗапасовСклад" id="863">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Склад</v8:content>
+								</v8:item>
+							</Title>
+							<FixingInTable>Left</FixingInTable>
+							<Width>8</Width>
+							<ContextMenu name="СписокПоддерживаемыхЗапасовСкладКонтекстноеМеню" id="864"/>
+							<ExtendedTooltip name="СписокПоддерживаемыхЗапасовСкладРасширеннаяПодсказка" id="865"/>
+						</LabelField>
+						<LabelField name="СписокПоддерживаемыхЗапасовРекомендация" id="955">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Рекомендация</v8:content>
+								</v8:item>
+							</Title>
+							<Width>12</Width>
+							<ContextMenu name="СписокПоддерживаемыхЗапасовРекомендацияКонтекстноеМеню" id="956"/>
+							<ExtendedTooltip name="СписокПоддерживаемыхЗапасовРекомендацияРасширеннаяПодсказка" id="957"/>
+						</LabelField>
+						<LabelField name="СписокПоддерживаемыхЗапасовПоддержаниеЗапаса" id="960">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Поддержание запаса</v8:content>
+								</v8:item>
+							</Title>
+							<Width>5</Width>
+							<ContextMenu name="СписокПоддерживаемыхЗапасовПоддержаниеЗапасаКонтекстноеМеню" id="961"/>
+							<ExtendedTooltip name="СписокПоддерживаемыхЗапасовПоддержаниеЗапасаРасширеннаяПодсказка" id="962"/>
+						</LabelField>
+						<LabelField name="СписокПоддерживаемыхЗапасовМинимальныйЗапас" id="963">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Минимальный запас</v8:content>
+								</v8:item>
+							</Title>
+							<Width>5</Width>
+							<Format>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>ЧДЦ=3; ЧН=0.000</v8:content>
+								</v8:item>
+							</Format>
+							<ContextMenu name="СписокПоддерживаемыхЗапасовМинимальныйЗапасКонтекстноеМеню" id="964"/>
+							<ExtendedTooltip name="СписокПоддерживаемыхЗапасовМинимальныйЗапасРасширеннаяПодсказка" id="965"/>
+						</LabelField>
+						<LabelField name="СписокПоддерживаемыхЗапасовМаксимальныйЗапас" id="966">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Максимальный запас</v8:content>
+								</v8:item>
+							</Title>
+							<Width>5</Width>
+							<Format>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>ЧДЦ=3; ЧН=0.000</v8:content>
+								</v8:item>
+							</Format>
+							<ContextMenu name="СписокПоддерживаемыхЗапасовМаксимальныйЗапасКонтекстноеМеню" id="967"/>
+							<ExtendedTooltip name="СписокПоддерживаемыхЗапасовМаксимальныйЗапасРасширеннаяПодсказка" id="968"/>
+						</LabelField>
+						<LabelField name="СписокПоддерживаемыхЗапасовСтраховойЗапас" id="969">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Страховой запас</v8:content>
+								</v8:item>
+							</Title>
+							<Width>5</Width>
+							<Format>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>ЧДЦ=3; ЧН=0.000</v8:content>
+								</v8:item>
+							</Format>
+							<ContextMenu name="СписокПоддерживаемыхЗапасовСтраховойЗапасКонтекстноеМеню" id="970"/>
+							<ExtendedTooltip name="СписокПоддерживаемыхЗапасовСтраховойЗапасРасширеннаяПодсказка" id="971"/>
+						</LabelField>
+						<LabelField name="СписокПоддерживаемыхЗапасовНормаПотребления" id="972">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Норма потребления</v8:content>
+								</v8:item>
+							</Title>
+							<Width>5</Width>
+							<Format>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>ЧДЦ=3; ЧН=0.000</v8:content>
+								</v8:item>
+							</Format>
+							<ContextMenu name="СписокПоддерживаемыхЗапасовНормаПотребленияКонтекстноеМеню" id="973"/>
+							<ExtendedTooltip name="СписокПоддерживаемыхЗапасовНормаПотребленияРасширеннаяПодсказка" id="974"/>
+						</LabelField>
+						<LabelField name="СписокПоддерживаемыхЗапасовОбеспечениеЗаказов" id="975">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Обеспечение заказов</v8:content>
+								</v8:item>
+							</Title>
+							<Width>5</Width>
+							<ContextMenu name="СписокПоддерживаемыхЗапасовОбеспечениеЗаказовКонтекстноеМеню" id="976"/>
+							<ExtendedTooltip name="СписокПоддерживаемыхЗапасовОбеспечениеЗаказовРасширеннаяПодсказка" id="977"/>
+						</LabelField>
+						<LabelField name="СписокПоддерживаемыхЗапасовСреднедневноеПотребление" id="978">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Среднедневное потребление</v8:content>
+								</v8:item>
+							</Title>
+							<Width>5</Width>
+							<Format>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>ЧДЦ=3; ЧН=0.000</v8:content>
+								</v8:item>
+							</Format>
+							<ContextMenu name="СписокПоддерживаемыхЗапасовСреднедневноеПотреблениеКонтекстноеМеню" id="979"/>
+							<ExtendedTooltip name="СписокПоддерживаемыхЗапасовСреднедневноеПотреблениеРасширеннаяПодсказка" id="980"/>
+						</LabelField>
+						<LabelField name="СписокПоддерживаемыхЗапасовОтклонениеПотребления" id="981">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Отклонение потребления, %</v8:content>
+								</v8:item>
+							</Title>
+							<Width>5</Width>
+							<Format>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>ЧДЦ=2; ЧН=0.00</v8:content>
+								</v8:item>
+							</Format>
+							<ContextMenu name="СписокПоддерживаемыхЗапасовОтклонениеПотребленияКонтекстноеМеню" id="982"/>
+							<ExtendedTooltip name="СписокПоддерживаемыхЗапасовОтклонениеПотребленияРасширеннаяПодсказка" id="983"/>
+						</LabelField>
+						<LabelField name="СписокПоддерживаемыхЗапасовСпособОбеспечения" id="1000">
+							<UserVisible>
+								<xr:Common>false</xr:Common>
+							</UserVisible>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Способ обеспечения</v8:content>
+								</v8:item>
+							</Title>
+							<Width>5</Width>
+							<ContextMenu name="СписокПоддерживаемыхЗапасовСпособОбеспеченияКонтекстноеМеню" id="1001"/>
+							<ExtendedTooltip name="СписокПоддерживаемыхЗапасовСпособОбеспеченияРасширеннаяПодсказка" id="1002"/>
+						</LabelField>
+						<LabelField name="СписокПоддерживаемыхЗапасовИсточникОбеспечения" id="988">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Источник обеспечения</v8:content>
+								</v8:item>
+							</Title>
+							<Width>5</Width>
+							<ContextMenu name="СписокПоддерживаемыхЗапасовИсточникОбеспеченияКонтекстноеМеню" id="989"/>
+							<ExtendedTooltip name="СписокПоддерживаемыхЗапасовИсточникОбеспеченияРасширеннаяПодсказка" id="990"/>
+						</LabelField>
+						<LabelField name="СписокПоддерживаемыхЗапасовСрокПоставки" id="997">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Срок поставки, дн.</v8:content>
+								</v8:item>
+							</Title>
+							<Width>5</Width>
+							<ContextMenu name="СписокПоддерживаемыхЗапасовСрокПоставкиКонтекстноеМеню" id="998"/>
+							<ExtendedTooltip name="СписокПоддерживаемыхЗапасовСрокПоставкиРасширеннаяПодсказка" id="999"/>
+						</LabelField>
+						<LabelField name="СписокПоддерживаемыхЗапасовОбеспечиваемыйПериод" id="994">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Обеспечиваемый период, дн</v8:content>
+								</v8:item>
+							</Title>
+							<Width>5</Width>
+							<ContextMenu name="СписокПоддерживаемыхЗапасовОбеспечиваемыйПериодКонтекстноеМеню" id="995"/>
+							<ExtendedTooltip name="СписокПоддерживаемыхЗапасовОбеспечиваемыйПериодРасширеннаяПодсказка" id="996"/>
+						</LabelField>
+						<LabelField name="СписокПоддерживаемыхЗапасовСхемаОбеспечения" id="1003">
+							<UserVisible>
+								<xr:Common>false</xr:Common>
+							</UserVisible>
+							<Width>5</Width>
+							<ContextMenu name="СписокПоддерживаемыхЗапасовСхемаОбеспеченияКонтекстноеМеню" id="1004"/>
+							<ExtendedTooltip name="СписокПоддерживаемыхЗапасовСхемаОбеспеченияРасширеннаяПодсказка" id="1005"/>
+						</LabelField>
+					</ChildItems>
+				</Table>
+				<UsualGroup name="ГруппаЛегенды" id="944">
+					<EnableContentChange>true</EnableContentChange>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Обозначения</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<Behavior>Collapsible</Behavior>
+					<ControlRepresentation>Button</ControlRepresentation>
+					<Representation>None</Representation>
+					<ExtendedTooltip name="ГруппаЛегендыРасширеннаяПодсказка" id="945"/>
+					<ChildItems>
+						<PictureField name="ЛегендаПоддержанияЗапасаДляНоменклатуры" id="1048">
+							<TitleLocation>None</TitleLocation>
+							<ToolTipRepresentation>ShowRight</ToolTipRepresentation>
+							<Width>2</Width>
+							<Height>1</Height>
+							<HorizontalStretch>false</HorizontalStretch>
+							<VerticalStretch>false</VerticalStretch>
+							<ValuesPicture>
+								<xr:Ref>CommonPicture.КоллекцияПараметрыПоддержанияЗапасов</xr:Ref>
+								<xr:LoadTransparent>false</xr:LoadTransparent>
+							</ValuesPicture>
+							<Border width="1">
+								<v8ui:style xsi:type="v8ui:ControlBorderType">WithoutBorder</v8ui:style>
+							</Border>
+							<FileDragMode>AsFile</FileDragMode>
+							<ContextMenu name="ЛегендаПоддержанияЗапасаДляНоменклатурыКонтекстноеМеню" id="1049"/>
+							<ExtendedTooltip name="ЛегендаПоддержанияЗапасаДляНоменклатурыРасширеннаяПодсказка" id="1050">
+								<AutoMaxWidth>false</AutoMaxWidth>
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>- настройка поддержания запасов для товара на складе</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+						</PictureField>
+						<PictureField name="ЛегендаПоддержанияЗапасаДляНоменклатурыВЦелом" id="1051">
+							<TitleLocation>None</TitleLocation>
+							<ToolTipRepresentation>ShowRight</ToolTipRepresentation>
+							<Width>2</Width>
+							<Height>1</Height>
+							<HorizontalStretch>false</HorizontalStretch>
+							<VerticalStretch>false</VerticalStretch>
+							<ValuesPicture>
+								<xr:Ref>CommonPicture.КоллекцияПараметрыПоддержанияЗапасов</xr:Ref>
+								<xr:LoadTransparent>false</xr:LoadTransparent>
+							</ValuesPicture>
+							<Border width="1">
+								<v8ui:style xsi:type="v8ui:ControlBorderType">WithoutBorder</v8ui:style>
+							</Border>
+							<FileDragMode>AsFile</FileDragMode>
+							<ContextMenu name="ЛегендаПоддержанияЗапасаДляНоменклатурыВЦеломКонтекстноеМеню" id="1052"/>
+							<ExtendedTooltip name="ЛегендаПоддержанияЗапасаДляНоменклатурыВЦеломРасширеннаяПодсказка" id="1053">
+								<AutoMaxWidth>false</AutoMaxWidth>
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>- настройка поддержания запасов для всех характеристик товара на складе, не требующих индивидуальной настройки</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+						</PictureField>
+						<PictureField name="ЛегендаПоддержанияЗапасаДляГруппы" id="1054">
+							<TitleLocation>None</TitleLocation>
+							<ToolTipRepresentation>ShowRight</ToolTipRepresentation>
+							<Width>2</Width>
+							<Height>1</Height>
+							<HorizontalStretch>false</HorizontalStretch>
+							<VerticalStretch>false</VerticalStretch>
+							<ValuesPicture>
+								<xr:Ref>CommonPicture.КоллекцияПараметрыПоддержанияЗапасов</xr:Ref>
+								<xr:LoadTransparent>false</xr:LoadTransparent>
+							</ValuesPicture>
+							<Border width="1">
+								<v8ui:style xsi:type="v8ui:ControlBorderType">WithoutBorder</v8ui:style>
+							</Border>
+							<FileDragMode>AsFile</FileDragMode>
+							<ContextMenu name="ЛегендаПоддержанияЗапасаДляГруппыКонтекстноеМеню" id="1055"/>
+							<ExtendedTooltip name="ЛегендаПоддержанияЗапасаДляГруппыРасширеннаяПодсказка" id="1056">
+								<AutoMaxWidth>false</AutoMaxWidth>
+								<Title formatted="false">
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>- произвольная группировка товаров на складах, имеющих одинаковые настройки поддержания запасов</v8:content>
+									</v8:item>
+								</Title>
+							</ExtendedTooltip>
+						</PictureField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes/>
+	<BaseForm version="2.21">
+		<WindowOpeningMode>DontBlock</WindowOpeningMode>
+		<AutoTitle>false</AutoTitle>
+		<Group>Vertical</Group>
+		<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+			<Autofill>false</Autofill>
+		</AutoCommandBar>
+		<ChildItems>
+			<UsualGroup name="ГруппаПоддержаниеЗапасов" id="518">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Поддержание запасов</v8:content>
+					</v8:item>
+				</Title>
+				<Group>Vertical</Group>
+				<Behavior>Usual</Behavior>
+				<Representation>None</Representation>
+				<ShowTitle>false</ShowTitle>
+				<ExtendedTooltip name="ГруппаПоддержаниеЗапасовРасширеннаяПодсказка" id="519"/>
+				<ChildItems>
+					<UsualGroup name="Отборы" id="120">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Отборы</v8:content>
+							</v8:item>
+						</Title>
+						<VerticalStretch>false</VerticalStretch>
+						<Group>Horizontal</Group>
+						<Behavior>Usual</Behavior>
+						<Representation>None</Representation>
+						<ShowTitle>false</ShowTitle>
+						<ExtendedTooltip name="ОтборыРасширеннаяПодсказка" id="121"/>
+						<ChildItems>
+							<InputField name="Формат" id="136">
+								<TitleLocation>Top</TitleLocation>
+								<Width>22</Width>
+								<HorizontalStretch>false</HorizontalStretch>
+								<ClearButton>true</ClearButton>
+								<OpenButton>false</OpenButton>
+								<InputHint>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Все</v8:content>
+									</v8:item>
+								</InputHint>
+								<ContextMenu name="ФорматКонтекстноеМеню" id="137"/>
+								<ExtendedTooltip name="ФорматРасширеннаяПодсказка" id="138"/>
+							</InputField>
+							<InputField name="Склад" id="549">
+								<TitleLocation>Top</TitleLocation>
+								<Width>22</Width>
+								<HorizontalStretch>false</HorizontalStretch>
+								<ClearButton>true</ClearButton>
+								<OpenButton>false</OpenButton>
+								<InputHint>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Все</v8:content>
+									</v8:item>
+								</InputHint>
+								<ContextMenu name="СкладКонтекстноеМеню" id="550"/>
+								<ExtendedTooltip name="СкладРасширеннаяПодсказка" id="551"/>
+							</InputField>
+							<InputField name="ТоварнаяКатегория" id="139">
+								<TitleLocation>Top</TitleLocation>
+								<Width>22</Width>
+								<HorizontalStretch>false</HorizontalStretch>
+								<ClearButton>true</ClearButton>
+								<OpenButton>false</OpenButton>
+								<InputHint>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Все</v8:content>
+									</v8:item>
+								</InputHint>
+								<ContextMenu name="ТоварнаяКатегорияКонтекстноеМеню" id="140"/>
+								<ExtendedTooltip name="ТоварнаяКатегорияРасширеннаяПодсказка" id="141"/>
+							</InputField>
+							<LabelField name="СостояниеРекомендаций" id="938">
+								<TitleLocation>None</TitleLocation>
+								<VerticalAlign>Bottom</VerticalAlign>
+								<VerticalStretch>true</VerticalStretch>
+								<TextColor>style:ТекстИнформационнойНадписи</TextColor>
+								<ContextMenu name="СостояниеРекомендацийКонтекстноеМеню" id="939"/>
+								<ExtendedTooltip name="СостояниеРекомендацийРасширеннаяПодсказка" id="940"/>
+							</LabelField>
+						</ChildItems>
+					</UsualGroup>
+					<UsualGroup name="Кнопки" id="930">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Кнопки</v8:content>
+							</v8:item>
+						</Title>
+						<Group>Horizontal</Group>
+						<Behavior>Usual</Behavior>
+						<Representation>None</Representation>
+						<ShowTitle>false</ShowTitle>
+						<ExtendedTooltip name="КнопкиРасширеннаяПодсказка" id="931"/>
+						<ChildItems>
+							<UsualGroup name="ГруппаПереключатель" id="932">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Переключатель</v8:content>
+									</v8:item>
+								</Title>
+								<Group>Horizontal</Group>
+								<Behavior>Usual</Behavior>
+								<Representation>None</Representation>
+								<ShowTitle>false</ShowTitle>
+								<ExtendedTooltip name="ГруппаПереключательРасширеннаяПодсказка" id="933"/>
+								<ChildItems>
+									<RadioButtonField name="РежимРекомендаций" id="927">
+										<TitleLocation>None</TitleLocation>
+										<RadioButtonType>Tumbler</RadioButtonType>
+										<ColumnsCount>2</ColumnsCount>
+										<ChoiceList>
+											<xr:Item>
+												<xr:Presentation/>
+												<xr:CheckState>0</xr:CheckState>
+												<xr:Value xsi:type="FormChoiceListDesTimeValue">
+													<Presentation>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Действующие параметры</v8:content>
+														</v8:item>
+													</Presentation>
+													<Value xsi:type="xs:decimal">0</Value>
+												</xr:Value>
+											</xr:Item>
+											<xr:Item>
+												<xr:Presentation/>
+												<xr:CheckState>0</xr:CheckState>
+												<xr:Value xsi:type="FormChoiceListDesTimeValue">
+													<Presentation>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Рекомендации по изменению</v8:content>
+														</v8:item>
+													</Presentation>
+													<Value xsi:type="xs:decimal">1</Value>
+												</xr:Value>
+											</xr:Item>
+										</ChoiceList>
+										<ContextMenu name="РежимРекомендацийКонтекстноеМеню" id="928"/>
+										<ExtendedTooltip name="РежимРекомендацийРасширеннаяПодсказка" id="929"/>
+									</RadioButtonField>
+								</ChildItems>
+							</UsualGroup>
+							<CommandBar name="КомандыСпискаПоддерживаемыхЗапасов" id="934">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Команды списка поддерживаемых запасов</v8:content>
+									</v8:item>
+								</Title>
+								<CommandSource>Item.СписокПоддерживаемыхЗапасов</CommandSource>
+								<ExtendedTooltip name="КомандыСпискаПоддерживаемыхЗапасовРасширеннаяПодсказка" id="935"/>
+								<ChildItems>
+									<Popup name="КомандыДобавитьТовар" id="895">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Добавить товары</v8:content>
+											</v8:item>
+										</Title>
+										<ExtendedTooltip name="КомандыДобавитьТоварРасширеннаяПодсказка" id="896"/>
+										<ChildItems>
+											<Button name="СписокПоддерживаемыхЗапасовПодобратьТовары" id="897">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="СписокПоддерживаемыхЗапасовПодобратьТоварыРасширеннаяПодсказка" id="898"/>
+											</Button>
+											<Button name="СписокПоддерживаемыхЗапасовДобавитьТоварыПоОтбору" id="899">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>По отбору</v8:content>
+													</v8:item>
+												</Title>
+												<ExtendedTooltip name="СписокПоддерживаемыхЗапасовДобавитьТоварыПоОтборуРасширеннаяПодсказка" id="900"/>
+											</Button>
+											<Button name="СписокПоддерживаемыхЗапасовЗагрузитьИзВнешнегоФайла" id="901">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="СписокПоддерживаемыхЗапасовЗагрузитьИзВнешнегоФайлаРасширеннаяПодсказка" id="902"/>
+											</Button>
+										</ChildItems>
+									</Popup>
+									<Button name="СписокПоддерживаемыхЗапасовУдалить" id="1046">
+										<Type>CommandBarButton</Type>
+										<CommandName>0</CommandName>
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Исключить из поддерживаемых запасов</v8:content>
+											</v8:item>
+										</Title>
+										<ExtendedTooltip name="СписокПоддерживаемыхЗапасовУдалитьРасширеннаяПодсказка" id="1047"/>
+									</Button>
+									<Popup name="КомандыГруппировка" id="214">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Группировка</v8:content>
+											</v8:item>
+										</Title>
+										<ExtendedTooltip name="КомандыГруппировкаРасширеннаяПодсказка" id="215"/>
+										<ChildItems>
+											<Button name="Сгруппировать" id="368">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="СгруппироватьРасширеннаяПодсказка" id="369"/>
+											</Button>
+											<Button name="ПеренестиВГруппировку" id="148">
+												<Type>CommandBarButton</Type>
+												<Representation>PictureAndText</Representation>
+												<CommandName>0</CommandName>
+												<Picture>
+													<xr:Ref>StdPicture.MoveItem</xr:Ref>
+													<xr:LoadTransparent>true</xr:LoadTransparent>
+												</Picture>
+												<ExtendedTooltip name="ПеренестиВГруппировкуРасширеннаяПодсказка" id="149"/>
+											</Button>
+											<Button name="ИсключитьИзГруппировки" id="170">
+												<Type>CommandBarButton</Type>
+												<Representation>Text</Representation>
+												<CommandName>0</CommandName>
+												<Picture>
+													<xr:Ref>CommonPicture.РазбитьСтроку</xr:Ref>
+													<xr:LoadTransparent>false</xr:LoadTransparent>
+												</Picture>
+												<ExtendedTooltip name="ИсключитьИзГруппировкиРасширеннаяПодсказка" id="171"/>
+											</Button>
+											<ButtonGroup name="СписокПоддерживаемыхЗапасовДляХарактеристик" id="905">
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Список поддерживаемых запасов для характеристик</v8:content>
+													</v8:item>
+												</Title>
+												<ExtendedTooltip name="СписокПоддерживаемыхЗапасовДляХарактеристикРасширеннаяПодсказка" id="906"/>
+												<ChildItems>
+													<Button name="СписокПоддерживаемыхЗапасовДобавитьХарактеристики" id="907">
+														<Type>CommandBarButton</Type>
+														<CommandName>0</CommandName>
+														<ExtendedTooltip name="СписокПоддерживаемыхЗапасовДобавитьХарактеристикиРасширеннаяПодсказка" id="908"/>
+													</Button>
+													<Button name="СписокПоддерживаемыхЗапасовУдалитьХарактеристики" id="909">
+														<Type>CommandBarButton</Type>
+														<CommandName>0</CommandName>
+														<ExtendedTooltip name="СписокПоддерживаемыхЗапасовУдалитьХарактеристикиРасширеннаяПодсказка" id="910"/>
+													</Button>
+												</ChildItems>
+											</ButtonGroup>
+										</ChildItems>
+									</Popup>
+									<Popup name="КомандыЗаполнить" id="505">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Заполнить</v8:content>
+											</v8:item>
+										</Title>
+										<ExtendedTooltip name="КомандыЗаполнитьРасширеннаяПодсказка" id="506"/>
+										<ChildItems>
+											<Button name="ЗаполнитьМетодОбеспечения" id="112">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<ExtendedTooltip name="ЗаполнитьМетодОбеспеченияРасширеннаяПодсказка" id="113"/>
+											</Button>
+											<ButtonGroup name="КомандыЗаполнитьЗапасы" id="102">
+												<Title>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>Команды заполнить запасы</v8:content>
+													</v8:item>
+												</Title>
+												<ExtendedTooltip name="КомандыЗаполнитьЗапасыРасширеннаяПодсказка" id="103"/>
+												<ChildItems>
+													<Button name="ЗаполнитьМинимальныйЗапас" id="106">
+														<Type>CommandBarButton</Type>
+														<CommandName>0</CommandName>
+														<ExtendedTooltip name="ЗаполнитьМинимальныйЗапасРасширеннаяПодсказка" id="107"/>
+													</Button>
+													<Button name="ЗаполнитьМаксимальныйЗапас" id="104">
+														<Type>CommandBarButton</Type>
+														<CommandName>0</CommandName>
+														<ExtendedTooltip name="ЗаполнитьМаксимальныйЗапасРасширеннаяПодсказка" id="105"/>
+													</Button>
+													<Button name="ЗаполнитьСтраховойЗапас" id="110">
+														<Type>CommandBarButton</Type>
+														<CommandName>0</CommandName>
+														<ExtendedTooltip name="ЗаполнитьСтраховойЗапасРасширеннаяПодсказка" id="111"/>
+													</Button>
+													<Button name="ЗаполнитьНормуПотребления" id="108">
+														<Type>CommandBarButton</Type>
+														<CommandName>0</CommandName>
+														<ExtendedTooltip name="ЗаполнитьНормуПотребленияРасширеннаяПодсказка" id="109"/>
+													</Button>
+													<Button name="ЗаполнитьОбеспечениеЗаказов" id="1027">
+														<Type>CommandBarButton</Type>
+														<CommandName>0</CommandName>
+														<ExtendedTooltip name="ЗаполнитьОбеспечениеЗаказовРасширеннаяПодсказка" id="1028"/>
+													</Button>
+												</ChildItems>
+											</ButtonGroup>
+										</ChildItems>
+									</Popup>
+									<Button name="РассчитатьРекомендацииИСтатистикуПотребления" id="1029">
+										<Type>CommandBarButton</Type>
+										<CommandName>0</CommandName>
+										<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+										<ExtendedTooltip name="РассчитатьРекомендацииИСтатистикуПотребленияРасширеннаяПодсказка" id="1030"/>
+									</Button>
+									<Button name="ОткрытьНастройкаРасчетаСреднедневногоПотребления" id="501">
+										<Type>CommandBarButton</Type>
+										<CommandName>0</CommandName>
+										<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+										<ExtendedTooltip name="ОткрытьНастройкаРасчетаСреднедневногоПотребленияРасширеннаяПодсказка" id="502"/>
+									</Button>
+									<ButtonGroup name="КомандыНастройкаСписка" id="1013">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Команды настройка списка</v8:content>
+											</v8:item>
+										</Title>
+										<ExtendedTooltip name="КомандыНастройкаСпискаРасширеннаяПодсказка" id="1014"/>
+										<ChildItems>
+											<Button name="СписокПоддерживаемыхЗапасовНастроитьСписокПоддерживаемыхЗапасов" id="1017">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+												<ExtendedTooltip name="СписокПоддерживаемыхЗапасовНастроитьСписокПоддерживаемыхЗапасовРасширеннаяПодсказка" id="1018"/>
+											</Button>
+											<Button name="СписокПоддерживаемыхЗапасовУстановитьСтандартныеНастройки" id="1015">
+												<Type>CommandBarButton</Type>
+												<CommandName>0</CommandName>
+												<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+												<ExtendedTooltip name="СписокПоддерживаемыхЗапасовУстановитьСтандартныеНастройкиРасширеннаяПодсказка" id="1016"/>
+											</Button>
+										</ChildItems>
+									</ButtonGroup>
+									<Popup name="КомандыРежимПросмотра" id="884">
+										<EnableContentChange>true</EnableContentChange>
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Режим просмотра</v8:content>
+											</v8:item>
+										</Title>
+										<Picture>
+											<xr:Ref>StdPicture.ListViewMode</xr:Ref>
+											<xr:LoadTransparent>true</xr:LoadTransparent>
+										</Picture>
+										<ExtendedTooltip name="КомандыРежимПросмотраРасширеннаяПодсказка" id="885"/>
+										<ChildItems>
+											<Button name="СписокПоддерживаемыхЗапасовРежимПросмотраИерархия" id="886">
+												<Type>CommandBarButton</Type>
+												<Check>true</Check>
+												<CommandName>0</CommandName>
+												<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+												<ExtendedTooltip name="СписокПоддерживаемыхЗапасовРежимПросмотраИерархияРасширеннаяПодсказка" id="887"/>
+											</Button>
+											<Button name="СписокПоддерживаемыхЗапасовРежимПросмотраСписок" id="888">
+												<Type>CommandBarButton</Type>
+												<Check>true</Check>
+												<CommandName>0</CommandName>
+												<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+												<ExtendedTooltip name="СписокПоддерживаемыхЗапасовРежимПросмотраСписокРасширеннаяПодсказка" id="889"/>
+											</Button>
+										</ChildItems>
+									</Popup>
+									<Button name="СписокПоддерживаемыхЗапасовИзменитьФорму" id="1040">
+										<Type>CommandBarButton</Type>
+										<CommandName>0</CommandName>
+										<ExtendedTooltip name="СписокПоддерживаемыхЗапасовИзменитьФормуРасширеннаяПодсказка" id="1041"/>
+									</Button>
+									<Button name="СписокПоддерживаемыхЗапасовСправка" id="1042">
+										<Type>CommandBarButton</Type>
+										<CommandName>0</CommandName>
+										<ExtendedTooltip name="СписокПоддерживаемыхЗапасовСправкаРасширеннаяПодсказка" id="1043"/>
+									</Button>
+								</ChildItems>
+							</CommandBar>
+						</ChildItems>
+					</UsualGroup>
+					<UsualGroup name="ГруппаПользовательскихНастроекСпискаПоддерживаемыхЗапасов" id="1009">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Пользовательских настроек списка поддерживаемых запасов</v8:content>
+							</v8:item>
+						</Title>
+						<ToolTip>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Группа пользовательских настроек списка способов обеспечения</v8:content>
+							</v8:item>
+						</ToolTip>
+						<Group>HorizontalIfPossible</Group>
+						<Behavior>Usual</Behavior>
+						<Representation>None</Representation>
+						<ShowTitle>false</ShowTitle>
+						<ExtendedTooltip name="ГруппаПользовательскихНастроекСпискаПоддерживаемыхЗапасовРасширеннаяПодсказка" id="1010"/>
+					</UsualGroup>
+					<Table name="СписокПоддерживаемыхЗапасов" id="823">
+						<HeightInTableRows>5</HeightInTableRows>
+						<RowSelectionMode>Cell</RowSelectionMode>
+						<EnableStartDrag>true</EnableStartDrag>
+						<FileDragMode>AsFile</FileDragMode>
+						<RowsPicture>
+							<xr:Ref>CommonPicture.КоллекцияПараметрыПоддержанияЗапасов</xr:Ref>
+							<xr:LoadTransparent>false</xr:LoadTransparent>
+						</RowsPicture>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Список поддерживаемых запасов</v8:content>
+							</v8:item>
+						</Title>
+						<AutoRefresh>false</AutoRefresh>
+						<AutoRefreshPeriod>60</AutoRefreshPeriod>
+						<Period>
+							<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+							<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+							<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+						</Period>
+						<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+						<RestoreCurrentRow>false</RestoreCurrentRow>
+						<TopLevelParent xsi:nil="true"/>
+						<ShowRoot>true</ShowRoot>
+						<AllowRootChoice>false</AllowRootChoice>
+						<UpdateOnDataChange>Auto</UpdateOnDataChange>
+						<UserSettingsGroup>ГруппаПользовательскихНастроекСпискаПоддерживаемыхЗапасов</UserSettingsGroup>
+						<ContextMenu name="СписокПоддерживаемыхЗапасовКонтекстноеМеню" id="824">
+							<ChildItems>
+								<ButtonGroup name="СписокПоддерживаемыхЗапасовКонтекстноеМенюКоманды" id="1036">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Список поддерживаемых запасов контекстное меню команды</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="СписокПоддерживаемыхЗапасовКонтекстноеМенюКомандыРасширеннаяПодсказка" id="1037"/>
+									<ChildItems>
+										<Button name="СписокПоддерживаемыхЗапасовКонтекстноеМенюУдалить" id="1044">
+											<Type>CommandBarButton</Type>
+											<CommandName>0</CommandName>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Исключить из поддерживаемых запасов</v8:content>
+												</v8:item>
+											</Title>
+											<ExtendedTooltip name="СписокПоддерживаемыхЗапасовКонтекстноеМенюУдалитьРасширеннаяПодсказка" id="1045"/>
+										</Button>
+										<Button name="СписокПоддерживаемыхЗапасовКонтекстноеМенюДобавитьХарактеристики" id="923">
+											<Type>CommandBarButton</Type>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="СписокПоддерживаемыхЗапасовКонтекстноеМенюДобавитьХарактеристикиРасширеннаяПодсказка" id="924"/>
+										</Button>
+										<Button name="СписокПоддерживаемыхЗапасовКонтекстноеМенюУдалитьХарактеристики" id="925">
+											<Type>CommandBarButton</Type>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="СписокПоддерживаемыхЗапасовКонтекстноеМенюУдалитьХарактеристикиРасширеннаяПодсказка" id="926"/>
+										</Button>
+									</ChildItems>
+								</ButtonGroup>
+							</ChildItems>
+						</ContextMenu>
+						<AutoCommandBar name="СписокПоддерживаемыхЗапасовКоманднаяПанель" id="825">
+							<Autofill>false</Autofill>
+						</AutoCommandBar>
+						<ExtendedTooltip name="СписокПоддерживаемыхЗапасовРасширеннаяПодсказка" id="826"/>
+						<SearchStringAddition name="СписокПоддерживаемыхЗапасовСтрокаПоиска" id="827">
+							<AdditionSource>
+								<Item>СписокПоддерживаемыхЗапасов</Item>
+								<Type>SearchStringRepresentation</Type>
+							</AdditionSource>
+							<ContextMenu name="СписокПоддерживаемыхЗапасовСтрокаПоискаКонтекстноеМеню" id="828"/>
+							<ExtendedTooltip name="СписокПоддерживаемыхЗапасовСтрокаПоискаРасширеннаяПодсказка" id="829"/>
+						</SearchStringAddition>
+						<ViewStatusAddition name="СписокПоддерживаемыхЗапасовСостояниеПросмотра" id="830">
+							<AdditionSource>
+								<Item>СписокПоддерживаемыхЗапасов</Item>
+								<Type>ViewStatusRepresentation</Type>
+							</AdditionSource>
+							<HorizontalLocation>Left</HorizontalLocation>
+							<ContextMenu name="СписокПоддерживаемыхЗапасовСостояниеПросмотраКонтекстноеМеню" id="831"/>
+							<ExtendedTooltip name="СписокПоддерживаемыхЗапасовСостояниеПросмотраРасширеннаяПодсказка" id="832"/>
+						</ViewStatusAddition>
+						<SearchControlAddition name="СписокПоддерживаемыхЗапасовУправлениеПоиском" id="833">
+							<AdditionSource>
+								<Item>СписокПоддерживаемыхЗапасов</Item>
+								<Type>SearchControl</Type>
+							</AdditionSource>
+							<ContextMenu name="СписокПоддерживаемыхЗапасовУправлениеПоискомКонтекстноеМеню" id="834"/>
+							<ExtendedTooltip name="СписокПоддерживаемыхЗапасовУправлениеПоискомРасширеннаяПодсказка" id="835"/>
+						</SearchControlAddition>
+						<ChildItems>
+							<ColumnGroup name="СписокПоддерживаемыхЗапасовГруппаИерархия" id="893">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Список поддерживаемых запасов группа иерархия</v8:content>
+									</v8:item>
+								</Title>
+								<Group>InCell</Group>
+								<FixingInTable>Left</FixingInTable>
+								<ExtendedTooltip name="СписокПоддерживаемыхЗапасовГруппаИерархияРасширеннаяПодсказка" id="894"/>
+								<ChildItems>
+									<CheckBoxField name="СписокПоддерживаемыхЗапасовЭтоГруппа" id="890">
+										<Visible>false</Visible>
+										<ReadOnly>true</ReadOnly>
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Это группа</v8:content>
+											</v8:item>
+										</Title>
+										<TitleLocation>None</TitleLocation>
+										<ToolTipRepresentation>None</ToolTipRepresentation>
+										<WarningOnEditRepresentation>DontShow</WarningOnEditRepresentation>
+										<EditMode>EnterOnInput</EditMode>
+										<ShowInHeader>false</ShowInHeader>
+										<ShowInFooter>false</ShowInFooter>
+										<AutoEditMode>true</AutoEditMode>
+										<ContextMenu name="СписокПоддерживаемыхЗапасовЭтоГруппаКонтекстноеМеню" id="891"/>
+										<ExtendedTooltip name="СписокПоддерживаемыхЗапасовЭтоГруппаРасширеннаяПодсказка" id="892"/>
+									</CheckBoxField>
+									<LabelField name="СписокПоддерживаемыхЗапасовНоменклатура" id="1019">
+										<Width>8</Width>
+										<ContextMenu name="СписокПоддерживаемыхЗапасовНоменклатураКонтекстноеМеню" id="1020"/>
+										<ExtendedTooltip name="СписокПоддерживаемыхЗапасовНоменклатураРасширеннаяПодсказка" id="1021"/>
+									</LabelField>
+									<LabelField name="СписокПоддерживаемыхЗапасовГруппировка" id="1022">
+										<ShowInHeader>false</ShowInHeader>
+										<ShowInFooter>false</ShowInFooter>
+										<Width>8</Width>
+										<ContextMenu name="СписокПоддерживаемыхЗапасовГруппировкаКонтекстноеМеню" id="1023"/>
+										<ExtendedTooltip name="СписокПоддерживаемыхЗапасовГруппировкаРасширеннаяПодсказка" id="1024"/>
+									</LabelField>
+								</ChildItems>
+							</ColumnGroup>
+							<LabelField name="СписокПоддерживаемыхЗапасовХарактеристика" id="875">
+								<FixingInTable>Left</FixingInTable>
+								<Width>12</Width>
+								<ContextMenu name="СписокПоддерживаемыхЗапасовХарактеристикаКонтекстноеМеню" id="876"/>
+								<ExtendedTooltip name="СписокПоддерживаемыхЗапасовХарактеристикаРасширеннаяПодсказка" id="877"/>
+							</LabelField>
+							<LabelField name="СписокПоддерживаемыхЗапасовЕдиницаИзмерения" id="941">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Ед. изм.</v8:content>
+									</v8:item>
+								</Title>
+								<FixingInTable>Left</FixingInTable>
+								<Width>8</Width>
+								<ContextMenu name="СписокПоддерживаемыхЗапасовЕдиницаИзмеренияКонтекстноеМеню" id="942"/>
+								<ExtendedTooltip name="СписокПоддерживаемыхЗапасовЕдиницаИзмеренияРасширеннаяПодсказка" id="943"/>
+							</LabelField>
+							<LabelField name="СписокПоддерживаемыхЗапасовСклад" id="863">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Склад</v8:content>
+									</v8:item>
+								</Title>
+								<FixingInTable>Left</FixingInTable>
+								<Width>8</Width>
+								<ContextMenu name="СписокПоддерживаемыхЗапасовСкладКонтекстноеМеню" id="864"/>
+								<ExtendedTooltip name="СписокПоддерживаемыхЗапасовСкладРасширеннаяПодсказка" id="865"/>
+							</LabelField>
+							<LabelField name="СписокПоддерживаемыхЗапасовРекомендация" id="955">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Рекомендация</v8:content>
+									</v8:item>
+								</Title>
+								<Width>12</Width>
+								<ContextMenu name="СписокПоддерживаемыхЗапасовРекомендацияКонтекстноеМеню" id="956"/>
+								<ExtendedTooltip name="СписокПоддерживаемыхЗапасовРекомендацияРасширеннаяПодсказка" id="957"/>
+							</LabelField>
+							<LabelField name="СписокПоддерживаемыхЗапасовПоддержаниеЗапаса" id="960">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Поддержание запаса</v8:content>
+									</v8:item>
+								</Title>
+								<Width>5</Width>
+								<ContextMenu name="СписокПоддерживаемыхЗапасовПоддержаниеЗапасаКонтекстноеМеню" id="961"/>
+								<ExtendedTooltip name="СписокПоддерживаемыхЗапасовПоддержаниеЗапасаРасширеннаяПодсказка" id="962"/>
+							</LabelField>
+							<LabelField name="СписокПоддерживаемыхЗапасовМинимальныйЗапас" id="963">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Минимальный запас</v8:content>
+									</v8:item>
+								</Title>
+								<Width>5</Width>
+								<Format>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>ЧДЦ=3; ЧН=0.000</v8:content>
+									</v8:item>
+								</Format>
+								<ContextMenu name="СписокПоддерживаемыхЗапасовМинимальныйЗапасКонтекстноеМеню" id="964"/>
+								<ExtendedTooltip name="СписокПоддерживаемыхЗапасовМинимальныйЗапасРасширеннаяПодсказка" id="965"/>
+							</LabelField>
+							<LabelField name="СписокПоддерживаемыхЗапасовМаксимальныйЗапас" id="966">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Максимальный запас</v8:content>
+									</v8:item>
+								</Title>
+								<Width>5</Width>
+								<Format>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>ЧДЦ=3; ЧН=0.000</v8:content>
+									</v8:item>
+								</Format>
+								<ContextMenu name="СписокПоддерживаемыхЗапасовМаксимальныйЗапасКонтекстноеМеню" id="967"/>
+								<ExtendedTooltip name="СписокПоддерживаемыхЗапасовМаксимальныйЗапасРасширеннаяПодсказка" id="968"/>
+							</LabelField>
+							<LabelField name="СписокПоддерживаемыхЗапасовСтраховойЗапас" id="969">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Страховой запас</v8:content>
+									</v8:item>
+								</Title>
+								<Width>5</Width>
+								<Format>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>ЧДЦ=3; ЧН=0.000</v8:content>
+									</v8:item>
+								</Format>
+								<ContextMenu name="СписокПоддерживаемыхЗапасовСтраховойЗапасКонтекстноеМеню" id="970"/>
+								<ExtendedTooltip name="СписокПоддерживаемыхЗапасовСтраховойЗапасРасширеннаяПодсказка" id="971"/>
+							</LabelField>
+							<LabelField name="СписокПоддерживаемыхЗапасовНормаПотребления" id="972">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Норма потребления</v8:content>
+									</v8:item>
+								</Title>
+								<Width>5</Width>
+								<Format>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>ЧДЦ=3; ЧН=0.000</v8:content>
+									</v8:item>
+								</Format>
+								<ContextMenu name="СписокПоддерживаемыхЗапасовНормаПотребленияКонтекстноеМеню" id="973"/>
+								<ExtendedTooltip name="СписокПоддерживаемыхЗапасовНормаПотребленияРасширеннаяПодсказка" id="974"/>
+							</LabelField>
+							<LabelField name="СписокПоддерживаемыхЗапасовОбеспечениеЗаказов" id="975">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Обеспечение заказов</v8:content>
+									</v8:item>
+								</Title>
+								<Width>5</Width>
+								<ContextMenu name="СписокПоддерживаемыхЗапасовОбеспечениеЗаказовКонтекстноеМеню" id="976"/>
+								<ExtendedTooltip name="СписокПоддерживаемыхЗапасовОбеспечениеЗаказовРасширеннаяПодсказка" id="977"/>
+							</LabelField>
+							<LabelField name="СписокПоддерживаемыхЗапасовСреднедневноеПотребление" id="978">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Среднедневное потребление</v8:content>
+									</v8:item>
+								</Title>
+								<Width>5</Width>
+								<Format>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>ЧДЦ=3; ЧН=0.000</v8:content>
+									</v8:item>
+								</Format>
+								<ContextMenu name="СписокПоддерживаемыхЗапасовСреднедневноеПотреблениеКонтекстноеМеню" id="979"/>
+								<ExtendedTooltip name="СписокПоддерживаемыхЗапасовСреднедневноеПотреблениеРасширеннаяПодсказка" id="980"/>
+							</LabelField>
+							<LabelField name="СписокПоддерживаемыхЗапасовОтклонениеПотребления" id="981">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Отклонение потребления, %</v8:content>
+									</v8:item>
+								</Title>
+								<Width>5</Width>
+								<Format>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>ЧДЦ=2; ЧН=0.00</v8:content>
+									</v8:item>
+								</Format>
+								<ContextMenu name="СписокПоддерживаемыхЗапасовОтклонениеПотребленияКонтекстноеМеню" id="982"/>
+								<ExtendedTooltip name="СписокПоддерживаемыхЗапасовОтклонениеПотребленияРасширеннаяПодсказка" id="983"/>
+							</LabelField>
+							<LabelField name="СписокПоддерживаемыхЗапасовСпособОбеспечения" id="1000">
+								<UserVisible>
+									<xr:Common>false</xr:Common>
+								</UserVisible>
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Способ обеспечения</v8:content>
+									</v8:item>
+								</Title>
+								<Width>5</Width>
+								<ContextMenu name="СписокПоддерживаемыхЗапасовСпособОбеспеченияКонтекстноеМеню" id="1001"/>
+								<ExtendedTooltip name="СписокПоддерживаемыхЗапасовСпособОбеспеченияРасширеннаяПодсказка" id="1002"/>
+							</LabelField>
+							<LabelField name="СписокПоддерживаемыхЗапасовИсточникОбеспечения" id="988">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Источник обеспечения</v8:content>
+									</v8:item>
+								</Title>
+								<Width>5</Width>
+								<ContextMenu name="СписокПоддерживаемыхЗапасовИсточникОбеспеченияКонтекстноеМеню" id="989"/>
+								<ExtendedTooltip name="СписокПоддерживаемыхЗапасовИсточникОбеспеченияРасширеннаяПодсказка" id="990"/>
+							</LabelField>
+							<LabelField name="СписокПоддерживаемыхЗапасовСрокПоставки" id="997">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Срок поставки, дн.</v8:content>
+									</v8:item>
+								</Title>
+								<Width>5</Width>
+								<ContextMenu name="СписокПоддерживаемыхЗапасовСрокПоставкиКонтекстноеМеню" id="998"/>
+								<ExtendedTooltip name="СписокПоддерживаемыхЗапасовСрокПоставкиРасширеннаяПодсказка" id="999"/>
+							</LabelField>
+							<LabelField name="СписокПоддерживаемыхЗапасовОбеспечиваемыйПериод" id="994">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Обеспечиваемый период, дн</v8:content>
+									</v8:item>
+								</Title>
+								<Width>5</Width>
+								<ContextMenu name="СписокПоддерживаемыхЗапасовОбеспечиваемыйПериодКонтекстноеМеню" id="995"/>
+								<ExtendedTooltip name="СписокПоддерживаемыхЗапасовОбеспечиваемыйПериодРасширеннаяПодсказка" id="996"/>
+							</LabelField>
+							<LabelField name="СписокПоддерживаемыхЗапасовСхемаОбеспечения" id="1003">
+								<UserVisible>
+									<xr:Common>false</xr:Common>
+								</UserVisible>
+								<Width>5</Width>
+								<ContextMenu name="СписокПоддерживаемыхЗапасовСхемаОбеспеченияКонтекстноеМеню" id="1004"/>
+								<ExtendedTooltip name="СписокПоддерживаемыхЗапасовСхемаОбеспеченияРасширеннаяПодсказка" id="1005"/>
+							</LabelField>
+						</ChildItems>
+					</Table>
+					<UsualGroup name="ГруппаЛегенды" id="944">
+						<EnableContentChange>true</EnableContentChange>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Обозначения</v8:content>
+							</v8:item>
+						</Title>
+						<Group>Vertical</Group>
+						<Behavior>Collapsible</Behavior>
+						<ControlRepresentation>Button</ControlRepresentation>
+						<Representation>None</Representation>
+						<ExtendedTooltip name="ГруппаЛегендыРасширеннаяПодсказка" id="945"/>
+						<ChildItems>
+							<PictureField name="ЛегендаПоддержанияЗапасаДляНоменклатуры" id="1048">
+								<TitleLocation>None</TitleLocation>
+								<ToolTipRepresentation>ShowRight</ToolTipRepresentation>
+								<Width>2</Width>
+								<Height>1</Height>
+								<HorizontalStretch>false</HorizontalStretch>
+								<VerticalStretch>false</VerticalStretch>
+								<ValuesPicture>
+									<xr:Ref>CommonPicture.КоллекцияПараметрыПоддержанияЗапасов</xr:Ref>
+									<xr:LoadTransparent>false</xr:LoadTransparent>
+								</ValuesPicture>
+								<Border width="1">
+									<v8ui:style xsi:type="v8ui:ControlBorderType">WithoutBorder</v8ui:style>
+								</Border>
+								<FileDragMode>AsFile</FileDragMode>
+								<ContextMenu name="ЛегендаПоддержанияЗапасаДляНоменклатурыКонтекстноеМеню" id="1049"/>
+								<ExtendedTooltip name="ЛегендаПоддержанияЗапасаДляНоменклатурыРасширеннаяПодсказка" id="1050">
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>- настройка поддержания запасов для товара на складе</v8:content>
+										</v8:item>
+									</Title>
+								</ExtendedTooltip>
+							</PictureField>
+							<PictureField name="ЛегендаПоддержанияЗапасаДляНоменклатурыВЦелом" id="1051">
+								<TitleLocation>None</TitleLocation>
+								<ToolTipRepresentation>ShowRight</ToolTipRepresentation>
+								<Width>2</Width>
+								<Height>1</Height>
+								<HorizontalStretch>false</HorizontalStretch>
+								<VerticalStretch>false</VerticalStretch>
+								<ValuesPicture>
+									<xr:Ref>CommonPicture.КоллекцияПараметрыПоддержанияЗапасов</xr:Ref>
+									<xr:LoadTransparent>false</xr:LoadTransparent>
+								</ValuesPicture>
+								<Border width="1">
+									<v8ui:style xsi:type="v8ui:ControlBorderType">WithoutBorder</v8ui:style>
+								</Border>
+								<FileDragMode>AsFile</FileDragMode>
+								<ContextMenu name="ЛегендаПоддержанияЗапасаДляНоменклатурыВЦеломКонтекстноеМеню" id="1052"/>
+								<ExtendedTooltip name="ЛегендаПоддержанияЗапасаДляНоменклатурыВЦеломРасширеннаяПодсказка" id="1053">
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>- настройка поддержания запасов для всех характеристик товара на складе, не требующих индивидуальной настройки</v8:content>
+										</v8:item>
+									</Title>
+								</ExtendedTooltip>
+							</PictureField>
+							<PictureField name="ЛегендаПоддержанияЗапасаДляГруппы" id="1054">
+								<TitleLocation>None</TitleLocation>
+								<ToolTipRepresentation>ShowRight</ToolTipRepresentation>
+								<Width>2</Width>
+								<Height>1</Height>
+								<HorizontalStretch>false</HorizontalStretch>
+								<VerticalStretch>false</VerticalStretch>
+								<ValuesPicture>
+									<xr:Ref>CommonPicture.КоллекцияПараметрыПоддержанияЗапасов</xr:Ref>
+									<xr:LoadTransparent>false</xr:LoadTransparent>
+								</ValuesPicture>
+								<Border width="1">
+									<v8ui:style xsi:type="v8ui:ControlBorderType">WithoutBorder</v8ui:style>
+								</Border>
+								<FileDragMode>AsFile</FileDragMode>
+								<ContextMenu name="ЛегендаПоддержанияЗапасаДляГруппыКонтекстноеМеню" id="1055"/>
+								<ExtendedTooltip name="ЛегендаПоддержанияЗапасаДляГруппыРасширеннаяПодсказка" id="1056">
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>- произвольная группировка товаров на складах, имеющих одинаковые настройки поддержания запасов</v8:content>
+										</v8:item>
+									</Title>
+								</ExtendedTooltip>
+							</PictureField>
+						</ChildItems>
+					</UsualGroup>
+				</ChildItems>
+			</UsualGroup>
+		</ChildItems>
+		<Attributes/>
+	</BaseForm>
+</Form>

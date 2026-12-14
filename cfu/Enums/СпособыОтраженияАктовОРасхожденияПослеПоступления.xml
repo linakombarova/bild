@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Enum uuid="74eb3c17-9f73-425b-885c-50c057749934">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.СпособыОтраженияАктовОРасхожденияПослеПоступления" category="Ref">
+				<xr:TypeId>233417ba-4592-458f-bc9a-13bba7d7778e</xr:TypeId>
+				<xr:ValueId>cf2a6b6d-0ee6-4a10-aaad-cc08265cc16a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.СпособыОтраженияАктовОРасхожденияПослеПоступления" category="Manager">
+				<xr:TypeId>baddea81-797c-47a0-bd2f-75beafd0627c</xr:TypeId>
+				<xr:ValueId>80c0dce9-c257-4927-b4a3-166cf8e124b5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.СпособыОтраженияАктовОРасхожденияПослеПоступления" category="List">
+				<xr:TypeId>5210503e-b545-450f-aba9-8003d0687a38</xr:TypeId>
+				<xr:ValueId>46db8f4a-f62a-4077-a345-93827e6ea097</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СпособыОтраженияАктовОРасхожденияПослеПоступления</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>014a1ba2-9544-46c8-822a-aad0120847fa</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<EnumValue uuid="35ba168b-2257-435b-94d7-13b73aad7376">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ИсправлениеПервичныхДокументов</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>607ae4cb-c596-41ab-9bce-863fe171f27f</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="de9299e2-978d-4178-8a0a-3410c7525256">
+				<InternalInfo/>
+				<Properties>
+					<ObjectBelonging>Adopted</ObjectBelonging>
+					<Name>ОформлениеКорректировокПоступления</Name>
+					<Comment/>
+					<ExtendedConfigurationObject>0e9b52c9-09a5-4d07-a40b-f60160fb2b84</ExtendedConfigurationObject>
+				</Properties>
+			</EnumValue>
+		</ChildObjects>
+	</Enum>
+</MetaDataObject>

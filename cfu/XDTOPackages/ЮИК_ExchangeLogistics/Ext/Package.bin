@@ -1,0 +1,207 @@
+﻿<package xmlns="http://v8.1c.ru/8.1/xdto" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" targetNamespace="http://uik.su/bild/logistics" elementFormQualified="true" attributeFormQualified="false">
+	<valueType name="BooleanSimple" base="xs:boolean" variety="Atomic"/>
+	<valueType name="DateSimple" base="xs:date" variety="Atomic"/>
+	<valueType name="DateTimeSimple" base="xs:dateTime" variety="Atomic"/>
+	<valueType name="DecimalSimple" base="xs:decimal" variety="Atomic"/>
+	<valueType name="IntegerSimple" base="xs:integer" variety="Atomic"/>
+	<valueType name="StringSimple" base="xs:string" variety="Atomic"/>
+	<objectType name="ChekConnect">
+		<property xmlns:d3p1="http://uik.su/bild/logistics" name="ResultReport" type="d3p1:ResultReport"/>
+	</objectType>
+	<objectType name="Company">
+		<property name="CollectionId" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36"/>
+		</property>
+		<property name="Metadata" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Id" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36" minLength="36" maxLength="36"/>
+		</property>
+		<property name="Code" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Name" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="FullName" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="INN" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic"/>
+		</property>
+		<property name="KPP" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic"/>
+		</property>
+	</objectType>
+	<objectType name="Document">
+		<property name="Metadata" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Id" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36" minLength="36" maxLength="36"/>
+		</property>
+		<property name="Type" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic">
+				<enumeration>ВозвратТМЦ</enumeration>
+				<enumeration>ПриемкаТМЦ</enumeration>
+				<enumeration>ОтгрузкаТМЦ</enumeration>
+				<enumeration xsi:type="xs:string">ПеремещениеТМЦ</enumeration>
+			</typeDef>
+		</property>
+		<property name="Number" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Date" type="xs:dateTime" lowerBound="0" form="Attribute"/>
+		<property name="Comment" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" maxLength="255"/>
+		</property>
+		<property name="Action" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic">
+				<enumeration>CREATE</enumeration>
+				<enumeration>DELETE</enumeration>
+			</typeDef>
+		</property>
+		<property name="Size" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property name="DeliveryDate" type="xs:date" lowerBound="0" form="Attribute"/>
+		<property name="User" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Displacement" type="xs:boolean" lowerBound="0" form="Attribute"/>
+		<property name="Safekeeping" type="xs:boolean" lowerBound="0" form="Attribute"/>
+		<property name="Barcode" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="http://uik.su/bild/logistics" name="Company" type="d3p1:Company" lowerBound="0"/>
+		<property xmlns:d3p1="http://uik.su/bild/logistics" name="Warehouse" type="d3p1:Warehouse" lowerBound="0"/>
+		<property xmlns:d3p1="http://uik.su/bild/logistics" name="Partner" type="d3p1:Partner" lowerBound="0"/>
+		<property xmlns:d3p1="http://uik.su/bild/logistics" name="WarehouseSender" type="d3p1:Warehouse" lowerBound="0"/>
+		<property xmlns:d3p1="http://uik.su/bild/logistics" name="Planning" type="d3p1:Planning" lowerBound="0"/>
+		<property xmlns:d3p1="http://uik.su/bild/logistics" name="RowsTable" type="d3p1:RowTable" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="DocumentWarehouse" ordered="false" sequenced="true">
+		<property xmlns:d3p1="http://uik.su/bild/logistics" name="Metadata" type="d3p1:StringSimple" lowerBound="0" form="Attribute"/>
+		<property name="Id" lowerBound="0" form="Attribute">
+			<typeDef xmlns:d4p1="http://uik.su/bild/logistics" xsi:type="ValueType" base="d4p1:StringSimple" variety="Atomic"/>
+		</property>
+		<property name="DateAcceptance" type="xs:dateTime" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="http://uik.su/bild/logistics" name="RowsTable" type="d3p1:RowTableWarehouse" lowerBound="0" upperBound="-1"/>
+		<property xmlns:d3p1="http://uik.su/bild/logistics" name="Status" type="d3p1:DecimalSimple" lowerBound="0" form="Attribute"/>
+	</objectType>
+	<objectType name="Good">
+		<property name="CollectionId" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36"/>
+		</property>
+		<property name="Metadata" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Id" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36" minLength="36" maxLength="36"/>
+		</property>
+		<property name="Code" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Article" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Name" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="FullName" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Barcode" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Sale" type="xs:boolean" lowerBound="0" form="Attribute"/>
+		<property name="Country" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="KeepingComponents" type="xs:boolean" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="http://uik.su/bild/logistics" name="Manufacturer" type="d3p1:Manufacturer" lowerBound="0"/>
+		<property xmlns:d3p1="http://uik.su/bild/logistics" name="Pack" type="d3p1:Pack" lowerBound="0"/>
+		<property xmlns:d3p1="http://uik.su/bild/logistics" name="Warehouse" type="d3p1:Warehouse" lowerBound="0"/>
+		<property xmlns:d3p1="http://uik.su/bild/logistics" name="SetCompositions" type="d3p1:SetComposition" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="GoodWarehouse">
+		<property name="CollectionId" lowerBound="0" form="Attribute">
+			<typeDef xmlns:d4p1="http://uik.su/bild/logistics" xsi:type="ValueType" base="d4p1:StringSimple" variety="Atomic"/>
+		</property>
+		<property xmlns:d3p1="http://uik.su/bild/logistics" name="Metadata" type="d3p1:StringSimple" lowerBound="0" form="Attribute"/>
+		<property name="Id" lowerBound="0" form="Attribute">
+			<typeDef xmlns:d4p1="http://uik.su/bild/logistics" xsi:type="ValueType" base="d4p1:StringSimple" variety="Atomic"/>
+		</property>
+	</objectType>
+	<objectType name="Manufacturer">
+		<property name="CollectionId" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36"/>
+		</property>
+		<property name="Metadata" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Id" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36" minLength="36" maxLength="36"/>
+		</property>
+		<property name="Code" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Name" type="xs:string" lowerBound="0" form="Attribute"/>
+	</objectType>
+	<objectType name="Pack">
+		<property name="CollectionId" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36"/>
+		</property>
+		<property name="Code" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Name" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Size" type="xs:decimal" lowerBound="0" form="Attribute"/>
+	</objectType>
+	<objectType name="Partner">
+		<property name="CollectionId" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36"/>
+		</property>
+		<property name="Metadata" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Id" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36" minLength="36" maxLength="36"/>
+		</property>
+		<property name="Code" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Name" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="FullName" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="INN" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic"/>
+		</property>
+		<property name="KPP" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic"/>
+		</property>
+	</objectType>
+	<objectType name="Planning">
+		<property name="DateDelivery" type="xs:date" lowerBound="0" form="Attribute"/>
+		<property name="DateStart" type="xs:dateTime" lowerBound="0" form="Attribute"/>
+		<property name="DateFinish" type="xs:dateTime" lowerBound="0" form="Attribute"/>
+		<property name="Team" type="xs:integer" lowerBound="0" form="Attribute"/>
+	</objectType>
+	<objectType name="Result">
+		<property name="MessageNumber" type="xs:integer" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="http://uik.su/bild/logistics" name="Goods" type="d3p1:Good" lowerBound="0" upperBound="-1"/>
+		<property xmlns:d3p1="http://uik.su/bild/logistics" name="Partners" type="d3p1:Partner" lowerBound="0" upperBound="-1"/>
+		<property xmlns:d3p1="http://uik.su/bild/logistics" name="Companies" type="d3p1:Company" lowerBound="0" upperBound="-1"/>
+		<property xmlns:d3p1="http://uik.su/bild/logistics" name="Manufacturers" type="d3p1:Manufacturer" lowerBound="0" upperBound="-1"/>
+		<property xmlns:d3p1="http://uik.su/bild/logistics" name="Warehouses" type="d3p1:Warehouse" lowerBound="0" upperBound="-1"/>
+		<property xmlns:d3p1="http://uik.su/bild/logistics" name="Documents" type="d3p1:Document" lowerBound="0" upperBound="-1"/>
+		<property xmlns:d3p1="http://uik.su/bild/logistics" name="ResultReport" type="d3p1:ResultReport"/>
+	</objectType>
+	<objectType name="ResultReport">
+		<property name="Success" type="xs:boolean" lowerBound="0" form="Attribute"/>
+		<property name="Message" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="MessageNumber" type="xs:integer" lowerBound="0" form="Attribute"/>
+	</objectType>
+	<objectType name="ResultWarehouse">
+		<property xmlns:d3p1="http://uik.su/bild/logistics" name="MessageNumber" type="d3p1:IntegerSimple" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="http://uik.su/bild/logistics" name="Documents" type="d3p1:DocumentWarehouse" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="RowTable">
+		<property name="DocumentId" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36" minLength="36" maxLength="36"/>
+		</property>
+		<property name="LineNumber" type="xs:integer" lowerBound="0" form="Attribute"/>
+		<property name="Quantity" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="http://uik.su/bild/logistics" name="Good" type="d3p1:Good"/>
+	</objectType>
+	<objectType name="RowTableWarehouse">
+		<property name="CollectionId" lowerBound="0" form="Attribute">
+			<typeDef xmlns:d4p1="http://uik.su/bild/logistics" xsi:type="ValueType" base="d4p1:StringSimple" variety="Atomic"/>
+		</property>
+		<property name="DocumentId" lowerBound="0" form="Attribute">
+			<typeDef xmlns:d4p1="http://uik.su/bild/logistics" xsi:type="ValueType" base="d4p1:StringSimple" variety="Atomic"/>
+		</property>
+		<property xmlns:d3p1="http://uik.su/bild/logistics" name="Quantity" type="d3p1:DecimalSimple" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="http://uik.su/bild/logistics" name="Good" type="d3p1:GoodWarehouse"/>
+	</objectType>
+	<objectType name="SetComposition">
+		<property name="CollectionId" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36"/>
+		</property>
+		<property name="SetId" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36"/>
+		</property>
+		<property name="LineNumber" type="xs:integer" lowerBound="0" form="Attribute"/>
+		<property name="Quantity" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="http://uik.su/bild/logistics" name="Good" type="d3p1:Good"/>
+	</objectType>
+	<objectType name="Warehouse">
+		<property name="CollectionId" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36"/>
+		</property>
+		<property name="Metadata" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Id" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36" minLength="36" maxLength="36"/>
+		</property>
+		<property name="Code" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Name" type="xs:string" lowerBound="0" form="Attribute"/>
+	</objectType>
+</package>

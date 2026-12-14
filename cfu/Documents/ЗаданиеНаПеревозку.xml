@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Document uuid="7f6d506e-8eac-4dc5-a35a-fe603786c04e">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.ЗаданиеНаПеревозку" category="Object">
+				<xr:TypeId>573ae1ad-8187-4e0c-9a86-ada6b17289db</xr:TypeId>
+				<xr:ValueId>86334a5a-dc18-4fd3-88a2-39dd873aef00</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.ЗаданиеНаПеревозку" category="Ref">
+				<xr:TypeId>55c89765-7b5e-4060-9927-26e71c6f164c</xr:TypeId>
+				<xr:ValueId>0f2aaa42-df3f-4c67-a980-e9dda276396f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.ЗаданиеНаПеревозку" category="Selection">
+				<xr:TypeId>a87c5220-8244-487e-ba98-073c7d6333bf</xr:TypeId>
+				<xr:ValueId>8efd82b3-cce1-43dc-bad5-bffe1fce166a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.ЗаданиеНаПеревозку" category="List">
+				<xr:TypeId>7c12d8a3-ec8b-44fa-a75b-eb410c90e836</xr:TypeId>
+				<xr:ValueId>a1314766-2f2c-46cc-bc4b-428e8ea4be6c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.ЗаданиеНаПеревозку" category="Manager">
+				<xr:TypeId>466b713b-2fe1-410b-aa29-c78dd7cac0dd</xr:TypeId>
+				<xr:ValueId>25476578-0626-44f1-b7e2-769f67fa4355</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ЗаданиеНаПеревозку</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>d371a3f9-8a6a-4f41-8820-d9a12b2d57af</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects/>
+	</Document>
+</MetaDataObject>

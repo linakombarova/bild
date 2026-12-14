@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Enum uuid="77bab0bc-76fe-4756-9227-4f82a1d9d555">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.ВариантыОкругления" category="Ref">
+				<xr:TypeId>6772b1d7-a294-4814-8157-137c945e5c0f</xr:TypeId>
+				<xr:ValueId>421352dc-036d-4a57-b194-b79c47487cc5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.ВариантыОкругления" category="Manager">
+				<xr:TypeId>e3661ef2-893a-4dc6-87b6-896433edb38b</xr:TypeId>
+				<xr:ValueId>4ccfdbd2-ef11-43ba-8115-8d6c65638afa</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.ВариантыОкругления" category="List">
+				<xr:TypeId>ca1bfa7d-afd5-4d22-964a-b58a1b42ff23</xr:TypeId>
+				<xr:ValueId>f73485bb-88d8-4ec4-b2ab-73adbf58703d</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВариантыОкругления</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>ef79600a-f8ca-47e5-bfed-2e7d6e7fc479</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Enum>
+</MetaDataObject>

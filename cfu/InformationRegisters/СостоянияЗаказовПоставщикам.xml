@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<InformationRegister uuid="7a01e907-66cf-466e-9a48-0884f4a2dbda">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.СостоянияЗаказовПоставщикам" category="Record">
+				<xr:TypeId>1998ec4b-634d-4f07-a6cb-135cac8da859</xr:TypeId>
+				<xr:ValueId>17fb55f1-d7e0-455e-b24d-c7f7fefe217e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.СостоянияЗаказовПоставщикам" category="Manager">
+				<xr:TypeId>edb74377-94d9-4126-8a4a-07f31a17cb0c</xr:TypeId>
+				<xr:ValueId>95f4b731-d42c-4096-8cf2-144743894ee5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.СостоянияЗаказовПоставщикам" category="Selection">
+				<xr:TypeId>bc0b5532-1009-4518-80ac-7e8811fb2891</xr:TypeId>
+				<xr:ValueId>6340b6a3-3ee2-4351-9ef4-4f5380f0ce5d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.СостоянияЗаказовПоставщикам" category="List">
+				<xr:TypeId>aeba47d6-fb26-4265-a742-39b7d2e6f873</xr:TypeId>
+				<xr:ValueId>7f8c2cc3-7ead-4d18-9a84-12be6b72e0db</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.СостоянияЗаказовПоставщикам" category="RecordSet">
+				<xr:TypeId>e0f53987-ff81-4c6e-bbc0-b5df3a8848ed</xr:TypeId>
+				<xr:ValueId>941064d4-0676-4d7c-8bda-c1b4725ed9d5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.СостоянияЗаказовПоставщикам" category="RecordKey">
+				<xr:TypeId>4c15bdd2-7dcf-497f-89d9-90a6361a9766</xr:TypeId>
+				<xr:ValueId>5c76e700-2701-4bd1-bb16-7504d66ead83</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.СостоянияЗаказовПоставщикам" category="RecordManager">
+				<xr:TypeId>4e029a28-b13d-4c16-bfa5-35ae44cc398c</xr:TypeId>
+				<xr:ValueId>0a584a2b-7ca7-4335-9890-e6a22d3a760b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ManagerModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СостоянияЗаказовПоставщикам</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>68dc1454-631b-45f1-aaa5-388c0b6f5913</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Nonperiodical</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects/>
+	</InformationRegister>
+</MetaDataObject>

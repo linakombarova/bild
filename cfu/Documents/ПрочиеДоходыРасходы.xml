@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Document uuid="88b51874-73ec-41d8-89d6-067ce2eab139">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.ПрочиеДоходыРасходы" category="Object">
+				<xr:TypeId>876629fc-8795-42fc-924c-7e0a38059b14</xr:TypeId>
+				<xr:ValueId>636112fe-f878-4850-be7d-7aeb83f876aa</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.ПрочиеДоходыРасходы" category="Ref">
+				<xr:TypeId>b8f5aa6d-b53e-451c-971e-5bad08a7f93b</xr:TypeId>
+				<xr:ValueId>07b99c2f-26df-4e79-9e63-896927907e1d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.ПрочиеДоходыРасходы" category="Selection">
+				<xr:TypeId>e3b8cf44-f595-46dc-b345-547760958c2b</xr:TypeId>
+				<xr:ValueId>cbf9f333-ca39-4338-a7a8-4e0269eb0e94</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.ПрочиеДоходыРасходы" category="List">
+				<xr:TypeId>c8716e01-9cfa-460a-9214-44cfe1b4d8d4</xr:TypeId>
+				<xr:ValueId>5e7de8ab-0343-4557-99e0-e4352d7bcea9</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.ПрочиеДоходыРасходы" category="Manager">
+				<xr:TypeId>b727b4cf-ce37-45f0-b4ba-cdade340c1b3</xr:TypeId>
+				<xr:ValueId>6f33b513-8bf5-43fd-8d79-017a5539b5da</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ПрочиеДоходыРасходы</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>59e930f5-213f-4dac-96fa-b6988ca7380e</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects/>
+	</Document>
+</MetaDataObject>

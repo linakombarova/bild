@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Document uuid="b132a801-1f79-4327-b9a6-050a66b9d4a2">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.СверкаВзаиморасчетов2_4" category="Object">
+				<xr:TypeId>88eebc34-4db3-4545-922d-f2e72a7f6861</xr:TypeId>
+				<xr:ValueId>29981d80-a608-4642-a18b-247ac322927f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.СверкаВзаиморасчетов2_4" category="Ref">
+				<xr:TypeId>c9652d76-d784-4fd3-8dab-1a1ae629d3e8</xr:TypeId>
+				<xr:ValueId>5e705ce2-cb4a-4520-a764-c440b356f708</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.СверкаВзаиморасчетов2_4" category="Selection">
+				<xr:TypeId>9fc35af3-7bab-451f-8d50-7313d7676f27</xr:TypeId>
+				<xr:ValueId>ad6f035c-2234-4da4-b8cb-8a4f1b57d03b</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.СверкаВзаиморасчетов2_4" category="List">
+				<xr:TypeId>8d1e5345-5285-436e-9761-54edae3f4d54</xr:TypeId>
+				<xr:ValueId>7e680047-5b6a-4c35-97ba-a05fa852828a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.СверкаВзаиморасчетов2_4" category="Manager">
+				<xr:TypeId>785c90ef-8827-4ccc-baa8-cfc803961c49</xr:TypeId>
+				<xr:ValueId>1b7743cf-fe31-42e3-9c9e-e1670c4c98a6</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ManagerModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СверкаВзаиморасчетов2_4</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>4d4f485d-952a-4cb3-a5a4-ebcb15b9dff3</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<Form>НастройкаПечати</Form>
+			<Template>ЮИК_MXL_АктСверкиВзаимныхРасчетов</Template>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

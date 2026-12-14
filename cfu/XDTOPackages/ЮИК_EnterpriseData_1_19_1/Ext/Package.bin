@@ -1,0 +1,6 @@
+﻿<package xmlns="http://v8.1c.ru/8.1/xdto" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" targetNamespace="http://uik.su/bild/EnterpriseData/1.19">
+	<import namespace="http://v8.1c.ru/edi/edi_stnd/EnterpriseData/1.19"/>
+	<objectType xmlns:d2p1="http://v8.1c.ru/edi/edi_stnd/EnterpriseData/1.19" name="КлючевыеСвойстваКонтрагент" base="d2p1:КлючевыеСвойстваКонтрагент" open="true" sequenced="true">
+		<d3p1:property xmlns:d3p1="http://v8.1c.ru/8.1/xdto" name="КодКомплекса" type="xs:int" nillable="true" default="0" d3p1:qualified="true"/>
+	</objectType>
+</package>

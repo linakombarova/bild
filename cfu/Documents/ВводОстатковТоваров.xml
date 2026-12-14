@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Document uuid="ed715cbf-7895-4e35-9d49-72c734420122">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.ВводОстатковТоваров" category="Object">
+				<xr:TypeId>f566560a-9e05-4553-a3e4-c868c0719b95</xr:TypeId>
+				<xr:ValueId>3890cb1d-52fd-407e-8418-bc9de4850e43</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.ВводОстатковТоваров" category="Ref">
+				<xr:TypeId>fac0d998-ed39-47d7-bd9f-3f4abd1679f6</xr:TypeId>
+				<xr:ValueId>dcc7010e-f2fc-4d37-8402-3ada9fc2f990</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.ВводОстатковТоваров" category="Selection">
+				<xr:TypeId>d0e982a7-f555-44d2-8da7-5f40acfabe7a</xr:TypeId>
+				<xr:ValueId>0c4b4405-aad2-493a-914d-43a65135d4ec</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.ВводОстатковТоваров" category="List">
+				<xr:TypeId>74ef00e9-b02d-415e-a47c-3eb0115f4bdb</xr:TypeId>
+				<xr:ValueId>0a8744d0-8158-47f1-bd0e-30747fe197df</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.ВводОстатковТоваров" category="Manager">
+				<xr:TypeId>1e94c00f-868a-4a46-adb0-6884644507d5</xr:TypeId>
+				<xr:ValueId>9b7453ba-2399-45ee-bd82-707ac264986a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ObjectModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВводОстатковТоваров</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>66c3293d-14ec-4a51-8b6b-ac5b70921345</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects/>
+	</Document>
+</MetaDataObject>

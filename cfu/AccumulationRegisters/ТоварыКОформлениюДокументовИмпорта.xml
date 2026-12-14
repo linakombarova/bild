@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<AccumulationRegister uuid="9b05586e-681d-46ea-b6ce-14232f0f7627">
+		<InternalInfo>
+			<xr:GeneratedType name="AccumulationRegisterRecord.ТоварыКОформлениюДокументовИмпорта" category="Record">
+				<xr:TypeId>e10cb1b2-6aac-467d-927c-9c7398681677</xr:TypeId>
+				<xr:ValueId>1da9b3a2-5c49-4b2d-ad71-f8fdd08ff229</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterManager.ТоварыКОформлениюДокументовИмпорта" category="Manager">
+				<xr:TypeId>5551d24c-cdb7-4dd0-a63a-00444b4d7e88</xr:TypeId>
+				<xr:ValueId>cb8fb49a-4058-42f6-b6f8-590cff5ffaf8</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterSelection.ТоварыКОформлениюДокументовИмпорта" category="Selection">
+				<xr:TypeId>aa70ce69-bdd1-4c35-ab43-607ea6f6c70e</xr:TypeId>
+				<xr:ValueId>6d9e8a64-ffc1-4d3f-bff4-541dd3d51ebf</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterList.ТоварыКОформлениюДокументовИмпорта" category="List">
+				<xr:TypeId>b683d04e-21dd-44d1-aae5-c47d0583df90</xr:TypeId>
+				<xr:ValueId>e748b535-0eb6-47c6-9aaa-f6f8fa3c493d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterRecordSet.ТоварыКОформлениюДокументовИмпорта" category="RecordSet">
+				<xr:TypeId>b012efdd-7f21-462e-8acf-4c65223bfd85</xr:TypeId>
+				<xr:ValueId>94d16f26-e22c-4945-b5c3-21936fb134ed</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="AccumulationRegisterRecordKey.ТоварыКОформлениюДокументовИмпорта" category="RecordKey">
+				<xr:TypeId>a66f3382-71ed-498a-bda7-1a961fbef980</xr:TypeId>
+				<xr:ValueId>2a0ba65b-b0fb-45c4-974b-95de56e83d5b</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ТоварыКОформлениюДокументовИмпорта</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>d30a836f-d182-4f4f-a1d1-96b39ec1be46</ExtendedConfigurationObject>
+			<RegisterType>Balance</RegisterType>
+		</Properties>
+		<ChildObjects>
+			<Form>ПодборПоОстаткам</Form>
+		</ChildObjects>
+	</AccumulationRegister>
+</MetaDataObject>

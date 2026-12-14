@@ -1,0 +1,99 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
+	<AutoTitle>false</AutoTitle>
+	<Group>Vertical</Group>
+	<CommandBarLocation>Bottom</CommandBarLocation>
+	<ShowCommandBar>true</ShowCommandBar>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<HorizontalAlign>Right</HorizontalAlign>
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<Button name="ФормаОК" id="3">
+				<Type>CommandBarButton</Type>
+				<DefaultButton>true</DefaultButton>
+				<CommandName>0</CommandName>
+				<ButtonImportance>Main</ButtonImportance>
+				<ExtendedTooltip name="ФормаОКExtendedTooltip" id="8"/>
+			</Button>
+			<Button name="ФормаОтмена" id="4">
+				<Type>CommandBarButton</Type>
+				<Representation>PictureAndText</Representation>
+				<CommandName>0</CommandName>
+				<ExtendedTooltip name="ФормаОтменаExtendedTooltip" id="9"/>
+			</Button>
+			<Button name="ФормаСправка" id="5">
+				<Type>CommandBarButton</Type>
+				<CommandName>0</CommandName>
+				<ExtendedTooltip name="ФормаСправкаExtendedTooltip" id="10"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<ChildItems>
+		<LabelDecoration name="ПоясняющийТекст" id="13">
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<TextColor>style:ПоясняющийТекст</TextColor>
+			<ContextMenu name="ПоясняющийТекстКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="ПоясняющийТекстРасширеннаяПодсказка" id="15"/>
+		</LabelDecoration>
+		<CalendarField name="Календарь" id="1">
+			<TitleLocation>None</TitleLocation>
+			<Width>1</Width>
+			<Height>1</Height>
+			<ShowCurrentDate>false</ShowCurrentDate>
+			<WidthInMonths>2</WidthInMonths>
+			<ContextMenu name="КалендарьКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="КалендарьExtendedTooltip" id="12"/>
+		</CalendarField>
+	</ChildItems>
+	<Attributes/>
+	<BaseForm version="2.21">
+		<WindowOpeningMode>LockOwner</WindowOpeningMode>
+		<AutoTitle>false</AutoTitle>
+		<Group>Vertical</Group>
+		<CommandBarLocation>Bottom</CommandBarLocation>
+		<ShowCommandBar>true</ShowCommandBar>
+		<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+			<HorizontalAlign>Right</HorizontalAlign>
+			<Autofill>false</Autofill>
+			<ChildItems>
+				<Button name="ФормаОК" id="3">
+					<Type>CommandBarButton</Type>
+					<DefaultButton>true</DefaultButton>
+					<CommandName>0</CommandName>
+					<ButtonImportance>Main</ButtonImportance>
+					<ExtendedTooltip name="ФормаОКExtendedTooltip" id="8"/>
+				</Button>
+				<Button name="ФормаОтмена" id="4">
+					<Type>CommandBarButton</Type>
+					<Representation>PictureAndText</Representation>
+					<CommandName>0</CommandName>
+					<ExtendedTooltip name="ФормаОтменаExtendedTooltip" id="9"/>
+				</Button>
+				<Button name="ФормаСправка" id="5">
+					<Type>CommandBarButton</Type>
+					<CommandName>0</CommandName>
+					<ExtendedTooltip name="ФормаСправкаExtendedTooltip" id="10"/>
+				</Button>
+			</ChildItems>
+		</AutoCommandBar>
+		<ChildItems>
+			<LabelDecoration name="ПоясняющийТекст" id="13">
+				<AutoMaxWidth>false</AutoMaxWidth>
+				<TextColor>style:ПоясняющийТекст</TextColor>
+				<ContextMenu name="ПоясняющийТекстКонтекстноеМеню" id="14"/>
+				<ExtendedTooltip name="ПоясняющийТекстРасширеннаяПодсказка" id="15"/>
+			</LabelDecoration>
+			<CalendarField name="Календарь" id="1">
+				<TitleLocation>None</TitleLocation>
+				<Width>1</Width>
+				<Height>1</Height>
+				<ShowCurrentDate>false</ShowCurrentDate>
+				<WidthInMonths>2</WidthInMonths>
+				<ContextMenu name="КалендарьКонтекстноеМеню" id="2"/>
+				<ExtendedTooltip name="КалендарьExtendedTooltip" id="12"/>
+			</CalendarField>
+		</ChildItems>
+		<Attributes/>
+	</BaseForm>
+</Form>

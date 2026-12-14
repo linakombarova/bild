@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<InformationRegister uuid="28d9a9fc-d773-490d-afdd-cc13199908b5">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.ТоварныеОграничения" category="Record">
+				<xr:TypeId>7ceaac5e-f030-47bc-8eb1-9da56bc1f4a2</xr:TypeId>
+				<xr:ValueId>62ad053e-fde7-4e0a-ac97-39688fe5c519</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.ТоварныеОграничения" category="Manager">
+				<xr:TypeId>be9ce624-9b0b-453d-9146-a3218edda508</xr:TypeId>
+				<xr:ValueId>848de208-16cb-484e-935a-fefcaeb8ae57</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.ТоварныеОграничения" category="Selection">
+				<xr:TypeId>7cee1c10-803b-41f3-8fdf-f17be5b0d9da</xr:TypeId>
+				<xr:ValueId>f2012f57-2614-49e3-9703-6851e6ec7e87</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.ТоварныеОграничения" category="List">
+				<xr:TypeId>f8e6e106-4ae0-422e-8fd3-ff2f3a35291d</xr:TypeId>
+				<xr:ValueId>f7602749-d270-411a-b86c-6c890aa9cb96</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.ТоварныеОграничения" category="RecordSet">
+				<xr:TypeId>e37a9a46-156a-4e09-9096-2caad5654c37</xr:TypeId>
+				<xr:ValueId>2d324862-f07b-4ce0-926e-969d10aee652</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.ТоварныеОграничения" category="RecordKey">
+				<xr:TypeId>1075c04d-9dd6-40c6-baba-7e19f7870741</xr:TypeId>
+				<xr:ValueId>b5361942-aaf2-44aa-aa4b-030ee91b4967</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.ТоварныеОграничения" category="RecordManager">
+				<xr:TypeId>1a5c947e-724c-41e1-b83a-59fc2eb948d0</xr:TypeId>
+				<xr:ValueId>40a6b5f3-f6f3-441e-9226-c472a43fd597</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ManagerModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ТоварныеОграничения</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>71ecd0a2-defd-4369-ab36-96a816f4a3b0</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>Nonperiodical</InformationRegisterPeriodicity>
+			<WriteMode>Independent</WriteMode>
+		</Properties>
+		<ChildObjects/>
+	</InformationRegister>
+</MetaDataObject>

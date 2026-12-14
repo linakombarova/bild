@@ -1,0 +1,129 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>DontBlock</WindowOpeningMode>
+	<Group>Vertical</Group>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="РазрешитьРедактирование" id="1">
+				<Type>CommandBarButton</Type>
+				<DefaultButton>true</DefaultButton>
+				<SkipOnInput>false</SkipOnInput>
+				<CommandName>0</CommandName>
+				<ButtonImportance>Main</ButtonImportance>
+				<ExtendedTooltip name="РазрешитьРедактированиеExtendedTooltip" id="11"/>
+			</Button>
+			<Button name="Закрыть" id="2">
+				<Type>CommandBarButton</Type>
+				<Representation>PictureAndText</Representation>
+				<SkipOnInput>false</SkipOnInput>
+				<CommandName>0</CommandName>
+				<ExtendedTooltip name="ЗакрытьExtendedTooltip" id="12"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<ChildItems>
+		<LabelDecoration name="ДекорацияВидНоменклатуры" id="3">
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<SkipOnInput>false</SkipOnInput>
+			<TextColor>web:FireBrick</TextColor>
+			<Title formatted="false">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Реквизиты не рекомендуется изменять, если организация уже выбрана в документах.</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="ДекорацияВидНоменклатурыКонтекстноеМеню" id="4"/>
+			<ExtendedTooltip name="ДекорацияВидНоменклатурыExtendedTooltip" id="13"/>
+		</LabelDecoration>
+		<UsualGroup name="ГруппаГоловнаяОрганизация" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Головная организация</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаГоловнаяОрганизацияExtendedTooltip" id="14"/>
+			<ChildItems>
+				<CheckBoxField name="РазрешитьРедактированиеГоловнаяОрганизация" id="9">
+					<TitleLocation>Right</TitleLocation>
+					<ContextMenu name="РазрешитьРедактированиеГоловнаяОрганизацияКонтекстноеМеню" id="10"/>
+					<ExtendedTooltip name="РазрешитьРедактированиеГоловнаяОрганизацияExtendedTooltip" id="15"/>
+				</CheckBoxField>
+			</ChildItems>
+		</UsualGroup>
+		<CheckBoxField name="РазрешитьРедактированиеВалютыРегламентированногоУчета" id="16">
+			<TitleLocation>Right</TitleLocation>
+			<ContextMenu name="РазрешитьРедактированиеВалютыРегламентированногоУчетаКонтекстноеМеню" id="17"/>
+			<ExtendedTooltip name="РазрешитьРедактированиеВалютыРегламентированногоУчетаРасширеннаяПодсказка" id="18"/>
+		</CheckBoxField>
+	</ChildItems>
+	<Attributes/>
+	<BaseForm version="2.21">
+		<WindowOpeningMode>DontBlock</WindowOpeningMode>
+		<Group>Vertical</Group>
+		<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+			<ChildItems>
+				<Button name="РазрешитьРедактирование" id="1">
+					<Type>CommandBarButton</Type>
+					<DefaultButton>true</DefaultButton>
+					<SkipOnInput>false</SkipOnInput>
+					<CommandName>0</CommandName>
+					<ButtonImportance>Main</ButtonImportance>
+					<ExtendedTooltip name="РазрешитьРедактированиеExtendedTooltip" id="11"/>
+				</Button>
+				<Button name="Закрыть" id="2">
+					<Type>CommandBarButton</Type>
+					<Representation>PictureAndText</Representation>
+					<SkipOnInput>false</SkipOnInput>
+					<CommandName>0</CommandName>
+					<ExtendedTooltip name="ЗакрытьExtendedTooltip" id="12"/>
+				</Button>
+			</ChildItems>
+		</AutoCommandBar>
+		<ChildItems>
+			<LabelDecoration name="ДекорацияВидНоменклатуры" id="3">
+				<AutoMaxWidth>false</AutoMaxWidth>
+				<SkipOnInput>false</SkipOnInput>
+				<TextColor>web:FireBrick</TextColor>
+				<Title formatted="false">
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Реквизиты не рекомендуется изменять, если организация уже выбрана в документах.</v8:content>
+					</v8:item>
+				</Title>
+				<ContextMenu name="ДекорацияВидНоменклатурыКонтекстноеМеню" id="4"/>
+				<ExtendedTooltip name="ДекорацияВидНоменклатурыExtendedTooltip" id="13"/>
+			</LabelDecoration>
+			<UsualGroup name="ГруппаГоловнаяОрганизация" id="8">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Головная организация</v8:content>
+					</v8:item>
+				</Title>
+				<Group>Vertical</Group>
+				<Behavior>Usual</Behavior>
+				<Representation>None</Representation>
+				<ShowTitle>false</ShowTitle>
+				<ExtendedTooltip name="ГруппаГоловнаяОрганизацияExtendedTooltip" id="14"/>
+				<ChildItems>
+					<CheckBoxField name="РазрешитьРедактированиеГоловнаяОрганизация" id="9">
+						<TitleLocation>Right</TitleLocation>
+						<ContextMenu name="РазрешитьРедактированиеГоловнаяОрганизацияКонтекстноеМеню" id="10"/>
+						<ExtendedTooltip name="РазрешитьРедактированиеГоловнаяОрганизацияExtendedTooltip" id="15"/>
+					</CheckBoxField>
+				</ChildItems>
+			</UsualGroup>
+			<CheckBoxField name="РазрешитьРедактированиеВалютыРегламентированногоУчета" id="16">
+				<TitleLocation>Right</TitleLocation>
+				<ContextMenu name="РазрешитьРедактированиеВалютыРегламентированногоУчетаКонтекстноеМеню" id="17"/>
+				<ExtendedTooltip name="РазрешитьРедактированиеВалютыРегламентированногоУчетаРасширеннаяПодсказка" id="18"/>
+			</CheckBoxField>
+		</ChildItems>
+		<Attributes/>
+	</BaseForm>
+</Form>

@@ -1,0 +1,2030 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>DontBlock</WindowOpeningMode>
+	<Group>Vertical</Group>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ФормаСохранитьНастройки" id="15">
+				<Type>CommandBarButton</Type>
+				<DefaultButton>true</DefaultButton>
+				<DefaultItem>true</DefaultItem>
+				<CommandName>Form.Command.СохранитьНастройки</CommandName>
+				<ButtonImportance>Main</ButtonImportance>
+				<ExtendedTooltip name="ФормаСохранитьНастройкиРасширеннаяПодсказка" id="16"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<Pages name="ГлавноеМенюНастроек" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Главное меню настроек</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Главное меню настроек</v8:content>
+				</v8:item>
+			</ToolTip>
+			<PagesRepresentation>TabsOnLeftHorizontal</PagesRepresentation>
+			<ExtendedTooltip name="ГлавноеМенюНастроекРасширеннаяПодсказка" id="2"/>
+			<ChildItems>
+				<Page name="СтраницаНастройкиУчета" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Настройки учета</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница настройки учета</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<ScrollOnCompress>true</ScrollOnCompress>
+					<ExtendedTooltip name="СтраницаНастройкиУчетаРасширеннаяПодсказка" id="4"/>
+					<ChildItems>
+						<InputField name="Константа_ОптовыеСклады" id="22">
+							<DataPath>Константа_ОптовыеСклады</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Оптовые склады</v8:content>
+								</v8:item>
+							</Title>
+							<TitleHeight>1</TitleHeight>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа складов для автоматической подстановки в документы</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<MaxWidth>20</MaxWidth>
+							<ChoiceFoldersAndItems>Folders</ChoiceFoldersAndItems>
+							<ContextMenu name="Константа_ОптовыеСкладыКонтекстноеМеню" id="23"/>
+							<ExtendedTooltip name="Константа_ОптовыеСкладыРасширеннаяПодсказка" id="24"/>
+						</InputField>
+						<InputField name="Константа_ПодразделениеРозничныеМагазины" id="56">
+							<DataPath>Константа_ПодразделениеРозничныеМагазины</DataPath>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Подразделение для автоматической подстановки в документы</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<ContextMenu name="Константа_ПодразделениеРозничныеМагазиныКонтекстноеМеню" id="57"/>
+							<ExtendedTooltip name="Константа_ПодразделениеРозничныеМагазиныРасширеннаяПодсказка" id="58"/>
+						</InputField>
+						<InputField name="Константа_ОсновноеПодразделение" id="33">
+							<DataPath>Константа_ОсновноеПодразделение</DataPath>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Подразделение для автоматической подстановки в документы</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<ContextMenu name="Константа_ОсновноеПодразделениеКонтекстноеМеню" id="34"/>
+							<ExtendedTooltip name="Константа_ОсновноеПодразделениеРасширеннаяПодсказка" id="35"/>
+						</InputField>
+						<InputField name="Константа_ФорматМагазинов" id="50">
+							<DataPath>Константа_ФорматМагазинов</DataPath>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Основной формат магазинов</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<ContextMenu name="Константа_ФорматМагазиновКонтекстноеМеню" id="51"/>
+							<ExtendedTooltip name="Константа_ФорматМагазиновРасширеннаяПодсказка" id="52"/>
+						</InputField>
+						<InputField name="Константа_СтатьяТранзитРасходов" id="53">
+							<DataPath>Константа_СтатьяТранзитРасходов</DataPath>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Статья раходов для отражения опеаций переноса расходов между организациями</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<ContextMenu name="Константа_СтатьяТранзитРасходовКонтекстноеМеню" id="54"/>
+							<ExtendedTooltip name="Константа_СтатьяТранзитРасходовРасширеннаяПодсказка" id="55"/>
+						</InputField>
+						<InputField name="Константа_СтатьяКурсовыеРазницы" id="134">
+							<DataPath>Константа_СтатьяКурсовыеРазницы</DataPath>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Статья для отражения курсовых разниц при использовании произвольных курсов в документах поступления</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<ContextMenu name="Константа_СтатьяКурсовыеРазницыКонтекстноеМеню" id="135"/>
+							<ExtendedTooltip name="Константа_СтатьяКурсовыеРазницыРасширеннаяПодсказка" id="136"/>
+						</InputField>
+						<InputField name="Константа_СлужебнаяНоменклатура" id="59">
+							<DataPath>Константа_СлужебнаяНоменклатура</DataPath>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Номенклатура для создания номенклатуры поставщика по умолчанию</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+							<ContextMenu name="Константа_СлужебнаяНоменклатураКонтекстноеМеню" id="60"/>
+							<ExtendedTooltip name="Константа_СлужебнаяНоменклатураРасширеннаяПодсказка" id="61"/>
+						</InputField>
+						<InputField name="Константа_ОрганизацияДляВозвратаТоваров" id="217">
+							<DataPath>Константа_ОрганизацияДляВозвратаТоваров</DataPath>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Организация, которая автоматически подставляется при создании документа "Возврат товаров от клиента" не на основании другого документа</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="Константа_ОрганизацияДляВозвратаТоваровКонтекстноеМеню" id="218"/>
+							<ExtendedTooltip name="Константа_ОрганизацияДляВозвратаТоваровРасширеннаяПодсказка" id="219"/>
+						</InputField>
+						<CheckBoxField name="Константа_КонтрольПересеченияДействияМаркетинговыхАкций" id="36">
+							<DataPath>Константа_КонтрольПересеченияДействияМаркетинговыхАкций</DataPath>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Switcher</CheckBoxType>
+							<ContextMenu name="Константа_КонтрольПересеченияДействияМаркетинговыхАкцийКонтекстноеМеню" id="37"/>
+							<ExtendedTooltip name="Константа_КонтрольПересеченияДействияМаркетинговыхАкцийРасширеннаяПодсказка" id="38"/>
+						</CheckBoxField>
+						<CheckBoxField name="Константа_ЗапретПодтвержденияЗаказовПоставщикамБезСогласования" id="99">
+							<DataPath>Константа_ЗапретПодтвержденияЗаказовПоставщикамБезСогласования</DataPath>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Switcher</CheckBoxType>
+							<ContextMenu name="Константа_ЗапретПодтвержденияЗаказовПоставщикамБезСогласованияКонтекстноеМеню" id="100"/>
+							<ExtendedTooltip name="Константа_ЗапретПодтвержденияЗаказовПоставщикамБезСогласованияРасширеннаяПодсказка" id="101"/>
+						</CheckBoxField>
+						<CheckBoxField name="Константа_ОтключитьКонтрольСоответствияТоварногоСоставаВЗаказахПоставщикам" id="165">
+							<DataPath>Константа_ОтключитьКонтрольСоответствияТоварногоСоставаВЗаказахПоставщикам</DataPath>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Switcher</CheckBoxType>
+							<ContextMenu name="Константа_ОтключитьКонтрольСоответствияТоварногоСоставаВЗаказахПоставщикамКонтекстноеМеню" id="166"/>
+							<ExtendedTooltip name="Константа_ОтключитьКонтрольСоответствияТоварногоСоставаВЗаказахПоставщикамРасширеннаяПодсказка" id="167"/>
+						</CheckBoxField>
+						<UsualGroup name="СтраницаНастройкиУчета_Обязательства" id="31">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Настройки регистрации обязательств</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Страница настройки учета обязательства</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Behavior>Collapsible</Behavior>
+							<Collapsed>true</Collapsed>
+							<Representation>None</Representation>
+							<ExtendedTooltip name="СтраницаНастройкиУчета_ОбязательстваРасширеннаяПодсказка" id="32"/>
+							<ChildItems>
+								<InputField name="Константа_АктивПоОбязательствам" id="28">
+									<DataPath>Константа_АктивПоОбязательствам</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Актив по обязательствам</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Статья актива/пассива для подстановки в документ "Корректировка задолженности" при отражении "Обязательств"  </v8:content>
+										</v8:item>
+									</ToolTip>
+									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+									<ContextMenu name="Константа_АктивПоОбязательствамКонтекстноеМеню" id="29"/>
+									<ExtendedTooltip name="Константа_АктивПоОбязательствамРасширеннаяПодсказка" id="30"/>
+								</InputField>
+								<InputField name="Константа_ОрганизацияОбязательства" id="25">
+									<DataPath>Константа_ОрганизацияОбязательства</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Обязательства</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Организация для регистрации взаиморасчетов с поставщиками и покупателями при расхождениях.</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+									<ContextMenu name="Константа_ОрганизацияОбязательстваКонтекстноеМеню" id="26"/>
+									<ExtendedTooltip name="Константа_ОрганизацияОбязательстваРасширеннаяПодсказка" id="27"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="СтраницаНастройкиУчета_КоммерческиеПредложения" id="168">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Настройки автозаполнения КП</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Страница настройки учета коммерческие предложения</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Behavior>Collapsible</Behavior>
+							<Collapsed>true</Collapsed>
+							<Representation>None</Representation>
+							<ExtendedTooltip name="СтраницаНастройкиУчета_КоммерческиеПредложенияРасширеннаяПодсказка" id="169"/>
+							<ChildItems>
+								<InputField name="Константа_ОсновноеПодразделение_КП" id="170">
+									<DataPath>Константа_ОсновноеПодразделение_КП</DataPath>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Подразделение для подстановки в документ "Заказ клиента", созданный на основании КП</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="Константа_ОсновноеПодразделение_КПКонтекстноеМеню" id="171"/>
+									<ExtendedTooltip name="Константа_ОсновноеПодразделение_КПРасширеннаяПодсказка" id="172"/>
+								</InputField>
+								<InputField name="Константа_ОсновнойВариантОбеспечения_КП" id="173">
+									<DataPath>Константа_ОсновнойВариантОбеспечения_КП</DataPath>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Вариант обеспечения для подстановки в табличную часть "Товары"</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="Константа_ОсновнойВариантОбеспечения_КПКонтекстноеМеню" id="174"/>
+									<ExtendedTooltip name="Константа_ОсновнойВариантОбеспечения_КПРасширеннаяПодсказка" id="175"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаНастройкиНумерации" id="137">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Нумерация</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница настройки нумерации</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<ScrollOnCompress>true</ScrollOnCompress>
+					<ExtendedTooltip name="СтраницаНастройкиНумерацииРасширеннаяПодсказка" id="138"/>
+					<ChildItems>
+						<Table name="Константа_СписокДокументовСквознойНумерации" id="139">
+							<Representation>List</Representation>
+							<RowSelectionMode>Cell</RowSelectionMode>
+							<Header>false</Header>
+							<HorizontalLinesBWA>false</HorizontalLinesBWA>
+							<VerticalLinesBWA>false</VerticalLinesBWA>
+							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<DataPath>Константа_СписокДокументовСквознойНумерации</DataPath>
+							<RowPictureDataPath>Константа_СписокДокументовСквознойНумерации.Picture</RowPictureDataPath>
+							<ContextMenu name="Константа_СписокДокументовСквознойНумерацииКонтекстноеМеню" id="140"/>
+							<AutoCommandBar name="Константа_СписокДокументовСквознойНумерацииКоманднаяПанель" id="141"/>
+							<ExtendedTooltip name="Константа_СписокДокументовСквознойНумерацииРасширеннаяПодсказка" id="142"/>
+							<SearchStringAddition name="Константа_СписокДокументовСквознойНумерацииСтрокаПоиска" id="143">
+								<AdditionSource>
+									<Item>Константа_СписокДокументовСквознойНумерации</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="Константа_СписокДокументовСквознойНумерацииСтрокаПоискаКонтекстноеМеню" id="144"/>
+								<ExtendedTooltip name="Константа_СписокДокументовСквознойНумерацииСтрокаПоискаРасширеннаяПодсказка" id="145"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="Константа_СписокДокументовСквознойНумерацииСостояниеПросмотра" id="146">
+								<AdditionSource>
+									<Item>Константа_СписокДокументовСквознойНумерации</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="Константа_СписокДокументовСквознойНумерацииСостояниеПросмотраКонтекстноеМеню" id="147"/>
+								<ExtendedTooltip name="Константа_СписокДокументовСквознойНумерацииСостояниеПросмотраРасширеннаяПодсказка" id="148"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="Константа_СписокДокументовСквознойНумерацииУправлениеПоиском" id="149">
+								<AdditionSource>
+									<Item>Константа_СписокДокументовСквознойНумерации</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="Константа_СписокДокументовСквознойНумерацииУправлениеПоискомКонтекстноеМеню" id="150"/>
+								<ExtendedTooltip name="Константа_СписокДокументовСквознойНумерацииУправлениеПоискомРасширеннаяПодсказка" id="151"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<InputField name="Константа_СписокДокументовСквознойНумерацииЗначение" id="152">
+									<DataPath>Константа_СписокДокументовСквознойНумерации.Value</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ContextMenu name="Константа_СписокДокументовСквознойНумерацииЗначениеКонтекстноеМеню" id="153"/>
+									<ExtendedTooltip name="Константа_СписокДокументовСквознойНумерацииЗначениеРасширеннаяПодсказка" id="154"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаНастройкиОбмена" id="155">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Обмен</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница настройки обмена</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<ScrollOnCompress>true</ScrollOnCompress>
+					<ExtendedTooltip name="СтраницаНастройкиОбменаРасширеннаяПодсказка" id="156"/>
+					<ChildItems>
+						<UsualGroup name="СтраницаНастройкиОбмена_ОбменКомплекс" id="163">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Настройки обмена с 1С:Комплекс</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Vertical</Group>
+							<Behavior>Collapsible</Behavior>
+							<Collapsed>true</Collapsed>
+							<ControlRepresentation>Button</ControlRepresentation>
+							<Representation>WeakSeparation</Representation>
+							<ExtendedTooltip name="СтраницаНастройкиОбмена_ОбменКомплексРасширеннаяПодсказка" id="164"/>
+							<ChildItems>
+								<InputField name="Константа_СтатьяРасходаТаможенныйСбор" id="157">
+									<DataPath>Константа_СтатьяРасходаТаможенныйСбор</DataPath>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Используется для определения суммы затрат на таможенный сбор при обмене с 1С:Комплекс</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+									<ContextMenu name="Константа_СтатьяРасходаТаможенныйСборКонтекстноеМеню" id="158"/>
+									<ExtendedTooltip name="Константа_СтатьяРасходаТаможенныйСборРасширеннаяПодсказка" id="159"/>
+								</InputField>
+								<InputField name="Константа_СтатьяРасходаТаможенныйШтраф" id="160">
+									<DataPath>Константа_СтатьяРасходаТаможенныйШтраф</DataPath>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Используется для определения суммы затрат на таможенный штраф при обмене с 1С:Комплекс</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+									<ContextMenu name="Константа_СтатьяРасходаТаможенныйШтрафКонтекстноеМеню" id="161"/>
+									<ExtendedTooltip name="Константа_СтатьяРасходаТаможенныйШтрафРасширеннаяПодсказка" id="162"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="СтраницаНастройкиОбмена_ОбменБП" id="259">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Настройки обмена с 1С:Бухгалтерия предприятия 3.0</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Vertical</Group>
+							<Behavior>Collapsible</Behavior>
+							<Collapsed>true</Collapsed>
+							<ControlRepresentation>Button</ControlRepresentation>
+							<Representation>WeakSeparation</Representation>
+							<ExtendedTooltip name="СтраницаНастройкиОбмена_ОбменБПРасширеннаяПодсказка" id="260"/>
+							<ChildItems>
+								<Table name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваров" id="261">
+									<Representation>List</Representation>
+									<TitleLocation>Top</TitleLocation>
+									<Width>80</Width>
+									<HeightInTableRows>8</HeightInTableRows>
+									<RowSelectionMode>Cell</RowSelectionMode>
+									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
+									<AutoInsertNewRow>true</AutoInsertNewRow>
+									<HorizontalStretch>false</HorizontalStretch>
+									<VerticalStretch>false</VerticalStretch>
+									<EnableStartDrag>true</EnableStartDrag>
+									<EnableDrag>true</EnableDrag>
+									<DataPath>Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваров</DataPath>
+									<RowFilter xsi:nil="true"/>
+									<ContextMenu name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровКонтекстноеМеню" id="262"/>
+									<AutoCommandBar name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровКоманднаяПанель" id="263"/>
+									<ExtendedTooltip name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровРасширеннаяПодсказка" id="264"/>
+									<SearchStringAddition name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровСтрокаПоиска" id="265">
+										<AdditionSource>
+											<Item>Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваров</Item>
+											<Type>SearchStringRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровСтрокаПоискаКонтекстноеМеню" id="266"/>
+										<ExtendedTooltip name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровСтрокаПоискаРасширеннаяПодсказка" id="267"/>
+									</SearchStringAddition>
+									<ViewStatusAddition name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровСостояниеПросмотра" id="268">
+										<AdditionSource>
+											<Item>Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваров</Item>
+											<Type>ViewStatusRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровСостояниеПросмотраКонтекстноеМеню" id="269"/>
+										<ExtendedTooltip name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровСостояниеПросмотраРасширеннаяПодсказка" id="270"/>
+									</ViewStatusAddition>
+									<SearchControlAddition name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровУправлениеПоиском" id="271">
+										<AdditionSource>
+											<Item>Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваров</Item>
+											<Type>SearchControl</Type>
+										</AdditionSource>
+										<ContextMenu name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровУправлениеПоискомКонтекстноеМеню" id="272"/>
+										<ExtendedTooltip name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровУправлениеПоискомРасширеннаяПодсказка" id="273"/>
+									</SearchControlAddition>
+									<ChildItems>
+										<ColumnGroup name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровГруппаУсловия" id="292">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Условия</v8:content>
+												</v8:item>
+											</Title>
+											<TitleFont ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Перечень условий, для определения необходимости конвертации документа "Передача товаров между организациями" в качестве документа "Перемещение товаров"</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ToolTipRepresentation>Balloon</ToolTipRepresentation>
+											<Group>Horizontal</Group>
+											<ShowInHeader>true</ShowInHeader>
+											<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
+											<ExtendedTooltip name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровГруппаУсловияРасширеннаяПодсказка" id="293"/>
+											<ChildItems>
+												<ColumnGroup name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровГруппаУсловияОрганизация" id="298">
+													<ExtendedTooltip name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровГруппаУсловияОрганизацияРасширеннаяПодсказка" id="299"/>
+													<ChildItems>
+														<InputField name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровУсловие_ОрганизацияОтправитель" id="274">
+															<DataPath>Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваров.Условие_ОрганизацияОтправитель</DataPath>
+															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
+															<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+															<ContextMenu name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровУсловие_ОрганизацияОтправительКонтекстноеМеню" id="275"/>
+															<ExtendedTooltip name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровУсловие_ОрганизацияОтправительРасширеннаяПодсказка" id="276"/>
+														</InputField>
+														<InputField name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровУсловие_ОрганизацияПолучатель" id="277">
+															<DataPath>Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваров.Условие_ОрганизацияПолучатель</DataPath>
+															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
+															<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+															<ContextMenu name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровУсловие_ОрганизацияПолучательКонтекстноеМеню" id="278"/>
+															<ExtendedTooltip name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровУсловие_ОрганизацияПолучательРасширеннаяПодсказка" id="279"/>
+														</InputField>
+													</ChildItems>
+												</ColumnGroup>
+											</ChildItems>
+										</ColumnGroup>
+										<ColumnGroup name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровГруппаПараметры" id="294">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Параметры</v8:content>
+												</v8:item>
+											</Title>
+											<TitleFont ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Перечень параметров, используемых для формирования данных документа в новом формате</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ToolTipRepresentation>Balloon</ToolTipRepresentation>
+											<Group>Horizontal</Group>
+											<ShowInHeader>true</ShowInHeader>
+											<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
+											<ExtendedTooltip name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровГруппаПараметрыРасширеннаяПодсказка" id="295"/>
+											<ChildItems>
+												<ColumnGroup name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровГруппаПараметрыСклад" id="300">
+													<ExtendedTooltip name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровГруппаПараметрыСкладРасширеннаяПодсказка" id="301"/>
+													<ChildItems>
+														<InputField name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровПараметр_СкладОтправитель" id="280">
+															<DataPath>Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваров.Параметр_СкладОтправитель</DataPath>
+															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
+															<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+															<ContextMenu name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровПараметр_СкладОтправительКонтекстноеМеню" id="281"/>
+															<ExtendedTooltip name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровПараметр_СкладОтправительРасширеннаяПодсказка" id="282"/>
+														</InputField>
+														<InputField name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровПараметр_СкладПолучатель" id="283">
+															<DataPath>Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваров.Параметр_СкладПолучатель</DataPath>
+															<EditMode>EnterOnInput</EditMode>
+															<AutoEditMode>true</AutoEditMode>
+															<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+															<ContextMenu name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровПараметр_СкладПолучательКонтекстноеМеню" id="284"/>
+															<ExtendedTooltip name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровПараметр_СкладПолучательРасширеннаяПодсказка" id="285"/>
+														</InputField>
+													</ChildItems>
+												</ColumnGroup>
+												<InputField name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровПараметр_Организация" id="286">
+													<DataPath>Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваров.Параметр_Организация</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
+													<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+													<ContextMenu name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровПараметр_ОрганизацияКонтекстноеМеню" id="287"/>
+													<ExtendedTooltip name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровПараметр_ОрганизацияРасширеннаяПодсказка" id="288"/>
+												</InputField>
+											</ChildItems>
+										</ColumnGroup>
+										<ColumnGroup name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровГруппаОграничения" id="296">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Ограничения</v8:content>
+												</v8:item>
+											</Title>
+											<TitleFont ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Перечень ограничений, применяемых к документам "Передача товаров между организациями", которые соответствуют условиям в строке. Положительное значение флага = Ограничение используется!</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ToolTipRepresentation>Balloon</ToolTipRepresentation>
+											<Group>Horizontal</Group>
+											<ShowInHeader>true</ShowInHeader>
+											<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
+											<ExtendedTooltip name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровГруппаОграниченияРасширеннаяПодсказка" id="297"/>
+											<ChildItems>
+												<CheckBoxField name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровОграничение_ОтправкаДанных" id="289">
+													<DataPath>Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваров.Ограничение_ОтправкаДанных</DataPath>
+													<ToolTip>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>При положительном значении флага - данные по документам, удовлетворяющим условиям, не отправляются</v8:content>
+														</v8:item>
+													</ToolTip>
+													<ToolTipRepresentation>Balloon</ToolTipRepresentation>
+													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
+													<ContextMenu name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровОграничение_ОтправкаДанныхКонтекстноеМеню" id="290"/>
+													<ExtendedTooltip name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваровОграничение_ОтправкаДанныхРасширеннаяПодсказка" id="291"/>
+												</CheckBoxField>
+											</ChildItems>
+										</ColumnGroup>
+									</ChildItems>
+								</Table>
+								<InputField name="Константа_ОбменБП_ВознаграждениеКомиссионераГФУ" id="302">
+									<DataPath>Константа_ОбменБП_ВознаграждениеКомиссионераГФУ</DataPath>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="Константа_ОбменБП_ВознаграждениеКомиссионераГФУКонтекстноеМеню" id="303"/>
+									<ExtendedTooltip name="Константа_ОбменБП_ВознаграждениеКомиссионераГФУРасширеннаяПодсказка" id="304"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаОтветственные" id="65">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ответственные</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница ответственные</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<ScrollOnCompress>true</ScrollOnCompress>
+					<ExtendedTooltip name="СтраницаОтветственныеРасширеннаяПодсказка" id="66"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаОтветственныеМаркетинговаяАкция" id="67">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Маркетинговая акция</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа ответственные маркетинговая акция</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>WeakSeparation</Representation>
+							<ExtendedTooltip name="ГруппаОтветственныеМаркетинговаяАкцияРасширеннаяПодсказка" id="68"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаОтветственныеМаркетинговаяАкцияОтветственныйЗаПодписание" id="80">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Ответственный за подписание</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа ответственные маркетинговая акция ответственный за подписание</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ExtendedTooltip name="ГруппаОтветственныеМаркетинговаяАкцияОтветственныйЗаПодписаниеРасширеннаяПодсказка" id="81"/>
+									<ChildItems>
+										<InputField name="Константа_ОтветственныйЗаПодписаниеДолжность_МаркетинговаяАкция" id="72">
+											<DataPath>Константа_ОтветственныйЗаПодписаниеДолжность_МаркетинговаяАкция</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Должность</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="Константа_ОтветственныйЗаПодписаниеДолжность_МаркетинговаяАкцияКонтекстноеМеню" id="73"/>
+											<ExtendedTooltip name="Константа_ОтветственныйЗаПодписаниеДолжность_МаркетинговаяАкцияРасширеннаяПодсказка" id="74"/>
+										</InputField>
+										<InputField name="Константа_ОтветственныйЗаУтверждение_МаркетинговаяАкция" id="75">
+											<DataPath>Константа_ОтветственныйЗаУтверждение_МаркетинговаяАкция</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Утвердил</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="Константа_ОтветственныйЗаУтверждение_МаркетинговаяАкцияКонтекстноеМеню" id="76"/>
+											<ExtendedTooltip name="Константа_ОтветственныйЗаУтверждение_МаркетинговаяАкцияРасширеннаяПодсказка" id="77"/>
+										</InputField>
+										<InputField name="Константа_ОтветственныйЗаПодписание_МаркетинговаяАкция" id="69">
+											<DataPath>Константа_ОтветственныйЗаПодписание_МаркетинговаяАкция</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Подписал</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="Константа_ОтветственныйЗаПодписание_МаркетинговаяАкцияКонтекстноеМеню" id="70"/>
+											<ExtendedTooltip name="Константа_ОтветственныйЗаПодписание_МаркетинговаяАкцияРасширеннаяПодсказка" id="71"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаОтветственныеМаркетинговаяАкцияОтветственные" id="82">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Ответственные за согласование</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа ответственные маркетинговая акция ответственные</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ExtendedTooltip name="ГруппаОтветственныеМаркетинговаяАкцияОтветственныеРасширеннаяПодсказка" id="83"/>
+									<ChildItems>
+										<InputField name="Константа_ОтветственныйЗаСогласование1_МаркетинговаяАкция" id="84">
+											<DataPath>Константа_ОтветственныйЗаСогласование1_МаркетинговаяАкция</DataPath>
+											<ContextMenu name="Константа_ОтветственныйЗаСогласование1_МаркетинговаяАкцияКонтекстноеМеню" id="85"/>
+											<ExtendedTooltip name="Константа_ОтветственныйЗаСогласование1_МаркетинговаяАкцияРасширеннаяПодсказка" id="86"/>
+										</InputField>
+										<InputField name="Константа_ОтветственныйЗаСогласование2_МаркетинговаяАкция" id="87">
+											<DataPath>Константа_ОтветственныйЗаСогласование2_МаркетинговаяАкция</DataPath>
+											<ContextMenu name="Константа_ОтветственныйЗаСогласование2_МаркетинговаяАкцияКонтекстноеМеню" id="88"/>
+											<ExtendedTooltip name="Константа_ОтветственныйЗаСогласование2_МаркетинговаяАкцияРасширеннаяПодсказка" id="89"/>
+										</InputField>
+										<InputField name="Константа_ОтветственныйЗаСогласование3_МаркетинговаяАкция" id="90">
+											<DataPath>Константа_ОтветственныйЗаСогласование3_МаркетинговаяАкция</DataPath>
+											<ContextMenu name="Константа_ОтветственныйЗаСогласование3_МаркетинговаяАкцияКонтекстноеМеню" id="91"/>
+											<ExtendedTooltip name="Константа_ОтветственныйЗаСогласование3_МаркетинговаяАкцияРасширеннаяПодсказка" id="92"/>
+										</InputField>
+										<InputField name="Константа_ОтветственныйЗаСогласование4_МаркетинговаяАкция" id="93">
+											<DataPath>Константа_ОтветственныйЗаСогласование4_МаркетинговаяАкция</DataPath>
+											<ContextMenu name="Константа_ОтветственныйЗаСогласование4_МаркетинговаяАкцияКонтекстноеМеню" id="94"/>
+											<ExtendedTooltip name="Константа_ОтветственныйЗаСогласование4_МаркетинговаяАкцияРасширеннаяПодсказка" id="95"/>
+										</InputField>
+										<InputField name="Константа_ОтветственныйЗаСогласование5_МаркетинговаяАкция" id="96">
+											<DataPath>Константа_ОтветственныйЗаСогласование5_МаркетинговаяАкция</DataPath>
+											<ContextMenu name="Константа_ОтветственныйЗаСогласование5_МаркетинговаяАкцияКонтекстноеМеню" id="97"/>
+											<ExtendedTooltip name="Константа_ОтветственныйЗаСогласование5_МаркетинговаяАкцияРасширеннаяПодсказка" id="98"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаПраваПользователей" id="186">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Права пользователей</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница права пользователей</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<ScrollOnCompress>true</ScrollOnCompress>
+					<ExtendedTooltip name="СтраницаПраваПользователейРасширеннаяПодсказка" id="187"/>
+					<ChildItems>
+						<LabelDecoration name="ДекорацияПраваПользователей" id="193">
+							<Width>100</Width>
+							<TextColor>style:ПоясняющийТекст</TextColor>
+							<Font ref="style:LargeTextFont" kind="StyleItem"/>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Пользователи с полным правами, автоматически обладают всем перечнем прав, указанным на данной странице!</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ДекорацияПраваПользователейКонтекстноеМеню" id="194"/>
+							<ExtendedTooltip name="ДекорацияПраваПользователейРасширеннаяПодсказка" id="195"/>
+						</LabelDecoration>
+						<UsualGroup name="ГруппаПраваПользователей_УдалениеЗаписьПроведениеДокументов" id="188">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Удаление, запись, проведение документов</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа права пользователей удаление запись проведение документов</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<Behavior>Collapsible</Behavior>
+							<Collapsed>true</Collapsed>
+							<ControlRepresentation>Button</ControlRepresentation>
+							<Representation>WeakSeparation</Representation>
+							<ExtendedTooltip name="ГруппаПраваПользователей_УдалениеЗаписьПроведениеДокументовРасширеннаяПодсказка" id="189"/>
+							<ChildItems>
+								<Table name="Константа_ПользователиСПравомЗаписиВозвратаТоваровБезРаспоряжения" id="196">
+									<Representation>List</Representation>
+									<RowSelectionMode>Cell</RowSelectionMode>
+									<Header>false</Header>
+									<HorizontalLinesBWA>false</HorizontalLinesBWA>
+									<VerticalLinesBWA>false</VerticalLinesBWA>
+									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
+									<AutoInsertNewRow>true</AutoInsertNewRow>
+									<HorizontalStretch>false</HorizontalStretch>
+									<VerticalStretch>false</VerticalStretch>
+									<DataPath>Константа_ПользователиСПравомЗаписиВозвратаТоваровБезРаспоряжения</DataPath>
+									<RowPictureDataPath>Константа_ПользователиСПравомЗаписиВозвратаТоваровБезРаспоряжения.Picture</RowPictureDataPath>
+									<TitleFont ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem" scale="100"/>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Запись документа "Возврат товаров от клиента" без указанного документа-распоряжения (права на редактирование табличной части "Товары" ограничены)</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ToolTipRepresentation>ShowTop</ToolTipRepresentation>
+									<ContextMenu name="Константа_ПользователиСПравомЗаписиВозвратаТоваровБезРаспоряженияКонтекстноеМеню" id="197"/>
+									<AutoCommandBar name="Константа_ПользователиСПравомЗаписиВозвратаТоваровБезРаспоряженияКоманднаяПанель" id="198"/>
+									<ExtendedTooltip name="Константа_ПользователиСПравомЗаписиВозвратаТоваровБезРаспоряженияРасширеннаяПодсказка" id="199"/>
+									<SearchStringAddition name="Константа_ПользователиСПравомЗаписиВозвратаТоваровБезРаспоряженияСтрокаПоиска" id="200">
+										<AdditionSource>
+											<Item>Константа_ПользователиСПравомЗаписиВозвратаТоваровБезРаспоряжения</Item>
+											<Type>SearchStringRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="Константа_ПользователиСПравомЗаписиВозвратаТоваровБезРаспоряженияСтрокаПоискаКонтекстноеМеню" id="201"/>
+										<ExtendedTooltip name="Константа_ПользователиСПравомЗаписиВозвратаТоваровБезРаспоряженияСтрокаПоискаРасширеннаяПодсказка" id="202"/>
+									</SearchStringAddition>
+									<ViewStatusAddition name="Константа_ПользователиСПравомЗаписиВозвратаТоваровБезРаспоряженияСостояниеПросмотра" id="203">
+										<AdditionSource>
+											<Item>Константа_ПользователиСПравомЗаписиВозвратаТоваровБезРаспоряжения</Item>
+											<Type>ViewStatusRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="Константа_ПользователиСПравомЗаписиВозвратаТоваровБезРаспоряженияСостояниеПросмотраКонтекстноеМеню" id="204"/>
+										<ExtendedTooltip name="Константа_ПользователиСПравомЗаписиВозвратаТоваровБезРаспоряженияСостояниеПросмотраРасширеннаяПодсказка" id="205"/>
+									</ViewStatusAddition>
+									<SearchControlAddition name="Константа_ПользователиСПравомЗаписиВозвратаТоваровБезРаспоряженияУправлениеПоиском" id="206">
+										<AdditionSource>
+											<Item>Константа_ПользователиСПравомЗаписиВозвратаТоваровБезРаспоряжения</Item>
+											<Type>SearchControl</Type>
+										</AdditionSource>
+										<ContextMenu name="Константа_ПользователиСПравомЗаписиВозвратаТоваровБезРаспоряженияУправлениеПоискомКонтекстноеМеню" id="207"/>
+										<ExtendedTooltip name="Константа_ПользователиСПравомЗаписиВозвратаТоваровБезРаспоряженияУправлениеПоискомРасширеннаяПодсказка" id="208"/>
+									</SearchControlAddition>
+									<ChildItems>
+										<InputField name="Константа_ПользователиСПравомЗаписиВозвратаТоваровБезРаспоряженияЗначение" id="209">
+											<DataPath>Константа_ПользователиСПравомЗаписиВозвратаТоваровБезРаспоряжения.Value</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="Константа_ПользователиСПравомЗаписиВозвратаТоваровБезРаспоряженияЗначениеКонтекстноеМеню" id="210"/>
+											<ExtendedTooltip name="Константа_ПользователиСПравомЗаписиВозвратаТоваровБезРаспоряженияЗначениеРасширеннаяПодсказка" id="211"/>
+										</InputField>
+									</ChildItems>
+								</Table>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаПраваПользователей_РедактированиеДокументов" id="220">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Редактирование документов</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа права пользователей редактирование документов</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<Behavior>Collapsible</Behavior>
+							<Collapsed>true</Collapsed>
+							<ControlRepresentation>Button</ControlRepresentation>
+							<Representation>WeakSeparation</Representation>
+							<ExtendedTooltip name="ГруппаПраваПользователей_РедактированиеДокументовРасширеннаяПодсказка" id="221"/>
+							<ChildItems>
+								<Table name="Константа_ПользователиСПолнымиПравамиНаРедактированиеТоваровВВозвратеТоваров" id="222">
+									<Representation>List</Representation>
+									<RowSelectionMode>Cell</RowSelectionMode>
+									<Header>false</Header>
+									<HorizontalLinesBWA>false</HorizontalLinesBWA>
+									<VerticalLinesBWA>false</VerticalLinesBWA>
+									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
+									<AutoInsertNewRow>true</AutoInsertNewRow>
+									<HorizontalStretch>false</HorizontalStretch>
+									<VerticalStretch>false</VerticalStretch>
+									<DataPath>Константа_ПользователиСПолнымиПравамиНаРедактированиеТоваровВВозвратеТоваров</DataPath>
+									<RowPictureDataPath>Константа_ПользователиСПолнымиПравамиНаРедактированиеТоваровВВозвратеТоваров.Picture</RowPictureDataPath>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Полные права на редактирование таблицы "Товары" в документе "Возврат товаров от клиента"</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ToolTipRepresentation>ShowTop</ToolTipRepresentation>
+									<ContextMenu name="Константа_ПользователиСПолнымиПравамиНаРедактированиеТоваровВВозвратеТоваровКонтекстноеМеню" id="223"/>
+									<AutoCommandBar name="Константа_ПользователиСПолнымиПравамиНаРедактированиеТоваровВВозвратеТоваровКоманднаяПанель" id="224"/>
+									<ExtendedTooltip name="Константа_ПользователиСПолнымиПравамиНаРедактированиеТоваровВВозвратеТоваровРасширеннаяПодсказка" id="225"/>
+									<SearchStringAddition name="Константа_ПользователиСПолнымиПравамиНаРедактированиеТоваровВВозвратеТоваровСтрокаПоиска" id="226">
+										<AdditionSource>
+											<Item>Константа_ПользователиСПолнымиПравамиНаРедактированиеТоваровВВозвратеТоваров</Item>
+											<Type>SearchStringRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="Константа_ПользователиСПолнымиПравамиНаРедактированиеТоваровВВозвратеТоваровСтрокаПоискаКонтекстноеМеню" id="227"/>
+										<ExtendedTooltip name="Константа_ПользователиСПолнымиПравамиНаРедактированиеТоваровВВозвратеТоваровСтрокаПоискаРасширеннаяПодсказка" id="228"/>
+									</SearchStringAddition>
+									<ViewStatusAddition name="Константа_ПользователиСПолнымиПравамиНаРедактированиеТоваровВВозвратеТоваровСостояниеПросмотра" id="229">
+										<AdditionSource>
+											<Item>Константа_ПользователиСПолнымиПравамиНаРедактированиеТоваровВВозвратеТоваров</Item>
+											<Type>ViewStatusRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="Константа_ПользователиСПолнымиПравамиНаРедактированиеТоваровВВозвратеТоваровСостояниеПросмотраКонтекстноеМеню" id="230"/>
+										<ExtendedTooltip name="Константа_ПользователиСПолнымиПравамиНаРедактированиеТоваровВВозвратеТоваровСостояниеПросмотраРасширеннаяПодсказка" id="231"/>
+									</ViewStatusAddition>
+									<SearchControlAddition name="Константа_ПользователиСПолнымиПравамиНаРедактированиеТоваровВВозвратеТоваровУправлениеПоиском" id="232">
+										<AdditionSource>
+											<Item>Константа_ПользователиСПолнымиПравамиНаРедактированиеТоваровВВозвратеТоваров</Item>
+											<Type>SearchControl</Type>
+										</AdditionSource>
+										<ContextMenu name="Константа_ПользователиСПолнымиПравамиНаРедактированиеТоваровВВозвратеТоваровУправлениеПоискомКонтекстноеМеню" id="233"/>
+										<ExtendedTooltip name="Константа_ПользователиСПолнымиПравамиНаРедактированиеТоваровВВозвратеТоваровУправлениеПоискомРасширеннаяПодсказка" id="234"/>
+									</SearchControlAddition>
+									<ChildItems>
+										<InputField name="Константа_ПользователиСПолнымиПравамиНаРедактированиеТоваровВВозвратеТоваровЗначение" id="235">
+											<DataPath>Константа_ПользователиСПолнымиПравамиНаРедактированиеТоваровВВозвратеТоваров.Value</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="Константа_ПользователиСПолнымиПравамиНаРедактированиеТоваровВВозвратеТоваровЗначениеКонтекстноеМеню" id="236"/>
+											<ExtendedTooltip name="Константа_ПользователиСПолнымиПравамиНаРедактированиеТоваровВВозвратеТоваровЗначениеРасширеннаяПодсказка" id="237"/>
+										</InputField>
+									</ChildItems>
+								</Table>
+								<Table name="Константа_ПользователиСПолнымиПравамиНаРедактированиеОтгружаемыхТовароыВРасходномОрдере" id="238">
+									<Representation>List</Representation>
+									<RowSelectionMode>Cell</RowSelectionMode>
+									<Header>false</Header>
+									<HorizontalLinesBWA>false</HorizontalLinesBWA>
+									<VerticalLinesBWA>false</VerticalLinesBWA>
+									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
+									<AutoInsertNewRow>true</AutoInsertNewRow>
+									<HorizontalStretch>false</HorizontalStretch>
+									<VerticalStretch>false</VerticalStretch>
+									<DataPath>Константа_ПользователиСПолнымиПравамиНаРедактированиеОтгружаемыхТовароыВРасходномОрдере</DataPath>
+									<RowPictureDataPath>Константа_ПользователиСПолнымиПравамиНаРедактированиеОтгружаемыхТовароыВРасходномОрдере.Picture</RowPictureDataPath>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Полные права на редактирование таблицы "Отгружаемые товары" в документе "Расходный ордер на товары"</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ToolTipRepresentation>ShowTop</ToolTipRepresentation>
+									<ContextMenu name="Константа_ПользователиСПолнымиПравамиНаРедактированиеОтгружаемыхТовароыВРасходномОрдереКонтекстноеМеню" id="239"/>
+									<AutoCommandBar name="Константа_ПользователиСПолнымиПравамиНаРедактированиеОтгружаемыхТовароыВРасходномОрдереКоманднаяПанель" id="240"/>
+									<ExtendedTooltip name="Константа_ПользователиСПолнымиПравамиНаРедактированиеОтгружаемыхТовароыВРасходномОрдереРасширеннаяПодсказка" id="241"/>
+									<SearchStringAddition name="Константа_ПользователиСПолнымиПравамиНаРедактированиеОтгружаемыхТовароыВРасходномОрдереСтрокаПоиска" id="242">
+										<AdditionSource>
+											<Item>Константа_ПользователиСПолнымиПравамиНаРедактированиеОтгружаемыхТовароыВРасходномОрдере</Item>
+											<Type>SearchStringRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="Константа_ПользователиСПолнымиПравамиНаРедактированиеОтгружаемыхТовароыВРасходномОрдереСтрокаПоискаКонтекстноеМеню" id="243"/>
+										<ExtendedTooltip name="Константа_ПользователиСПолнымиПравамиНаРедактированиеОтгружаемыхТовароыВРасходномОрдереСтрокаПоискаРасширеннаяПодсказка" id="244"/>
+									</SearchStringAddition>
+									<ViewStatusAddition name="Константа_ПользователиСПолнымиПравамиНаРедактированиеОтгружаемыхТовароыВРасходномОрдереСостояниеПросмотра" id="245">
+										<AdditionSource>
+											<Item>Константа_ПользователиСПолнымиПравамиНаРедактированиеОтгружаемыхТовароыВРасходномОрдере</Item>
+											<Type>ViewStatusRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="Константа_ПользователиСПолнымиПравамиНаРедактированиеОтгружаемыхТовароыВРасходномОрдереСостояниеПросмотраКонтекстноеМеню" id="246"/>
+										<ExtendedTooltip name="Константа_ПользователиСПолнымиПравамиНаРедактированиеОтгружаемыхТовароыВРасходномОрдереСостояниеПросмотраРасширеннаяПодсказка" id="247"/>
+									</ViewStatusAddition>
+									<SearchControlAddition name="Константа_ПользователиСПолнымиПравамиНаРедактированиеОтгружаемыхТовароыВРасходномОрдереУправлениеПоиском" id="248">
+										<AdditionSource>
+											<Item>Константа_ПользователиСПолнымиПравамиНаРедактированиеОтгружаемыхТовароыВРасходномОрдере</Item>
+											<Type>SearchControl</Type>
+										</AdditionSource>
+										<ContextMenu name="Константа_ПользователиСПолнымиПравамиНаРедактированиеОтгружаемыхТовароыВРасходномОрдереУправлениеПоискомКонтекстноеМеню" id="249"/>
+										<ExtendedTooltip name="Константа_ПользователиСПолнымиПравамиНаРедактированиеОтгружаемыхТовароыВРасходномОрдереУправлениеПоискомРасширеннаяПодсказка" id="250"/>
+									</SearchControlAddition>
+									<ChildItems>
+										<InputField name="Константа_ПользователиСПолнымиПравамиНаРедактированиеОтгружаемыхТовароыВРасходномОрдереЗначение" id="251">
+											<DataPath>Константа_ПользователиСПолнымиПравамиНаРедактированиеОтгружаемыхТовароыВРасходномОрдере.Value</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
+											<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+											<ContextMenu name="Константа_ПользователиСПолнымиПравамиНаРедактированиеОтгружаемыхТовароыВРасходномОрдереЗначениеКонтекстноеМеню" id="252"/>
+											<ExtendedTooltip name="Константа_ПользователиСПолнымиПравамиНаРедактированиеОтгружаемыхТовароыВРасходномОрдереЗначениеРасширеннаяПодсказка" id="253"/>
+										</InputField>
+									</ChildItems>
+								</Table>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаРаботаСФайлами" id="176">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Файлы</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница работа с файлами</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<ScrollOnCompress>true</ScrollOnCompress>
+					<ExtendedTooltip name="СтраницаРаботаСФайламиРасширеннаяПодсказка" id="177"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаКартинкиНоменклатуры" id="178">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Картинки номенклатуры</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа картинки номенклатуры</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>WeakSeparation</Representation>
+							<ExtendedTooltip name="ГруппаКартинкиНоменклатурыРасширеннаяПодсказка" id="179"/>
+							<ChildItems>
+								<InputField name="Константа_КаталогПоискаКартинокНоменклатуры" id="180">
+									<DataPath>Константа_КаталогПоискаКартинокНоменклатуры</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Каталог поиска</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Каталог, из которого будут загружаться картинки</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="Константа_КаталогПоискаКартинокНоменклатурыКонтекстноеМеню" id="181"/>
+									<ExtendedTooltip name="Константа_КаталогПоискаКартинокНоменклатурыРасширеннаяПодсказка" id="182"/>
+								</InputField>
+								<InputField name="Константа_СписокРасширенийФайлов" id="183">
+									<DataPath>Константа_СписокРасширенийФайлов</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Фильтр</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Перечень допустимых расширений файлов</v8:content>
+										</v8:item>
+									</ToolTip>
+									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+									<ChoiceButton>true</ChoiceButton>
+									<ClearButton>false</ClearButton>
+									<SpinButton>false</SpinButton>
+									<OpenButton>true</OpenButton>
+									<CreateButton>true</CreateButton>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="Константа_СписокРасширенийФайловКонтекстноеМеню" id="184"/>
+									<ExtendedTooltip name="Константа_СписокРасширенийФайловРасширеннаяПодсказка" id="185"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаРекламаВСчетеНаОплату" id="254">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Реклама в ПФ "Счет на оплату"</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа реклама в счете на оплату</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>HorizontalIfPossible</Group>
+							<Representation>WeakSeparation</Representation>
+							<ExtendedTooltip name="ГруппаРекламаВСчетеНаОплатуРасширеннаяПодсказка" id="255"/>
+							<ChildItems>
+								<InputField name="Константа_ПутьКФайлуСРекламой" id="256">
+									<DataPath>Константа_ПутьКФайлуСРекламой</DataPath>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Путь к папке, в которой находится изображение rekl.jpg </v8:content>
+										</v8:item>
+									</ToolTip>
+									<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+									<ChoiceButton>true</ChoiceButton>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="Константа_ПутьКФайлуСРекламойКонтекстноеМеню" id="257"/>
+									<ExtendedTooltip name="Константа_ПутьКФайлуСРекламойРасширеннаяПодсказка" id="258"/>
+									<Events>
+										<Event name="StartChoice">Константа_ПутьКФайлуСРекламойНачалоВыбора</Event>
+									</Events>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="СтаницаНастройкиЦенообразования" id="78">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ценообразование</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Станица настройки ценообразования</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<ScrollOnCompress>true</ScrollOnCompress>
+					<ExtendedTooltip name="СтаницаНастройкиЦенообразованияРасширеннаяПодсказка" id="79"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаОбъединение_НастройкиЦенообразования" id="127">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа объединение настройки ценообразования</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа объединение настройки ценообразования</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаОбъединение_НастройкиЦенообразованияРасширеннаяПодсказка" id="128"/>
+							<ChildItems>
+								<UsualGroup name="СтраницаНастройкиУчета_Ценообразование" id="39">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Настройки ценообразования</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Страница настройки учета ценообразование</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="СтраницаНастройкиУчета_ЦенообразованиеРасширеннаяПодсказка" id="40"/>
+									<ChildItems>
+										<InputField name="Константа_ЦенаА" id="212">
+											<DataPath>Константа_ЦенаА</DataPath>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Используется в документах продажи, применяется в оценке показателей маркетинговых акций </v8:content>
+												</v8:item>
+											</ToolTip>
+											<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+											<ContextMenu name="Константа_ЦенаАКонтекстноеМеню" id="213"/>
+											<ExtendedTooltip name="Константа_ЦенаАРасширеннаяПодсказка" id="214"/>
+										</InputField>
+										<InputField name="Константа_ЦенаР" id="105">
+											<DataPath>Константа_ЦенаР</DataPath>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Используется в документах продажи, применяется в оценке показателей маркетинговых акций </v8:content>
+												</v8:item>
+											</ToolTip>
+											<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+											<ContextMenu name="Константа_ЦенаРКонтекстноеМеню" id="106"/>
+											<ExtendedTooltip name="Константа_ЦенаРРасширеннаяПодсказка" id="107"/>
+										</InputField>
+										<InputField name="Константа_ЦенаД" id="62">
+											<DataPath>Константа_ЦенаД</DataPath>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Используется в документах продажи, применяется в оценке показателей маркетинговых акций. Ранее "Цена Д"</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+											<ContextMenu name="Константа_ЦенаДКонтекстноеМеню" id="63"/>
+											<ExtendedTooltip name="Константа_ЦенаДРасширеннаяПодсказка" id="64"/>
+										</InputField>
+										<InputField name="Константа_ЦенаН" id="102">
+											<DataPath>Константа_ЦенаН</DataPath>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Используется в документах продажи, применяется в оценке показателей маркетинговых акций </v8:content>
+												</v8:item>
+											</ToolTip>
+											<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+											<ContextMenu name="Константа_ЦенаНКонтекстноеМеню" id="103"/>
+											<ExtendedTooltip name="Константа_ЦенаНРасширеннаяПодсказка" id="104"/>
+										</InputField>
+										<InputField name="Константа_ЦенаУ" id="47">
+											<DataPath>Константа_ЦенаУ</DataPath>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Не используется в документах продажи, устанавливается автоматически после расчета себестоимости</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+											<ContextMenu name="Константа_ЦенаУКонтекстноеМеню" id="48"/>
+											<ExtendedTooltip name="Константа_ЦенаУРасширеннаяПодсказка" id="49"/>
+										</InputField>
+										<InputField name="Константа_ЦенаП" id="44">
+											<DataPath>Константа_ЦенаП</DataPath>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Не используется в документах продажи, устанавливается на основании документов поставки</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+											<ContextMenu name="Константа_ЦенаПКонтекстноеМеню" id="45"/>
+											<ExtendedTooltip name="Константа_ЦенаПРасширеннаяПодсказка" id="46"/>
+										</InputField>
+										<InputField name="Константа_ЦенаС" id="41">
+											<DataPath>Константа_ЦенаС</DataPath>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Не используется в документах продажи, используется при передаче товаров между организациями</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+											<ContextMenu name="Константа_ЦенаСКонтекстноеМеню" id="42"/>
+											<ExtendedTooltip name="Константа_ЦенаСРасширеннаяПодсказка" id="43"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="СтраницаНастройкиУчета_ПорядокЦенДляОтчетов" id="129">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Страница настройки учета порядок цен для отчетов</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Страница настройки учета порядок цен для отчетов</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Usual</Behavior>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="СтраницаНастройкиУчета_ПорядокЦенДляОтчетовРасширеннаяПодсказка" id="130"/>
+									<ChildItems>
+										<LabelDecoration name="Надпись_ПорядокВидовЦенДляОтчетов" id="131">
+											<Visible>false</Visible>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Порядок видов цен для отчетов:</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Используется для отчетов "Анализ цен и наценок", "Анализ цен, наценок и скидок"</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ToolTipRepresentation>None</ToolTipRepresentation>
+											<ContextMenu name="Надпись_ПорядокВидовЦенДляОтчетовКонтекстноеМеню" id="132"/>
+											<ExtendedTooltip name="Надпись_ПорядокВидовЦенДляОтчетовРасширеннаяПодсказка" id="133"/>
+										</LabelDecoration>
+										<Table name="Таблица_ПорядокВидовЦенДляОтчетов" id="108">
+											<Representation>List</Representation>
+											<TitleLocation>Top</TitleLocation>
+											<ChangeRowSet>false</ChangeRowSet>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<MaxWidth>53</MaxWidth>
+											<HeightInTableRows>11</HeightInTableRows>
+											<AutoMaxRowsCount>false</AutoMaxRowsCount>
+											<RowSelectionMode>Cell</RowSelectionMode>
+											<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
+											<AutoInsertNewRow>true</AutoInsertNewRow>
+											<HorizontalStretch>false</HorizontalStretch>
+											<VerticalStretch>false</VerticalStretch>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<DataPath>Таблица_ПорядокВидовЦенДляОтчетов</DataPath>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="Таблица_ПорядокВидовЦенДляОтчетовКонтекстноеМеню" id="109"/>
+											<AutoCommandBar name="Таблица_ПорядокВидовЦенДляОтчетовКоманднаяПанель" id="110">
+												<ChildItems>
+													<Button name="ОчиститьСсылкиНаУдаленныеОбъекты" id="215">
+														<Type>CommandBarButton</Type>
+														<Representation>PictureAndText</Representation>
+														<CommandName>Form.Command.Таблица_ПорядокВидовЦенДляОтчетов_ОчиститьСсылкиНаУдаленныеОбъекты</CommandName>
+														<Picture>
+															<xr:Ref>StdPicture.Delete</xr:Ref>
+															<xr:LoadTransparent>true</xr:LoadTransparent>
+														</Picture>
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Очистить ссылки на удаленные объекты</v8:content>
+															</v8:item>
+														</Title>
+														<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+														<ExtendedTooltip name="ОчиститьСсылкиНаУдаленныеОбъектыРасширеннаяПодсказка" id="216"/>
+													</Button>
+												</ChildItems>
+											</AutoCommandBar>
+											<ExtendedTooltip name="Таблица_ПорядокВидовЦенДляОтчетовРасширеннаяПодсказка" id="111"/>
+											<SearchStringAddition name="Таблица_ПорядокВидовЦенДляОтчетовСтрокаПоиска" id="112">
+												<AdditionSource>
+													<Item>Таблица_ПорядокВидовЦенДляОтчетов</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="Таблица_ПорядокВидовЦенДляОтчетовСтрокаПоискаКонтекстноеМеню" id="113"/>
+												<ExtendedTooltip name="Таблица_ПорядокВидовЦенДляОтчетовСтрокаПоискаРасширеннаяПодсказка" id="114"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="Таблица_ПорядокВидовЦенДляОтчетовСостояниеПросмотра" id="115">
+												<AdditionSource>
+													<Item>Таблица_ПорядокВидовЦенДляОтчетов</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="Таблица_ПорядокВидовЦенДляОтчетовСостояниеПросмотраКонтекстноеМеню" id="116"/>
+												<ExtendedTooltip name="Таблица_ПорядокВидовЦенДляОтчетовСостояниеПросмотраРасширеннаяПодсказка" id="117"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="Таблица_ПорядокВидовЦенДляОтчетовУправлениеПоиском" id="118">
+												<AdditionSource>
+													<Item>Таблица_ПорядокВидовЦенДляОтчетов</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="Таблица_ПорядокВидовЦенДляОтчетовУправлениеПоискомКонтекстноеМеню" id="119"/>
+												<ExtendedTooltip name="Таблица_ПорядокВидовЦенДляОтчетовУправлениеПоискомРасширеннаяПодсказка" id="120"/>
+											</SearchControlAddition>
+											<Events>
+												<Event name="OnChange">Таблица_ПорядокВидовЦенДляОтчетовПриИзменении</Event>
+											</Events>
+											<ChildItems>
+												<InputField name="Таблица_ПорядокВидовЦенДляОтчетовНомерСтроки" id="121">
+													<DataPath>Таблица_ПорядокВидовЦенДляОтчетов.НомерСтроки</DataPath>
+													<ReadOnly>true</ReadOnly>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>N</v8:content>
+														</v8:item>
+													</Title>
+													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
+													<ContextMenu name="Таблица_ПорядокВидовЦенДляОтчетовНомерСтрокиКонтекстноеМеню" id="122"/>
+													<ExtendedTooltip name="Таблица_ПорядокВидовЦенДляОтчетовНомерСтрокиРасширеннаяПодсказка" id="123"/>
+												</InputField>
+												<InputField name="Таблица_ПорядокВидовЦенДляОтчетовВидЦен" id="124">
+													<DataPath>Таблица_ПорядокВидовЦенДляОтчетов.ВидЦен</DataPath>
+													<ReadOnly>true</ReadOnly>
+													<EditMode>EnterOnInput</EditMode>
+													<AutoEditMode>true</AutoEditMode>
+													<ContextMenu name="Таблица_ПорядокВидовЦенДляОтчетовВидЦенКонтекстноеМеню" id="125"/>
+													<ExtendedTooltip name="Таблица_ПорядокВидовЦенДляОтчетовВидЦенРасширеннаяПодсказка" id="126"/>
+												</InputField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.ЮИК_ДополнительныеНастройки</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="Константа_ОптовыеСклады" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Оптовые склады</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Склады</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Константа_ОрганизацияОбязательства" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обязателсьтва</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Организации</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Константа_АктивПоОбязательствам" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Актив при отражении 
+Обязательств</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfCharacteristicTypesRef.СтатьиАктивовПассивов</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Константа_ОсновноеПодразделение" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Основное подразделение</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.СтруктураПредприятия</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Константа_КонтрольПересеченияДействияМаркетинговыхАкций" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Контроль пересечения действия маркетинговых акций</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Константа_ЦенаС" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид цен "Цена С"</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ВидыЦен</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Константа_ЦенаП" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид цен "Цена П"</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ВидыЦен</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Константа_ЦенаУ" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид цен "Цена У"</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ВидыЦен</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Константа_ФорматМагазинов" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Формат магазинов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ФорматыМагазинов</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Константа_СтатьяТранзитРасходов" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статья "Транзит расходов"</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfCharacteristicTypesRef.СтатьиАктивовПассивов</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Константа_ПодразделениеРозничныеМагазины" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Розничные магазины</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.СтруктураПредприятия</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Константа_СлужебнаяНоменклатура" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Служебная номенклатура</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Номенклатура</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Константа_ЦенаД" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид цен "Цена М"</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ВидыЦен</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Константа_ОтветственныйЗаПодписание_МаркетинговаяАкция" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ответственный за подписание маркетинговая акция</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ФизическиеЛица</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Константа_ОтветственныйЗаПодписаниеДолжность_МаркетинговаяАкция" id="16">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ответственный за подписание должность маркетинговая акция</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>150</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Константа_ОтветственныйЗаУтверждение_МаркетинговаяАкция" id="17">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ответственный за утверждение маркетинговая акция</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ФизическиеЛица</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Константа_ЗапретПодтвержденияЗаказовПоставщикамБезСогласования" id="18">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запрет подтверждения заказов поставщикам без согласования</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Константа_ОтветственныйЗаСогласование1_МаркетинговаяАкция" id="19">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ответственный</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ФизическиеЛица</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Константа_ОтветственныйЗаСогласование2_МаркетинговаяАкция" id="20">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ответственный</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ФизическиеЛица</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Константа_ОтветственныйЗаСогласование3_МаркетинговаяАкция" id="21">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ответственный</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ФизическиеЛица</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Константа_ОтветственныйЗаСогласование4_МаркетинговаяАкция" id="22">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ответственный</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ФизическиеЛица</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Константа_ОтветственныйЗаСогласование5_МаркетинговаяАкция" id="23">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ответственный</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ФизическиеЛица</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Константа_ЦенаН" id="24">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид цен "Цена Н"</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ВидыЦен</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Константа_ЦенаР" id="25">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид цен "Цена Р"</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ВидыЦен</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Таблица_ПорядокВидовЦенДляОтчетов" id="26">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Порядок видов цен для отчетов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="НомерСтроки" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номер строки</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>3</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ВидЦен" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вид цен</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ВидыЦен</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="Константа_СтатьяКурсовыеРазницы" id="27">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статья "Курсовые разницы"</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfCharacteristicTypesRef.СтатьиАктивовПассивов</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Константа_СписокДокументовСквознойНумерации" id="28">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Константа список документов сквозной нумерации</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+			<Settings xsi:type="v8:TypeDescription">
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>250</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Settings>
+		</Attribute>
+		<Attribute name="Константа_СтатьяРасходаТаможенныйСбор" id="29">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статья расхода "Таможенный сбор"</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfCharacteristicTypesRef.СтатьиРасходов</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Константа_СтатьяРасходаТаможенныйШтраф" id="30">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статья расхода "Таможенный штраф"</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ChartOfCharacteristicTypesRef.СтатьиРасходов</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Константа_ОтключитьКонтрольСоответствияТоварногоСоставаВЗаказахПоставщикам" id="31">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отключить контроль соответствия согласованному товарному составу в заказах поставщикам</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="Константа_ОсновноеПодразделение_КП" id="32">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Основное подразделение (КП)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.СтруктураПредприятия</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Константа_ОсновнойВариантОбеспечения_КП" id="33">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Основной вариант обеспечения (КП)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.ВариантыОбеспечения</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Константа_КаталогПоискаКартинокНоменклатуры" id="34">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Каталог поиска картинок номенклатуры</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Константа_СписокРасширенийФайлов" id="35">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список расширений файлов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+			<Settings xsi:type="v8:TypeDescription">
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Settings>
+		</Attribute>
+		<Attribute name="Константа_ПользователиСПравомЗаписиВозвратаТоваровБезРаспоряжения" id="36">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Запись документа Возврат товаров от клиента без указанного документа-распоряжения</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+			<Settings xsi:type="v8:TypeDescription">
+				<v8:Type>cfg:CatalogRef.Пользователи</v8:Type>
+			</Settings>
+		</Attribute>
+		<Attribute name="Константа_ЦенаА" id="37">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид цен "Цена А"</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ВидыЦен</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Константа_ОрганизацияДляВозвратаТоваров" id="38">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Организация в "Возврате товаров"</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Организации</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Константа_ПользователиСПолнымиПравамиНаРедактированиеТоваровВВозвратеТоваров" id="39">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Полные права на редактирование таблицы "Товары" в документе "Возврат товаров от клиента"</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+			<Settings xsi:type="v8:TypeDescription">
+				<v8:Type>cfg:CatalogRef.Пользователи</v8:Type>
+			</Settings>
+		</Attribute>
+		<Attribute name="Константа_ПользователиСПолнымиПравамиНаРедактированиеОтгружаемыхТовароыВРасходномОрдере" id="40">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Полные права на редактирование таблицы "Отгружаемые товары" в документе "Расходный ордер на товары"</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+			<Settings xsi:type="v8:TypeDescription">
+				<v8:Type>cfg:CatalogRef.Пользователи</v8:Type>
+			</Settings>
+		</Attribute>
+		<Attribute name="Константа_ПутьКФайлуСРекламой" id="41">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Путь к файлу</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Константа_ОбменБП_ПравилаКонвертацииПередачиМеждуОрганизациямиВПеремещениеТоваров" id="42">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Правила конвертации документа "Передача товаров между организациями" в документ "Перемещение товаров"</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Условие_ОрганизацияОтправитель" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Организация (отправитель)</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Организации</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Условие_ОрганизацияПолучатель" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Организация (получатель)</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Организации</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Параметр_СкладОтправитель" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Склад (отправитель)</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Склады</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Параметр_СкладПолучатель" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Склад (получатель)</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Склады</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Параметр_Организация" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Организация</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Организации</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Ограничение_ОтправкаДанных" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отправка данных</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="Константа_ОбменБП_ВознаграждениеКомиссионераГФУ" id="43">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вознаграждение комиссионера (ГФУ)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ГруппыФинансовогоУчетаНоменклатуры</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="СохранитьНастройки" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить настройки</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить настройки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.Write</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>СохранитьНастройки</Action>
+			<Representation>TextPicture</Representation>
+			<ModifiesSavedData>true</ModifiesSavedData>
+		</Command>
+		<Command name="Таблица_ПорядокВидовЦенДляОтчетов_ОчиститьСсылкиНаУдаленныеОбъекты" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Таблица порядок видов цен для отчетов очистить ссылки на удаленные объекты</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Таблица порядок видов цен для отчетов очистить ссылки на удаленные объекты</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Таблица_ПорядокВидовЦенДляОтчетов_ОчиститьСсылкиНаУдаленныеОбъекты</Action>
+		</Command>
+	</Commands>
+</Form>

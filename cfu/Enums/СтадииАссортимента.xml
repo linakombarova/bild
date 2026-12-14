@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Enum uuid="a0c96498-610b-4fe1-b986-39eb65d076fc">
+		<InternalInfo>
+			<xr:GeneratedType name="EnumRef.СтадииАссортимента" category="Ref">
+				<xr:TypeId>360c343b-8338-4630-a484-c15df7c6945c</xr:TypeId>
+				<xr:ValueId>e51e5b25-b74c-4f02-8e47-ad4e617ca07f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumManager.СтадииАссортимента" category="Manager">
+				<xr:TypeId>8abba3f7-76f7-42e0-b452-77a4d8981587</xr:TypeId>
+				<xr:ValueId>7af5eff3-7176-4327-84be-de63c341add1</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="EnumList.СтадииАссортимента" category="List">
+				<xr:TypeId>74593db8-8b1b-4f55-a62f-05b4f7aa8a3f</xr:TypeId>
+				<xr:ValueId>16b3414a-de12-4a23-984e-0cb537454ef8</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СтадииАссортимента</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>b1af6ecc-26d0-4d45-ae9e-f56c312900e2</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects/>
+	</Enum>
+</MetaDataObject>

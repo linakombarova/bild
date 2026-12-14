@@ -1,0 +1,515 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Подбор товаров по остаткам</v8:content>
+		</v8:item>
+	</Title>
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
+	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
+	<SaveDataInSettings>UseList</SaveDataInSettings>
+	<AutoTitle>false</AutoTitle>
+	<Group>Vertical</Group>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ПеренестиВДокумент" id="125">
+				<Type>CommandBarButton</Type>
+				<DefaultButton>true</DefaultButton>
+				<SkipOnInput>false</SkipOnInput>
+				<CommandName>0</CommandName>
+				<ButtonImportance>Main</ButtonImportance>
+				<ExtendedTooltip name="ПеренестиВДокументExtendedTooltip" id="206"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<ChildItems>
+		<UsualGroup name="ГруппаОрганизация" id="102">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Организация</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Horizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаОрганизацияExtendedTooltip" id="207"/>
+			<ChildItems>
+				<InputField name="Дата" id="186">
+					<TitleLocation>Top</TitleLocation>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="187"/>
+					<ExtendedTooltip name="ДатаExtendedTooltip" id="208"/>
+				</InputField>
+				<InputField name="Организация" id="146">
+					<ReadOnly>true</ReadOnly>
+					<TitleLocation>Top</TitleLocation>
+					<ContextMenu name="ОрганизацияКонтекстноеМеню" id="147"/>
+					<ExtendedTooltip name="ОрганизацияExtendedTooltip" id="209"/>
+				</InputField>
+				<InputField name="Поставщик" id="188">
+					<ReadOnly>true</ReadOnly>
+					<TitleLocation>Top</TitleLocation>
+					<ContextMenu name="ПоставщикКонтекстноеМеню" id="189"/>
+					<ExtendedTooltip name="ПоставщикExtendedTooltip" id="210"/>
+				</InputField>
+				<InputField name="Склад" id="195">
+					<ReadOnly>true</ReadOnly>
+					<TitleLocation>Top</TitleLocation>
+					<ContextMenu name="СкладКонтекстноеМеню" id="196"/>
+					<ExtendedTooltip name="СкладExtendedTooltip" id="211"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаТовары" id="17">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Товары</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаТоварыExtendedTooltip" id="212"/>
+			<ChildItems>
+				<Table name="Товары" id="8">
+					<Representation>List</Representation>
+					<SkipOnInput>false</SkipOnInput>
+					<ChangeRowSet>false</ChangeRowSet>
+					<ChangeRowOrder>false</ChangeRowOrder>
+					<RowSelectionMode>Cell</RowSelectionMode>
+					<AutoInsertNewRow>true</AutoInsertNewRow>
+					<InitialTreeView>ExpandAllLevels</InitialTreeView>
+					<EnableStartDrag>true</EnableStartDrag>
+					<EnableDrag>true</EnableDrag>
+					<FileDragMode>AsFile</FileDragMode>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Товары</v8:content>
+						</v8:item>
+					</Title>
+					<RowFilter xsi:nil="true"/>
+					<ContextMenu name="ТоварыКонтекстноеМеню" id="9"/>
+					<AutoCommandBar name="ТоварыКоманднаяПанель" id="10">
+						<Autofill>false</Autofill>
+						<ChildItems>
+							<Button name="ТоварыВыбрать" id="148">
+								<Type>CommandBarButton</Type>
+								<Representation>PictureAndText</Representation>
+								<SkipOnInput>false</SkipOnInput>
+								<CommandName>0</CommandName>
+								<ExtendedTooltip name="ТоварыВыбратьExtendedTooltip" id="213"/>
+							</Button>
+							<Button name="ТоварыИсключить" id="149">
+								<Type>CommandBarButton</Type>
+								<Representation>PictureAndText</Representation>
+								<SkipOnInput>false</SkipOnInput>
+								<CommandName>0</CommandName>
+								<ExtendedTooltip name="ТоварыИсключитьExtendedTooltip" id="214"/>
+							</Button>
+							<Button name="ТоварыОбновить" id="192">
+								<Type>CommandBarButton</Type>
+								<SkipOnInput>false</SkipOnInput>
+								<CommandName>0</CommandName>
+								<ExtendedTooltip name="ТоварыОбновитьExtendedTooltip" id="215"/>
+							</Button>
+							<Button name="ТоварыНайти" id="164">
+								<Type>CommandBarButton</Type>
+								<SkipOnInput>false</SkipOnInput>
+								<CommandName>0</CommandName>
+								<ExtendedTooltip name="ТоварыНайтиExtendedTooltip" id="216"/>
+							</Button>
+							<Button name="ТоварыОтменитьПоиск" id="165">
+								<Type>CommandBarButton</Type>
+								<SkipOnInput>false</SkipOnInput>
+								<CommandName>0</CommandName>
+								<ExtendedTooltip name="ТоварыОтменитьПоискExtendedTooltip" id="217"/>
+							</Button>
+						</ChildItems>
+					</AutoCommandBar>
+					<ExtendedTooltip name="ТоварыExtendedTooltip" id="218"/>
+					<SearchStringAddition name="ТоварыСтрокаПоиска" id="228">
+						<AdditionSource>
+							<Item>Товары</Item>
+							<Type>SearchStringRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="ТоварыСтрокаПоискаКонтекстноеМеню" id="229"/>
+						<ExtendedTooltip name="ТоварыСтрокаПоискаРасширеннаяПодсказка" id="230"/>
+					</SearchStringAddition>
+					<ViewStatusAddition name="ТоварыСостояниеПросмотра" id="231">
+						<AdditionSource>
+							<Item>Товары</Item>
+							<Type>ViewStatusRepresentation</Type>
+						</AdditionSource>
+						<HorizontalLocation>Left</HorizontalLocation>
+						<ContextMenu name="ТоварыСостояниеПросмотраКонтекстноеМеню" id="232"/>
+						<ExtendedTooltip name="ТоварыСостояниеПросмотраРасширеннаяПодсказка" id="233"/>
+					</ViewStatusAddition>
+					<SearchControlAddition name="ТоварыУправлениеПоиском" id="234">
+						<AdditionSource>
+							<Item>Товары</Item>
+							<Type>SearchControl</Type>
+						</AdditionSource>
+						<ContextMenu name="ТоварыУправлениеПоискомКонтекстноеМеню" id="235"/>
+						<ExtendedTooltip name="ТоварыУправлениеПоискомРасширеннаяПодсказка" id="236"/>
+					</SearchControlAddition>
+					<ChildItems>
+						<CheckBoxField name="ТоварыВыбран" id="134">
+							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
+							<ContextMenu name="ТоварыВыбранКонтекстноеМеню" id="135"/>
+							<ExtendedTooltip name="ТоварыВыбранExtendedTooltip" id="219"/>
+						</CheckBoxField>
+						<ColumnGroup name="ГруппаНоменклатура" id="177">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Номенклатура</v8:content>
+								</v8:item>
+							</Title>
+							<Group>InCell</Group>
+							<ExtendedTooltip name="ГруппаНоменклатураExtendedTooltip" id="220"/>
+							<ChildItems>
+								<InputField name="ТоварыНоменклатура" id="169">
+									<ReadOnly>true</ReadOnly>
+									<SkipOnInput>true</SkipOnInput>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<Width>1</Width>
+									<ContextMenu name="ТоварыНоменклатураКонтекстноеМеню" id="170"/>
+									<ExtendedTooltip name="ТоварыНоменклатураExtendedTooltip" id="221"/>
+								</InputField>
+								<InputField name="ТоварыХарактеристика" id="171">
+									<ReadOnly>true</ReadOnly>
+									<SkipOnInput>true</SkipOnInput>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<Width>1</Width>
+									<ContextMenu name="ТоварыХарактеристикаКонтекстноеМеню" id="172"/>
+									<ExtendedTooltip name="ТоварыХарактеристикаExtendedTooltip" id="222"/>
+								</InputField>
+								<InputField name="ТоварыСерия" id="204">
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<Width>10</Width>
+									<ContextMenu name="ТоварыСерияКонтекстноеМеню" id="205"/>
+									<ExtendedTooltip name="ТоварыСерияExtendedTooltip" id="223"/>
+								</InputField>
+							</ChildItems>
+						</ColumnGroup>
+						<InputField name="ТоварыСклад" id="193">
+							<ReadOnly>true</ReadOnly>
+							<SkipOnInput>true</SkipOnInput>
+							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
+							<ContextMenu name="ТоварыСкладКонтекстноеМеню" id="194"/>
+							<ExtendedTooltip name="ТоварыСкладExtendedTooltip" id="224"/>
+						</InputField>
+						<InputField name="ТоварыДокументПоступления" id="237">
+							<ReadOnly>true</ReadOnly>
+							<SkipOnInput>true</SkipOnInput>
+							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
+							<ContextMenu name="ТоварыДокументПоступленияКонтекстноеМеню" id="238"/>
+							<ExtendedTooltip name="ТоварыДокументПоступленияРасширеннаяПодсказка" id="239"/>
+						</InputField>
+						<InputField name="ТоварыКоличество" id="180">
+							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
+							<Width>1</Width>
+							<MarkNegatives>true</MarkNegatives>
+							<ContextMenu name="ТоварыКоличествоКонтекстноеМеню" id="181"/>
+							<ExtendedTooltip name="ТоварыКоличествоExtendedTooltip" id="225"/>
+						</InputField>
+						<InputField name="ТоварыКоличествоОстаток" id="175">
+							<ReadOnly>true</ReadOnly>
+							<SkipOnInput>true</SkipOnInput>
+							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
+							<Width>1</Width>
+							<MarkNegatives>true</MarkNegatives>
+							<ContextMenu name="ТоварыКоличествоОстатокКонтекстноеМеню" id="176"/>
+							<ExtendedTooltip name="ТоварыКоличествоОстатокExtendedTooltip" id="226"/>
+						</InputField>
+						<InputField name="ТоварыНоменклатураЕдиницаИзмерения" id="202">
+							<ReadOnly>true</ReadOnly>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Ед. изм.</v8:content>
+								</v8:item>
+							</Title>
+							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
+							<Width>1</Width>
+							<ContextMenu name="ТоварыНоменклатураЕдиницаИзмеренияКонтекстноеМеню" id="203"/>
+							<ExtendedTooltip name="ТоварыНоменклатураЕдиницаИзмеренияРасширеннаяПодсказка" id="227"/>
+						</InputField>
+					</ChildItems>
+				</Table>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes/>
+	<BaseForm version="2.21">
+		<Title>
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Подбор товаров по остаткам</v8:content>
+			</v8:item>
+		</Title>
+		<WindowOpeningMode>LockOwner</WindowOpeningMode>
+		<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
+		<SaveDataInSettings>UseList</SaveDataInSettings>
+		<AutoTitle>false</AutoTitle>
+		<Group>Vertical</Group>
+		<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+			<ChildItems>
+				<Button name="ПеренестиВДокумент" id="125">
+					<Type>CommandBarButton</Type>
+					<DefaultButton>true</DefaultButton>
+					<SkipOnInput>false</SkipOnInput>
+					<CommandName>0</CommandName>
+					<ButtonImportance>Main</ButtonImportance>
+					<ExtendedTooltip name="ПеренестиВДокументExtendedTooltip" id="206"/>
+				</Button>
+			</ChildItems>
+		</AutoCommandBar>
+		<ChildItems>
+			<UsualGroup name="ГруппаОрганизация" id="102">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Организация</v8:content>
+					</v8:item>
+				</Title>
+				<Group>Horizontal</Group>
+				<Behavior>Usual</Behavior>
+				<Representation>None</Representation>
+				<ShowTitle>false</ShowTitle>
+				<ExtendedTooltip name="ГруппаОрганизацияExtendedTooltip" id="207"/>
+				<ChildItems>
+					<InputField name="Дата" id="186">
+						<TitleLocation>Top</TitleLocation>
+						<ContextMenu name="ДатаКонтекстноеМеню" id="187"/>
+						<ExtendedTooltip name="ДатаExtendedTooltip" id="208"/>
+					</InputField>
+					<InputField name="Организация" id="146">
+						<ReadOnly>true</ReadOnly>
+						<TitleLocation>Top</TitleLocation>
+						<ContextMenu name="ОрганизацияКонтекстноеМеню" id="147"/>
+						<ExtendedTooltip name="ОрганизацияExtendedTooltip" id="209"/>
+					</InputField>
+					<InputField name="Поставщик" id="188">
+						<ReadOnly>true</ReadOnly>
+						<TitleLocation>Top</TitleLocation>
+						<ContextMenu name="ПоставщикКонтекстноеМеню" id="189"/>
+						<ExtendedTooltip name="ПоставщикExtendedTooltip" id="210"/>
+					</InputField>
+					<InputField name="Склад" id="195">
+						<ReadOnly>true</ReadOnly>
+						<TitleLocation>Top</TitleLocation>
+						<ContextMenu name="СкладКонтекстноеМеню" id="196"/>
+						<ExtendedTooltip name="СкладExtendedTooltip" id="211"/>
+					</InputField>
+				</ChildItems>
+			</UsualGroup>
+			<UsualGroup name="ГруппаТовары" id="17">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Товары</v8:content>
+					</v8:item>
+				</Title>
+				<Group>Vertical</Group>
+				<Behavior>Usual</Behavior>
+				<Representation>None</Representation>
+				<ShowTitle>false</ShowTitle>
+				<ExtendedTooltip name="ГруппаТоварыExtendedTooltip" id="212"/>
+				<ChildItems>
+					<Table name="Товары" id="8">
+						<Representation>List</Representation>
+						<SkipOnInput>false</SkipOnInput>
+						<ChangeRowSet>false</ChangeRowSet>
+						<ChangeRowOrder>false</ChangeRowOrder>
+						<RowSelectionMode>Cell</RowSelectionMode>
+						<AutoInsertNewRow>true</AutoInsertNewRow>
+						<InitialTreeView>ExpandAllLevels</InitialTreeView>
+						<EnableStartDrag>true</EnableStartDrag>
+						<EnableDrag>true</EnableDrag>
+						<FileDragMode>AsFile</FileDragMode>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Товары</v8:content>
+							</v8:item>
+						</Title>
+						<RowFilter xsi:nil="true"/>
+						<ContextMenu name="ТоварыКонтекстноеМеню" id="9"/>
+						<AutoCommandBar name="ТоварыКоманднаяПанель" id="10">
+							<Autofill>false</Autofill>
+							<ChildItems>
+								<Button name="ТоварыВыбрать" id="148">
+									<Type>CommandBarButton</Type>
+									<Representation>PictureAndText</Representation>
+									<SkipOnInput>false</SkipOnInput>
+									<CommandName>0</CommandName>
+									<ExtendedTooltip name="ТоварыВыбратьExtendedTooltip" id="213"/>
+								</Button>
+								<Button name="ТоварыИсключить" id="149">
+									<Type>CommandBarButton</Type>
+									<Representation>PictureAndText</Representation>
+									<SkipOnInput>false</SkipOnInput>
+									<CommandName>0</CommandName>
+									<ExtendedTooltip name="ТоварыИсключитьExtendedTooltip" id="214"/>
+								</Button>
+								<Button name="ТоварыОбновить" id="192">
+									<Type>CommandBarButton</Type>
+									<SkipOnInput>false</SkipOnInput>
+									<CommandName>0</CommandName>
+									<ExtendedTooltip name="ТоварыОбновитьExtendedTooltip" id="215"/>
+								</Button>
+								<Button name="ТоварыНайти" id="164">
+									<Type>CommandBarButton</Type>
+									<SkipOnInput>false</SkipOnInput>
+									<CommandName>0</CommandName>
+									<ExtendedTooltip name="ТоварыНайтиExtendedTooltip" id="216"/>
+								</Button>
+								<Button name="ТоварыОтменитьПоиск" id="165">
+									<Type>CommandBarButton</Type>
+									<SkipOnInput>false</SkipOnInput>
+									<CommandName>0</CommandName>
+									<ExtendedTooltip name="ТоварыОтменитьПоискExtendedTooltip" id="217"/>
+								</Button>
+							</ChildItems>
+						</AutoCommandBar>
+						<ExtendedTooltip name="ТоварыExtendedTooltip" id="218"/>
+						<SearchStringAddition name="ТоварыСтрокаПоиска" id="228">
+							<AdditionSource>
+								<Item>Товары</Item>
+								<Type>SearchStringRepresentation</Type>
+							</AdditionSource>
+							<ContextMenu name="ТоварыСтрокаПоискаКонтекстноеМеню" id="229"/>
+							<ExtendedTooltip name="ТоварыСтрокаПоискаРасширеннаяПодсказка" id="230"/>
+						</SearchStringAddition>
+						<ViewStatusAddition name="ТоварыСостояниеПросмотра" id="231">
+							<AdditionSource>
+								<Item>Товары</Item>
+								<Type>ViewStatusRepresentation</Type>
+							</AdditionSource>
+							<HorizontalLocation>Left</HorizontalLocation>
+							<ContextMenu name="ТоварыСостояниеПросмотраКонтекстноеМеню" id="232"/>
+							<ExtendedTooltip name="ТоварыСостояниеПросмотраРасширеннаяПодсказка" id="233"/>
+						</ViewStatusAddition>
+						<SearchControlAddition name="ТоварыУправлениеПоиском" id="234">
+							<AdditionSource>
+								<Item>Товары</Item>
+								<Type>SearchControl</Type>
+							</AdditionSource>
+							<ContextMenu name="ТоварыУправлениеПоискомКонтекстноеМеню" id="235"/>
+							<ExtendedTooltip name="ТоварыУправлениеПоискомРасширеннаяПодсказка" id="236"/>
+						</SearchControlAddition>
+						<ChildItems>
+							<CheckBoxField name="ТоварыВыбран" id="134">
+								<EditMode>EnterOnInput</EditMode>
+								<AutoEditMode>true</AutoEditMode>
+								<ContextMenu name="ТоварыВыбранКонтекстноеМеню" id="135"/>
+								<ExtendedTooltip name="ТоварыВыбранExtendedTooltip" id="219"/>
+							</CheckBoxField>
+							<ColumnGroup name="ГруппаНоменклатура" id="177">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Номенклатура</v8:content>
+									</v8:item>
+								</Title>
+								<Group>InCell</Group>
+								<ExtendedTooltip name="ГруппаНоменклатураExtendedTooltip" id="220"/>
+								<ChildItems>
+									<InputField name="ТоварыНоменклатура" id="169">
+										<ReadOnly>true</ReadOnly>
+										<SkipOnInput>true</SkipOnInput>
+										<EditMode>EnterOnInput</EditMode>
+										<AutoEditMode>true</AutoEditMode>
+										<Width>1</Width>
+										<ContextMenu name="ТоварыНоменклатураКонтекстноеМеню" id="170"/>
+										<ExtendedTooltip name="ТоварыНоменклатураExtendedTooltip" id="221"/>
+									</InputField>
+									<InputField name="ТоварыХарактеристика" id="171">
+										<ReadOnly>true</ReadOnly>
+										<SkipOnInput>true</SkipOnInput>
+										<EditMode>EnterOnInput</EditMode>
+										<AutoEditMode>true</AutoEditMode>
+										<Width>1</Width>
+										<ContextMenu name="ТоварыХарактеристикаКонтекстноеМеню" id="172"/>
+										<ExtendedTooltip name="ТоварыХарактеристикаExtendedTooltip" id="222"/>
+									</InputField>
+									<InputField name="ТоварыСерия" id="204">
+										<EditMode>EnterOnInput</EditMode>
+										<AutoEditMode>true</AutoEditMode>
+										<Width>10</Width>
+										<ContextMenu name="ТоварыСерияКонтекстноеМеню" id="205"/>
+										<ExtendedTooltip name="ТоварыСерияExtendedTooltip" id="223"/>
+									</InputField>
+								</ChildItems>
+							</ColumnGroup>
+							<InputField name="ТоварыСклад" id="193">
+								<ReadOnly>true</ReadOnly>
+								<SkipOnInput>true</SkipOnInput>
+								<EditMode>EnterOnInput</EditMode>
+								<AutoEditMode>true</AutoEditMode>
+								<ContextMenu name="ТоварыСкладКонтекстноеМеню" id="194"/>
+								<ExtendedTooltip name="ТоварыСкладExtendedTooltip" id="224"/>
+							</InputField>
+							<InputField name="ТоварыДокументПоступления" id="237">
+								<ReadOnly>true</ReadOnly>
+								<SkipOnInput>true</SkipOnInput>
+								<EditMode>EnterOnInput</EditMode>
+								<AutoEditMode>true</AutoEditMode>
+								<ContextMenu name="ТоварыДокументПоступленияКонтекстноеМеню" id="238"/>
+								<ExtendedTooltip name="ТоварыДокументПоступленияРасширеннаяПодсказка" id="239"/>
+							</InputField>
+							<InputField name="ТоварыКоличество" id="180">
+								<EditMode>EnterOnInput</EditMode>
+								<AutoEditMode>true</AutoEditMode>
+								<Width>1</Width>
+								<MarkNegatives>true</MarkNegatives>
+								<ContextMenu name="ТоварыКоличествоКонтекстноеМеню" id="181"/>
+								<ExtendedTooltip name="ТоварыКоличествоExtendedTooltip" id="225"/>
+							</InputField>
+							<InputField name="ТоварыКоличествоОстаток" id="175">
+								<ReadOnly>true</ReadOnly>
+								<SkipOnInput>true</SkipOnInput>
+								<EditMode>EnterOnInput</EditMode>
+								<AutoEditMode>true</AutoEditMode>
+								<Width>1</Width>
+								<MarkNegatives>true</MarkNegatives>
+								<ContextMenu name="ТоварыКоличествоОстатокКонтекстноеМеню" id="176"/>
+								<ExtendedTooltip name="ТоварыКоличествоОстатокExtendedTooltip" id="226"/>
+							</InputField>
+							<InputField name="ТоварыНоменклатураЕдиницаИзмерения" id="202">
+								<ReadOnly>true</ReadOnly>
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Ед. изм.</v8:content>
+									</v8:item>
+								</Title>
+								<EditMode>EnterOnInput</EditMode>
+								<AutoEditMode>true</AutoEditMode>
+								<Width>1</Width>
+								<ContextMenu name="ТоварыНоменклатураЕдиницаИзмеренияКонтекстноеМеню" id="203"/>
+								<ExtendedTooltip name="ТоварыНоменклатураЕдиницаИзмеренияРасширеннаяПодсказка" id="227"/>
+							</InputField>
+						</ChildItems>
+					</Table>
+				</ChildItems>
+			</UsualGroup>
+		</ChildItems>
+		<Attributes/>
+	</BaseForm>
+</Form>

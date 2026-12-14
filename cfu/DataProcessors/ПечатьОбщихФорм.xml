@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<DataProcessor uuid="3f8d8e46-a1d2-47de-85b6-f12238fc8648">
+		<InternalInfo>
+			<xr:GeneratedType name="DataProcessorObject.ПечатьОбщихФорм" category="Object">
+				<xr:TypeId>408b9c4b-e0c2-400c-84fe-4d00f9e56e43</xr:TypeId>
+				<xr:ValueId>19ea0539-a404-486e-bf31-5415fcbafb6c</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DataProcessorManager.ПечатьОбщихФорм" category="Manager">
+				<xr:TypeId>689f387c-291e-46fb-ae21-37773778eba6</xr:TypeId>
+				<xr:ValueId>8607932e-2371-47dc-825d-ce619e068099</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ManagerModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ПечатьОбщихФорм</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>4d9d7f8f-d45b-4221-9a9a-49694acadf73</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<Template>ЮИК_ПФ_MXL_НакладнаяСупер</Template>
+			<Template>ЮИК_ПФ_MXL_ПриходныйСкладскойОрдер</Template>
+			<Template>ЮИК_ПФ_MXL_РасходныйСкладскойОрдер</Template>
+			<Template>ЮИК_ПФ_MXL_УниверсальныйПередаточныйДокумент1096</Template>
+			<Template>ЮИК_ПФ_MXL_УниверсальныйПередаточныйДокумент1096_2_5</Template>
+		</ChildObjects>
+	</DataProcessor>
+</MetaDataObject>

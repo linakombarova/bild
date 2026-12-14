@@ -1,0 +1,398 @@
+﻿<package xmlns="http://v8.1c.ru/8.1/xdto" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" targetNamespace="http://uik.su/bild/seven" elementFormQualified="true" attributeFormQualified="false">
+	<objectType name="Валюта">
+		<property name="ИдентификаторКоллекции" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36"/>
+		</property>
+		<property name="Код" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Наименование" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Курс" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property name="Кратность" type="xs:decimal" lowerBound="0" form="Attribute"/>
+	</objectType>
+	<objectType name="Контрагент">
+		<property name="ИдентификаторКоллекции" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36"/>
+		</property>
+		<property name="Код" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Наименование" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="ИНН" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="КПП" type="xs:string" lowerBound="0" form="Attribute"/>
+	</objectType>
+	<objectType name="Номенклатура">
+		<property name="ИдентификаторКоллекции" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36"/>
+		</property>
+		<property name="Код" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Наименование" type="xs:string" lowerBound="0" form="Attribute"/>
+	</objectType>
+	<objectType name="НомерГТД">
+		<property name="ИдентификаторКоллекции" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36"/>
+		</property>
+		<property name="Номер" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Страна" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Количество" type="xs:decimal" lowerBound="0" form="Attribute"/>
+	</objectType>
+	<objectType name="Организация">
+		<property name="ИдентификаторКоллекции" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36"/>
+		</property>
+		<property name="Код" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Наименование" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="ИНН" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="КПП" type="xs:string" lowerBound="0" form="Attribute"/>
+	</objectType>
+	<objectType name="ПриобретениеТоваровУслуг">
+		<property name="ИдентификаторКоллекции" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36"/>
+		</property>
+		<property name="ХозяйственнаяОперация" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic"/>
+		</property>
+		<property name="Состояние" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic"/>
+		</property>
+		<property name="СостояниеПриемки" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="НалогообложениеНДС" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Номер" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Дата" type="xs:date" lowerBound="0" form="Attribute"/>
+		<property name="НомерВходящегоДокумента" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="ДатаВходящегоДокумента" type="xs:date" lowerBound="0" form="Attribute"/>
+		<property name="НаименованиеВходящегоДокумента" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="РасходыПоставкиСНДС" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property name="РасходыПоставкиБезНДС" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property name="ТаможенныеРасходыСНДС" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property name="ТаможенныеРасходыБезНДС" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property name="ТаможенныйСбор" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property name="ТаможенныйШтраф" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property name="СуммаДокумента" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property name="ЦенаВключаетНДС" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:boolean" variety="Atomic"/>
+		</property>
+		<property name="НаименованиеПоставщика" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Автор" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="Организация" type="d3p1:Организация" lowerBound="0"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="Контрагент" type="d3p1:Контрагент" lowerBound="0"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="Склад" type="d3p1:Склад" lowerBound="0"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="ТаможенныйОрган" type="d3p1:Контрагент" lowerBound="0"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="Валюта" type="d3p1:Валюта" lowerBound="0"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="ТабличнаяЧастьТовары" type="d3p1:ПриобретениеТоваровУслуг_СтрокиТабличнойЧастиТовары" lowerBound="0"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="ПриходныеОрдераНаТовары" type="d3p1:ПриходныеОрдераНаТовары"/>
+	</objectType>
+	<objectType name="ПриобретениеТоваровУслуг_СтрокаТабличнойЧастиТовары">
+		<property name="ИдентификаторКоллекции" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36"/>
+		</property>
+		<property name="НомерСтроки" type="xs:integer" lowerBound="0" form="Attribute"/>
+		<property name="Количество" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property name="КоличествоФакт" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property name="СуммаСНДС" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property name="СуммаСНДСВРублях" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="Номенклатура" type="d3p1:Номенклатура"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="НомераГТД" type="d3p1:СписокНомеровГТД" lowerBound="0"/>
+		<property name="БухгалтерскоеНаименование" type="xs:string" lowerBound="0" form="Attribute"/>
+	</objectType>
+	<objectType name="ПриобретениеТоваровУслуг_СтрокиТабличнойЧастиТовары">
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="СтрокаТабличнойЧастиТовары" type="d3p1:ПриобретениеТоваровУслуг_СтрокаТабличнойЧастиТовары" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="ПриходныеОрдераНаТовары" ordered="false" sequenced="true">
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="ПриходныйОрдерНаТовары" type="d3p1:ПриходныйОрдерНаТовары" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="ПриходныйОрдерНаТовары">
+		<property name="ИдентификаторКоллекции" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36"/>
+		</property>
+		<property name="Статус" lowerBound="0" form="Attribute"/>
+		<property name="Состояние" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic"/>
+		</property>
+		<property name="Номер" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Дата" type="xs:date" lowerBound="0" form="Attribute"/>
+		<property name="НомерВходящегоДокумента" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="ДатаВходящегоДокумента" type="xs:date" lowerBound="0" form="Attribute"/>
+		<property name="Объем" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property name="НомерСкладскогоОрдера" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Автор" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="Склад" type="d3p1:Склад" lowerBound="0"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="ТабличнаяЧастьТовары" type="d3p1:ПриходныйОрдерНаТовары_СтрокиТабличнойЧастиТовары"/>
+	</objectType>
+	<objectType name="ПриходныйОрдерНаТовары_СтрокаТабличнойЧастиТовары">
+		<property name="ИдентификаторКоллекции" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36"/>
+		</property>
+		<property name="НомерСтроки" type="xs:integer" lowerBound="0" form="Attribute"/>
+		<property name="КоличествоПлан" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property name="КоличествоФакт" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property name="Цена" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="Номенклатура" type="d3p1:Номенклатура"/>
+	</objectType>
+	<objectType name="ПриходныйОрдерНаТовары_СтрокиТабличнойЧастиТовары">
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="СтрокаТабличнойЧастиТовары" type="d3p1:ПриходныйОрдерНаТовары_СтрокаТабличнойЧастиТовары" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Склад">
+		<property name="ИдентификаторКоллекции" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36"/>
+		</property>
+		<property name="Код" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Наименование" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="ЭтоГруппа" type="xs:boolean" lowerBound="0" form="Attribute"/>
+	</objectType>
+	<objectType name="Сообщение">
+		<property name="НомерСообщения" type="xs:integer" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="ПриобретениеТоваровУслуг" type="d3p1:ПриобретениеТоваровУслуг" upperBound="-1"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="ЗаказКлиента" type="d3p1:ЗаказКлиента" upperBound="-1"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="РеализацияТоваровУслуг" type="d3p1:РеализацияТоваровУслуг" upperBound="-1"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="ВозвратТоваровОтКлиента" type="d3p1:ВозвратТоваровОтКлиента" upperBound="-1"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="ЗаданиеНаПеревозку" type="d3p1:ЗаданиеНаПеревозку" upperBound="-1"/>
+	</objectType>
+	<objectType name="СписокНомеровГТД">
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="НомерГТД" type="d3p1:НомерГТД" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="БанковскийСчет">
+		<property name="ИдентификаторКоллекции" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36"/>
+		</property>
+		<property name="БИК" type="xs:integer" lowerBound="0" form="Attribute"/>
+		<property name="НомерСчета" type="xs:integer" lowerBound="0" form="Attribute"/>
+	</objectType>
+	<objectType name="ДокументМетаданные">
+		<property name="ИдентификаторКоллекции" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36"/>
+		</property>
+		<property name="Имя" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Синоним" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Номер" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Дата" type="xs:date" lowerBound="0" form="Attribute"/>
+	</objectType>
+	<objectType name="СправочникМетаданные">
+		<property name="Имя" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Синоним" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Наименование" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Код" type="xs:string" lowerBound="0" form="Attribute"/>
+	</objectType>
+	<objectType name="ЗаказКлиента">
+		<property name="ИдентификаторКоллекции" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36"/>
+		</property>
+		<property name="НомерДокумента" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="ДатаДокумента" type="xs:date" lowerBound="0" form="Attribute"/>
+		<property name="Состояние" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic"/>
+		</property>
+		<property name="СостояниеЗаказа" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic"/>
+		</property>
+		<property name="СуммаДокумента" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property name="СуммаСкидки" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property name="СуммаДоставки" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property name="ДоставкаВключенаВСтоимость" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:boolean" variety="Atomic"/>
+		</property>
+		<property name="ЦенаВключаетНДС" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:boolean" variety="Atomic"/>
+		</property>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="Организация" type="d3p1:Организация" lowerBound="0"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="Контрагент" type="d3p1:Контрагент" lowerBound="0"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="РасчетныйСчет" type="d3p1:БанковскийСчет" lowerBound="0"/>
+		<property name="КатегорияЦен" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Автор" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="ДокументОснование" type="d3p1:ДокументМетаданные" lowerBound="0" form="Element"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="ТабличнаяЧастьТовары" type="d3p1:ЗаказКлиента_СтрокиТабличнойЧастиТовары" lowerBound="0"/>
+	</objectType>
+	<objectType name="ЗаказКлиента_СтрокиТабличнойЧастиТовары">
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="СтрокаТабличнойЧастиТовары" type="d3p1:ЗаказКлиента_СтрокаТабличнойЧастиТовары" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="ЗаказКлиента_СтрокаТабличнойЧастиТовары">
+		<property name="ИдентификаторКоллекции" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36"/>
+		</property>
+		<property name="НомерСтроки" type="xs:integer" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="Номенклатура" type="d3p1:Номенклатура"/>
+		<property name="Количество" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property name="Сумма" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property name="ЦенаБезНДС" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property name="Действие" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic"/>
+		</property>
+	</objectType>
+	<objectType name="РеализацияТоваровУслуг">
+		<property name="ИдентификаторКоллекции" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36"/>
+		</property>
+		<property name="НомерДокумента" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="ДатаДокумента" type="xs:date" lowerBound="0" form="Attribute"/>
+		<property name="НомерДоговора" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="ДатаДоговора" type="xs:date" lowerBound="0" form="Attribute"/>
+		<property name="КатегорияЦен" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="СуммаДокумента" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property name="СуммаСкидки" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property name="ЦенаВключаетНДС" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:boolean" variety="Atomic"/>
+		</property>
+		<property name="НалогообложениеНДС" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic"/>
+		</property>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="Организация" type="d3p1:Организация" lowerBound="0"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="Контрагент" type="d3p1:Контрагент" lowerBound="0"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="РасчетныйСчет" type="d3p1:БанковскийСчет" lowerBound="0"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="ДокументОснование" type="d3p1:ДокументМетаданные" lowerBound="0" form="Element"/>
+		<property name="Автор" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="СпособДоставки" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic"/>
+		</property>
+		<property name="АдресДоставки" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic"/>
+		</property>
+		<property name="Состояние" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic"/>
+		</property>
+		<property name="СостояниеРеализации" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic"/>
+		</property>
+		<property name="НомерСФ" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="ДатаСФ" type="xs:date" lowerBound="0" form="Attribute"/>
+		<property name="НомерСФПечать" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="ДатаСФПечать" type="xs:date" lowerBound="0" form="Attribute"/>
+		<property name="АвторСФ" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="ТабличнаяЧастьТовары" type="d3p1:РеализацияТоваровУслуг_СтрокиТабличнойЧастиТовары" lowerBound="0"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="РасходныеОрдераНаТовары" type="d3p1:РасходныеОрдераНаТовары"/>
+	</objectType>
+	<objectType name="РеализацияТоваровУслуг_СтрокиТабличнойЧастиТовары">
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="СтрокаТабличнойЧастиТовары" type="d3p1:РеализацияТоваровУслуг_СтрокаТабличнойЧастиТовары" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="РеализацияТоваровУслуг_СтрокаТабличнойЧастиТовары">
+		<property name="ИдентификаторКоллекции" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36"/>
+		</property>
+		<property name="НомерСтроки" type="xs:integer" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="Номенклатура" type="d3p1:Номенклатура"/>
+		<property name="Количество" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property name="Сумма" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property name="ЦенаБезНДС" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="НомерГТД" type="d3p1:НомерГТД" lowerBound="0"/>
+		<property name="БухгалтерскоеНаименование" type="xs:string" lowerBound="0" form="Attribute"/>
+	</objectType>
+	<objectType name="РасходныеОрдераНаТовары" ordered="false" sequenced="true">
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="РасходныйОрдерНаТовары" type="d3p1:РасходныйОрдерНаТовары" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="РасходныйОрдерНаТовары">
+		<property name="ИдентификаторКоллекции" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36"/>
+		</property>
+		<property name="ДатаВходящегоДокумента" type="xs:date" lowerBound="0" form="Attribute"/>
+		<property name="НомерВходящегоДокумента" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Дата" type="xs:date" lowerBound="0" form="Attribute"/>
+		<property name="ДатаОтгрузки" type="xs:date" lowerBound="0" form="Attribute"/>
+		<property name="Номер" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Состояние" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic"/>
+		</property>
+		<property name="НомерСкладскогоОрдера" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Объем" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property name="Статус" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="Склад" type="d3p1:Склад" lowerBound="0"/>
+		<property name="Автор" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="ТабличнаяЧастьТовары" type="d3p1:РасходныйОрдерНаТовары_СтрокиТабличнойЧастиТовары"/>
+		<property name="ЭтоОсновнойОрдер" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:boolean" variety="Atomic"/>
+		</property>
+	</objectType>
+	<objectType name="РасходныйОрдерНаТовары_СтрокиТабличнойЧастиТовары">
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="СтрокаТабличнойЧастиТовары" type="d3p1:РасходныйОрдерНаТовары_СтрокаТабличнойЧастиТовары" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="РасходныйОрдерНаТовары_СтрокаТабличнойЧастиТовары">
+		<property name="ИдентификаторКоллекции" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36"/>
+		</property>
+		<property name="НомерСтроки" type="xs:integer" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="Номенклатура" type="d3p1:Номенклатура"/>
+		<property name="КоличествоПлан" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property name="КоличествоФакт" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property name="Цена" type="xs:decimal" lowerBound="0" form="Attribute"/>
+	</objectType>
+	<objectType name="ВозвратТоваровОтКлиента">
+		<property name="ИдентификаторКоллекции" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36"/>
+		</property>
+		<property name="НомерДокумента" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="ДатаДокумента" type="xs:date" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="Организация" type="d3p1:Организация" lowerBound="0"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="Контрагент" type="d3p1:Контрагент" lowerBound="0"/>
+		<property name="Автор" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="Склад" type="d3p1:Склад" lowerBound="0"/>
+		<property name="Состояние" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="ДокументОснование" type="d3p1:ДокументМетаданные" lowerBound="0" form="Element"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="ТабличнаяЧастьТовары" type="d3p1:ВозвратТоваровОтКлиента_СтрокиТабличнойЧастиТовары" lowerBound="0"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="ПриходныеОрдераНаТовары" type="d3p1:ПриходныеОрдераНаТовары"/>
+	</objectType>
+	<objectType name="ВозвратТоваровОтКлиента_СтрокиТабличнойЧастиТовары">
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="СтрокаТабличнойЧастиТовары" type="d3p1:ВозвратТоваровОтКлиента_СтрокаТабличнойЧастиТовары" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="ВозвратТоваровОтКлиента_СтрокаТабличнойЧастиТовары">
+		<property name="ИдентификаторКоллекции" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36"/>
+		</property>
+		<property name="НомерСтроки" type="xs:integer" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="Номенклатура" type="d3p1:Номенклатура"/>
+		<property name="Количество" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property name="КоличествоФакт" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property name="Сумма" type="xs:decimal" lowerBound="0" form="Attribute"/>
+	</objectType>
+	<objectType name="ЗаданиеНаПеревозку">
+		<property name="ИдентификаторКоллекции" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36"/>
+		</property>
+		<property name="НомерДокумента" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="ДатаДокумента" type="xs:date" lowerBound="0" form="Attribute"/>
+		<property name="ПланВыезда" type="xs:date" lowerBound="0" form="Attribute"/>
+		<property name="Статус" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Вес" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property name="Объем" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property name="Выполняет" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="Перевозчик" type="d3p1:Контрагент" lowerBound="0"/>
+		<property name="Водитель" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="Транспорт" type="d3p1:ТранспортноеСредство" lowerBound="0" form="Element"/>
+		<property name="Ответственный" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="ИнформацияДляПечати" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="СтоимостьПеревозкиФакт" type="xs:decimal" lowerBound="0" form="Attribute"/>
+		<property name="Комментарий" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="ТабличнаяЧастьМаршрут" type="d3p1:ЗаданиеНаПеревозку_СтрокиТабличнойЧастиМаршрут" lowerBound="0"/>
+	</objectType>
+	<objectType name="ЗаданиеНаПеревозку_СтрокиТабличнойЧастиМаршрут">
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="СтрокаТабличнойЧастиМаршрут" type="d3p1:ЗаданиеНаПеревозку_СтрокаТабличнойЧастиМаршрут" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="ЗаданиеНаПеревозку_СтрокаТабличнойЧастиМаршрут">
+		<property name="ИдентификаторКоллекции" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36"/>
+		</property>
+		<property name="НомерСтроки" type="xs:integer" lowerBound="0" form="Attribute"/>
+		<property name="Адрес" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Зона" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="ДатаВремя" type="xs:date" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="ДокументыРаспоряжения" type="d3p1:ЗаданиеНаПеревозку_ДокументыРаспоряжения"/>
+	</objectType>
+	<objectType name="ЗаданиеНаПеревозку_ДокументыРаспоряжения">
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="ДокументРаспоряжение" type="d3p1:ЗаданиеНаПеревозку_ДокументРаспоряжение" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="ЗаданиеНаПеревозку_ДокументРаспоряжение">
+		<property name="ИдентификаторКоллекции" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36"/>
+		</property>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="Склад" type="d3p1:Склад"/>
+		<property name="Получатель" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="ДополнительнаяИнформация" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="ДокументРаспоряжение" type="d3p1:ДокументМетаданные" lowerBound="0" form="Element"/>
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="РеализацииДокументаРаспоряжения" type="d3p1:РеализацииДокументаРаспоряжения" lowerBound="0"/>
+	</objectType>
+	<objectType name="РеализацииДокументаРаспоряжения">
+		<property xmlns:d3p1="http://uik.su/bild/seven" name="РеализацияДокументаРаспоряжения" type="d3p1:ДокументМетаданные" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="ТранспортноеСредство">
+		<property name="ИдентификаторКоллекции" lowerBound="0" form="Attribute">
+			<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" length="36"/>
+		</property>
+		<property name="Наименование" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="ГосНомер" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Марка" type="xs:string" lowerBound="0" form="Attribute"/>
+		<property name="Вместимость" type="xs:decimal" lowerBound="0" form="Attribute"/>
+	</objectType>
+</package>

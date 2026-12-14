@@ -1,0 +1,414 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
+	<Group>Vertical</Group>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<UsualGroup name="ОбъединениеКодаИНаименования" id="31">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Объединение кода и наименования</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Объединение кода и наименования</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ОбъединениеКодаИНаименованияРасширеннаяПодсказка" id="32"/>
+			<ChildItems>
+				<InputField name="Код" id="1">
+					<DataPath>Объект.Code</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
+					<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+				</InputField>
+				<InputField name="ПрефиксУзлаОбмена" id="36">
+					<DataPath>Объект.ПрефиксУзлаОбмена</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Префикс</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ПрефиксУзлаОбменаКонтекстноеМеню" id="37"/>
+					<ExtendedTooltip name="ПрефиксУзлаОбменаРасширеннаяПодсказка" id="38"/>
+				</InputField>
+				<CheckBoxField name="ИспользоватьОбменДанными" id="33">
+					<DataPath>Объект.ИспользоватьОбменДанными</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Включить обмен данными</v8:content>
+						</v8:item>
+					</Title>
+					<CheckBoxType>Switcher</CheckBoxType>
+					<ContextMenu name="ИспользоватьОбменДаннымиКонтекстноеМеню" id="34"/>
+					<ExtendedTooltip name="ИспользоватьОбменДаннымиРасширеннаяПодсказка" id="35"/>
+				</CheckBoxField>
+				<CheckBoxField name="АвтоматическаяРегистрацияИзменений" id="65">
+					<DataPath>Объект.АвтоматическаяРегистрацияИзменений</DataPath>
+					<CheckBoxType>Switcher</CheckBoxType>
+					<ContextMenu name="АвтоматическаяРегистрацияИзмененийКонтекстноеМеню" id="66"/>
+					<ExtendedTooltip name="АвтоматическаяРегистрацияИзмененийРасширеннаяПодсказка" id="67"/>
+				</CheckBoxField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="Наименование" id="4">
+			<DataPath>Объект.Description</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<AutoEditMode>true</AutoEditMode>
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<MaxWidth>64</MaxWidth>
+			<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<Pages name="СтраницыНастройкиОбменаДанными" id="19">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки обмена данными</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы настройки обмена данными</v8:content>
+				</v8:item>
+			</ToolTip>
+			<HorizontalStretch>true</HorizontalStretch>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="СтраницыНастройкиОбменаДаннымиРасширеннаяПодсказка" id="20"/>
+			<ChildItems>
+				<Page name="СтраницаНастройкиВыгрузкиДанных" id="23">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Выгрузка данных</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница настройки выгрузки данных</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<ScrollOnCompress>false</ScrollOnCompress>
+					<ExtendedTooltip name="СтраницаНастройкиВыгрузкиДанныхРасширеннаяПодсказка" id="24"/>
+					<ChildItems>
+						<UsualGroup name="НастройкиВыгрузкиДокументов" id="25">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Настройки автоматической регистрации документов</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Настройки выгрузки документов</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ExtendedTooltip name="НастройкиВыгрузкиДокументовРасширеннаяПодсказка" id="26"/>
+							<ChildItems>
+								<CheckBoxField name="РегистрироватьИзменения_ПриходныйОрдерНаТовары" id="7">
+									<DataPath>Объект.РегистрироватьИзменения_ПриходныйОрдерНаТовары</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Приходный ордер на товары</v8:content>
+										</v8:item>
+									</Title>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<CheckBoxType>Switcher</CheckBoxType>
+									<ContextMenu name="РегистрироватьИзменения_ПриходныйОрдерНаТоварыКонтекстноеМеню" id="8"/>
+									<ExtendedTooltip name="РегистрироватьИзменения_ПриходныйОрдерНаТоварыРасширеннаяПодсказка" id="9"/>
+								</CheckBoxField>
+								<CheckBoxField name="РегистрироватьИзменения_РасходныйОрдерНаТовары" id="50">
+									<DataPath>Объект.РегистрироватьИзменения_РасходныйОрдерНаТовары</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Расходный ордер на товары</v8:content>
+										</v8:item>
+									</Title>
+									<CheckBoxType>Switcher</CheckBoxType>
+									<ContextMenu name="РегистрироватьИзменения_РасходныйОрдерНаТоварыКонтекстноеМеню" id="51"/>
+									<ExtendedTooltip name="РегистрироватьИзменения_РасходныйОрдерНаТоварыРасширеннаяПодсказка" id="52"/>
+								</CheckBoxField>
+								<CheckBoxField name="РегистрироватьИзменения_РеализацияТоваровУслуг" id="68">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Реализация товаров и услуг</v8:content>
+										</v8:item>
+									</Title>
+									<CheckBoxType>Switcher</CheckBoxType>
+									<ContextMenu name="РегистрироватьИзменения_РеализацияТоваровУслугКонтекстноеМеню" id="69"/>
+									<ExtendedTooltip name="РегистрироватьИзменения_РеализацияТоваровУслугРасширеннаяПодсказка" id="70"/>
+								</CheckBoxField>
+								<CheckBoxField name="РегистрироватьИзменения_СборкаТоваров" id="53">
+									<DataPath>Объект.РегистрироватьИзменения_СборкаТоваров</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Сборка товаров</v8:content>
+										</v8:item>
+									</Title>
+									<CheckBoxType>Switcher</CheckBoxType>
+									<ContextMenu name="РегистрироватьИзменения_СборкаТоваровКонтекстноеМеню" id="54"/>
+									<ExtendedTooltip name="РегистрироватьИзменения_СборкаТоваровРасширеннаяПодсказка" id="55"/>
+								</CheckBoxField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="НастройкиВыгрузкиСправочников" id="27">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Настройки автоматической регистрации справочников</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Настройки выгрузки справочников</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ExtendedTooltip name="НастройкиВыгрузкиСправочниковРасширеннаяПодсказка" id="28"/>
+							<ChildItems>
+								<CheckBoxField name="РегистрироватьИзменения_Номенклатура" id="10">
+									<DataPath>Объект.РегистрироватьИзменения_Номенклатура</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Номенклатура</v8:content>
+										</v8:item>
+									</Title>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<CheckBoxType>Switcher</CheckBoxType>
+									<ContextMenu name="РегистрироватьИзменения_НоменклатураКонтекстноеМеню" id="11"/>
+									<ExtendedTooltip name="РегистрироватьИзменения_НоменклатураРасширеннаяПодсказка" id="12"/>
+								</CheckBoxField>
+								<CheckBoxField name="РегистрироватьИзменения_Контрагенты" id="13">
+									<DataPath>Объект.РегистрироватьИзменения_Контрагенты</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Контрагенты</v8:content>
+										</v8:item>
+									</Title>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<CheckBoxType>Switcher</CheckBoxType>
+									<ContextMenu name="РегистрироватьИзменения_КонтрагентыКонтекстноеМеню" id="14"/>
+									<ExtendedTooltip name="РегистрироватьИзменения_КонтрагентыРасширеннаяПодсказка" id="15"/>
+								</CheckBoxField>
+								<CheckBoxField name="РегистрироватьИзменения_Производители" id="56">
+									<DataPath>Объект.РегистрироватьИзменения_Производители</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Производители</v8:content>
+										</v8:item>
+									</Title>
+									<CheckBoxType>Switcher</CheckBoxType>
+									<ContextMenu name="РегистрироватьИзменения_ПроизводителиКонтекстноеМеню" id="57"/>
+									<ExtendedTooltip name="РегистрироватьИзменения_ПроизводителиРасширеннаяПодсказка" id="58"/>
+								</CheckBoxField>
+								<CheckBoxField name="РегистрироватьИзменения_Организации" id="59">
+									<DataPath>Объект.РегистрироватьИзменения_Организации</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Организации</v8:content>
+										</v8:item>
+									</Title>
+									<CheckBoxType>Switcher</CheckBoxType>
+									<ContextMenu name="РегистрироватьИзменения_ОрганизацииКонтекстноеМеню" id="60"/>
+									<ExtendedTooltip name="РегистрироватьИзменения_ОрганизацииРасширеннаяПодсказка" id="61"/>
+								</CheckBoxField>
+								<CheckBoxField name="РегистрироватьИзменения_Склады" id="62">
+									<DataPath>Объект.РегистрироватьИзменения_Склады</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Склады</v8:content>
+										</v8:item>
+									</Title>
+									<CheckBoxType>Switcher</CheckBoxType>
+									<ContextMenu name="РегистрироватьИзменения_СкладыКонтекстноеМеню" id="63"/>
+									<ExtendedTooltip name="РегистрироватьИзменения_СкладыРасширеннаяПодсказка" id="64"/>
+								</CheckBoxField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаНастройкиЗагрузкиДанных" id="21">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Загрузка данных</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Страница настройки загрузки данных</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<ScrollOnCompress>false</ScrollOnCompress>
+					<ExtendedTooltip name="СтраницаНастройкиЗагрузкиДанныхРасширеннаяПодсказка" id="22"/>
+					<ChildItems>
+						<UsualGroup name="НастройкиЗагрузкиДанных" id="29">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Настройки загрузки документов</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Настройки загрузки данных</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ExtendedTooltip name="НастройкиЗагрузкиДанныхРасширеннаяПодсказка" id="30"/>
+							<ChildItems>
+								<CheckBoxField name="Загружать_ПриходныйОрдерНаТовары" id="16">
+									<DataPath>Объект.Загружать_ПриходныйОрдерНаТовары</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Приходный ордер на товары</v8:content>
+										</v8:item>
+									</Title>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<CheckBoxType>Switcher</CheckBoxType>
+									<ContextMenu name="Загружать_ПриходныйОрдерНаТоварыКонтекстноеМеню" id="17"/>
+									<ExtendedTooltip name="Загружать_ПриходныйОрдерНаТоварыРасширеннаяПодсказка" id="18"/>
+								</CheckBoxField>
+								<CheckBoxField name="Загружать_РасходныйОрдерНаТовары" id="47">
+									<DataPath>Объект.Загружать_РасходныйОрдерНаТовары</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Расходный ордер на товары</v8:content>
+										</v8:item>
+									</Title>
+									<CheckBoxType>Switcher</CheckBoxType>
+									<ContextMenu name="Загружать_РасходныйОрдерНаТоварыКонтекстноеМеню" id="48"/>
+									<ExtendedTooltip name="Загружать_РасходныйОрдерНаТоварыРасширеннаяПодсказка" id="49"/>
+								</CheckBoxField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+		<UsualGroup name="ОбъединениеНомераСообщений" id="39">
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Объединение номера сообщений</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ОбъединениеНомераСообщенийРасширеннаяПодсказка" id="40"/>
+			<ChildItems>
+				<InputField name="НомерОтправленного" id="41">
+					<DataPath>Объект.SentNo</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отправлено</v8:content>
+						</v8:item>
+					</Title>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<MaxWidth>5</MaxWidth>
+					<ContextMenu name="НомерОтправленногоКонтекстноеМеню" id="42"/>
+					<ExtendedTooltip name="НомерОтправленногоРасширеннаяПодсказка" id="43"/>
+				</InputField>
+				<InputField name="НомерПринятого" id="44">
+					<DataPath>Объект.ReceivedNo</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Принято</v8:content>
+						</v8:item>
+					</Title>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<MaxWidth>5</MaxWidth>
+					<ContextMenu name="НомерПринятогоКонтекстноеМеню" id="45"/>
+					<ExtendedTooltip name="НомерПринятогоРасширеннаяПодсказка" id="46"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:ExchangePlanObject.ЮИК_ОбменЛогистика</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="СопоставлениеДанных_Заполнить" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить состав реквизитов</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сопоставление данных заполнить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.SaveValues</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>СопоставлениеДанных_Заполнить</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+	</Commands>
+	<CommandInterface>
+		<NavigationPanel>
+			<Item>
+				<Command>3:96e5939f-ebc6-4bb9-aedc-d7eabbf72d2e</Command>
+				<Type>Auto</Type>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+		</NavigationPanel>
+	</CommandInterface>
+</Form>

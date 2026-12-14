@@ -1,0 +1,212 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
+	<Group>Vertical</Group>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="BeforeWrite">ПередЗаписью</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Период" id="1">
+			<DataPath>Запись.Period</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Начало действия</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="ПериодКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="ПериодРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="НаименованиеНоменклатуры" id="4">
+			<DataPath>Запись.НаименованиеНоменклатуры</DataPath>
+			<TitleHeight>2</TitleHeight>
+			<Width>50</Width>
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<MaxWidth>50</MaxWidth>
+			<ContextMenu name="НаименованиеНоменклатурыКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="НаименованиеНоменклатурыРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<UsualGroup name="ГруппаОбъединениеБухгалтерскогоНаименованияНоменклатуры" id="35">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа объединение бухгалтерского наименования номенклатуры</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа объединение бухгалтерского наименования номенклатуры</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаОбъединениеБухгалтерскогоНаименованияНоменклатурыРасширеннаяПодсказка" id="36"/>
+			<ChildItems>
+				<InputField name="БухгалтерскоеНаименованиеНоменклатуры" id="7">
+					<DataPath>Запись.БухгалтерскоеНаименованиеНоменклатуры</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Бух. наименование номенклатуры</v8:content>
+						</v8:item>
+					</Title>
+					<TitleHeight>2</TitleHeight>
+					<Width>19</Width>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<MaxWidth>30</MaxWidth>
+					<ContextMenu name="БухгалтерскоеНаименованиеНоменклатурыКонтекстноеМеню" id="8"/>
+					<ExtendedTooltip name="БухгалтерскоеНаименованиеНоменклатурыРасширеннаяПодсказка" id="9"/>
+				</InputField>
+				<InputField name="ДополнительнаяИнформация" id="37">
+					<DataPath>Запись.ДополнительнаяИнформация</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дополнение</v8:content>
+						</v8:item>
+					</Title>
+					<Width>19</Width>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<MaxWidth>30</MaxWidth>
+					<ContextMenu name="ДополнительнаяИнформацияКонтекстноеМеню" id="38"/>
+					<ExtendedTooltip name="ДополнительнаяИнформацияРасширеннаяПодсказка" id="39"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаОбъединениеГоризонтальная" id="29">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа объединение горизонтальная</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа объединение горизонтальная</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>AlwaysHorizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаОбъединениеГоризонтальнаяРасширеннаяПодсказка" id="30"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаОбъединениеВертикальнаяЛево" id="31">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа объединение вертикальная лево</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа объединение вертикальная лево</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаОбъединениеВертикальнаяЛевоРасширеннаяПодсказка" id="32"/>
+					<ChildItems>
+						<InputField name="БухгалтерскоеНаименованиеНомер" id="10">
+							<DataPath>Запись.БухгалтерскоеНаименованиеНомер</DataPath>
+							<Width>5</Width>
+							<ChoiceButton>false</ChoiceButton>
+							<ContextMenu name="БухгалтерскоеНаименованиеНомерКонтекстноеМеню" id="11"/>
+							<ExtendedTooltip name="БухгалтерскоеНаименованиеНомерРасширеннаяПодсказка" id="12"/>
+						</InputField>
+						<InputField name="Инкремент" id="16">
+							<DataPath>Запись.Инкремент</DataPath>
+							<ChoiceButton>false</ChoiceButton>
+							<ContextMenu name="ИнкрементКонтекстноеМеню" id="17"/>
+							<ExtendedTooltip name="ИнкрементРасширеннаяПодсказка" id="18"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаОбъединениеВертикальнаяЦентр" id="33">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа объединение вертикальная центр</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа объединение вертикальная лево</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаОбъединениеВертикальнаяЦентрРасширеннаяПодсказка" id="34"/>
+					<ChildItems>
+						<InputField name="НижняяЦена" id="13">
+							<DataPath>Запись.НижняяЦена</DataPath>
+							<Width>13</Width>
+							<ChoiceButton>true</ChoiceButton>
+							<ContextMenu name="НижняяЦенаКонтекстноеМеню" id="14"/>
+							<ExtendedTooltip name="НижняяЦенаРасширеннаяПодсказка" id="15"/>
+						</InputField>
+						<UsualGroup name="ГруппаОбъединениеНижнегоНомераИШагаНумератора" id="27">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа объединение нижнего номера и шага нумератора</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа объединение нижнего номера и шага нумератора</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>AlwaysHorizontal</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаОбъединениеНижнегоНомераИШагаНумератораРасширеннаяПодсказка" id="28"/>
+							<ChildItems>
+								<InputField name="НижнийНомер" id="19">
+									<DataPath>Запись.НижнийНомер</DataPath>
+									<ChoiceButton>false</ChoiceButton>
+									<ContextMenu name="НижнийНомерКонтекстноеМеню" id="20"/>
+									<ExtendedTooltip name="НижнийНомерРасширеннаяПодсказка" id="21"/>
+								</InputField>
+								<InputField name="ШагНумератора" id="22">
+									<DataPath>Запись.ШагНумератора</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Шаг</v8:content>
+										</v8:item>
+									</Title>
+									<ChoiceButton>false</ChoiceButton>
+									<ContextMenu name="ШагНумератораКонтекстноеМеню" id="23"/>
+									<ExtendedTooltip name="ШагНумератораРасширеннаяПодсказка" id="24"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Запись" id="1">
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordManager.ЮИК_ПараметрыФормированияБухгалтерскогоНаименованияНоменклатуры</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

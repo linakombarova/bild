@@ -1,0 +1,843 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Уточнение</v8:content>
+		</v8:item>
+	</Title>
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
+	<AutoTitle>false</AutoTitle>
+	<AutoURL>false</AutoURL>
+	<Group>Vertical</Group>
+	<CommandBarLocation>Bottom</CommandBarLocation>
+	<ConversationsRepresentation>DontShow</ConversationsRepresentation>
+	<ShowCommandBar>true</ShowCommandBar>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<HorizontalAlign>Right</HorizontalAlign>
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<Button name="ФормаЗавершитьРедактирование" id="407">
+				<Type>CommandBarButton</Type>
+				<DefaultButton>true</DefaultButton>
+				<DefaultItem>true</DefaultItem>
+				<CommandName>0</CommandName>
+				<ButtonImportance>Main</ButtonImportance>
+				<ExtendedTooltip name="ФормаЗавершитьРедактированиеРасширеннаяПодсказка" id="408"/>
+			</Button>
+			<Button name="Отмена" id="409">
+				<Type>CommandBarButton</Type>
+				<CommandName>0</CommandName>
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Отмена</v8:content>
+					</v8:item>
+				</Title>
+				<ExtendedTooltip name="ОтменаРасширеннаяПодсказка" id="410"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<ChildItems>
+		<Pages name="Страницы" id="79">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+			</Title>
+			<PagesRepresentation>None</PagesRepresentation>
+			<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="80"/>
+			<ChildItems>
+				<Page name="ГруппаЦеновыеГруппы" id="102">
+					<Visible>false</Visible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ЦеновыеГруппы</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<ScrollOnCompress>false</ScrollOnCompress>
+					<ExtendedTooltip name="ГруппаЦеновыеГруппыРасширеннаяПодсказка" id="103"/>
+					<ChildItems>
+						<Table name="ЦеновыеГруппы" id="104">
+							<Representation>List</Representation>
+							<RowSelectionMode>Cell</RowSelectionMode>
+							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ЦеновыеГруппыКонтекстноеМеню" id="105"/>
+							<AutoCommandBar name="ЦеновыеГруппыКоманднаяПанель" id="106"/>
+							<ExtendedTooltip name="ЦеновыеГруппыРасширеннаяПодсказка" id="107"/>
+							<SearchStringAddition name="ЦеновыеГруппыСтрокаПоиска" id="108">
+								<AdditionSource>
+									<Item>ЦеновыеГруппы</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ЦеновыеГруппыСтрокаПоискаКонтекстноеМеню" id="109"/>
+								<ExtendedTooltip name="ЦеновыеГруппыСтрокаПоискаРасширеннаяПодсказка" id="110"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ЦеновыеГруппыСостояниеПросмотра" id="111">
+								<AdditionSource>
+									<Item>ЦеновыеГруппы</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ЦеновыеГруппыСостояниеПросмотраКонтекстноеМеню" id="112"/>
+								<ExtendedTooltip name="ЦеновыеГруппыСостояниеПросмотраРасширеннаяПодсказка" id="113"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ЦеновыеГруппыУправлениеПоиском" id="114">
+								<AdditionSource>
+									<Item>ЦеновыеГруппы</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ЦеновыеГруппыУправлениеПоискомКонтекстноеМеню" id="115"/>
+								<ExtendedTooltip name="ЦеновыеГруппыУправлениеПоискомРасширеннаяПодсказка" id="116"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<InputField name="ЦеновыеГруппыЦеноваяГруппа" id="331">
+									<ContextMenu name="ЦеновыеГруппыЦеноваяГруппаКонтекстноеМеню" id="332"/>
+									<ExtendedTooltip name="ЦеновыеГруппыЦеноваяГруппаРасширеннаяПодсказка" id="333"/>
+								</InputField>
+								<InputField name="ЦеновыеГруппыФормула" id="334">
+									<Visible>false</Visible>
+									<ChoiceButton>true</ChoiceButton>
+									<ContextMenu name="ЦеновыеГруппыФормулаКонтекстноеМеню" id="335"/>
+									<ExtendedTooltip name="ЦеновыеГруппыФормулаРасширеннаяПодсказка" id="336"/>
+								</InputField>
+								<InputField name="ЦеновыеГруппыБазовыйВидЦены" id="337">
+									<Visible>false</Visible>
+									<ContextMenu name="ЦеновыеГруппыБазовыйВидЦеныКонтекстноеМеню" id="338"/>
+									<ExtendedTooltip name="ЦеновыеГруппыБазовыйВидЦеныРасширеннаяПодсказка" id="339"/>
+								</InputField>
+								<InputField name="ЦеновыеГруппыНаценка" id="340">
+									<Visible>false</Visible>
+									<ContextMenu name="ЦеновыеГруппыНаценкаКонтекстноеМеню" id="341"/>
+									<ExtendedTooltip name="ЦеновыеГруппыНаценкаРасширеннаяПодсказка" id="342"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаПравилаОкругленияЦены" id="132">
+					<Visible>false</Visible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ПравилаОкругленияЦены</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<ScrollOnCompress>false</ScrollOnCompress>
+					<ExtendedTooltip name="ГруппаПравилаОкругленияЦеныРасширеннаяПодсказка" id="133"/>
+					<ChildItems>
+						<Table name="ПравилаОкругленияЦены" id="134">
+							<Representation>List</Representation>
+							<RowSelectionMode>Cell</RowSelectionMode>
+							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ПравилаОкругленияЦеныКонтекстноеМеню" id="135"/>
+							<AutoCommandBar name="ПравилаОкругленияЦеныКоманднаяПанель" id="136">
+								<ChildItems>
+									<Button name="ПравилаОкругленияЦеныКонструкторОкругления" id="217">
+										<Type>CommandBarButton</Type>
+										<CommandName>0</CommandName>
+										<ExtendedTooltip name="ПравилаОкругленияЦеныКонструкторОкругленияРасширеннаяПодсказка" id="218"/>
+									</Button>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ПравилаОкругленияЦеныРасширеннаяПодсказка" id="137"/>
+							<SearchStringAddition name="ПравилаОкругленияЦеныСтрокаПоиска" id="138">
+								<AdditionSource>
+									<Item>ПравилаОкругленияЦены</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПравилаОкругленияЦеныСтрокаПоискаКонтекстноеМеню" id="139"/>
+								<ExtendedTooltip name="ПравилаОкругленияЦеныСтрокаПоискаРасширеннаяПодсказка" id="140"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ПравилаОкругленияЦеныСостояниеПросмотра" id="141">
+								<AdditionSource>
+									<Item>ПравилаОкругленияЦены</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПравилаОкругленияЦеныСостояниеПросмотраКонтекстноеМеню" id="142"/>
+								<ExtendedTooltip name="ПравилаОкругленияЦеныСостояниеПросмотраРасширеннаяПодсказка" id="143"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ПравилаОкругленияЦеныУправлениеПоиском" id="144">
+								<AdditionSource>
+									<Item>ПравилаОкругленияЦены</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ПравилаОкругленияЦеныУправлениеПоискомКонтекстноеМеню" id="145"/>
+								<ExtendedTooltip name="ПравилаОкругленияЦеныУправлениеПоискомРасширеннаяПодсказка" id="146"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<InputField name="НижняяГраницаДиапазонаЦен" id="368">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Нижняя граница</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="НижняяГраницаДиапазонаЦенКонтекстноеМеню" id="369"/>
+									<ExtendedTooltip name="НижняяГраницаДиапазонаЦенРасширеннаяПодсказка" id="370"/>
+								</InputField>
+								<InputField name="ЦеновойДиапазон" id="377">
+									<ReadOnly>true</ReadOnly>
+									<ContextMenu name="ЦеновойДиапазонКонтекстноеМеню" id="378"/>
+									<ExtendedTooltip name="ЦеновойДиапазонРасширеннаяПодсказка" id="379"/>
+								</InputField>
+								<InputField name="ПравилаОкругленияЦеныТочностьОкругления" id="371">
+									<DropListButton>true</DropListButton>
+									<ContextMenu name="ПравилаОкругленияЦеныТочностьОкругленияКонтекстноеМеню" id="372"/>
+									<ExtendedTooltip name="ПравилаОкругленияЦеныТочностьОкругленияРасширеннаяПодсказка" id="373"/>
+								</InputField>
+								<InputField name="ПсихологическоеОкругление" id="374">
+									<ContextMenu name="ПсихологическоеОкруглениеКонтекстноеМеню" id="375"/>
+									<ExtendedTooltip name="ПсихологическоеОкруглениеРасширеннаяПодсказка" id="376"/>
+								</InputField>
+								<InputField name="Подсказка" id="380">
+									<ReadOnly>true</ReadOnly>
+									<ContextMenu name="ПодсказкаКонтекстноеМеню" id="381"/>
+									<ExtendedTooltip name="ПодсказкаРасширеннаяПодсказка" id="382"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+						<InputField name="ВариантОкругления" id="219">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Округлять</v8:content>
+								</v8:item>
+							</Title>
+							<Width>20</Width>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>20</MaxWidth>
+							<ContextMenu name="ВариантОкругленияКонтекстноеМеню" id="220"/>
+							<ExtendedTooltip name="ВариантОкругленияРасширеннаяПодсказка" id="221"/>
+						</InputField>
+						<InputField name="ТочностьОкругления" id="411">
+							<Visible>false</Visible>
+							<ContextMenu name="ТочностьОкругленияКонтекстноеМеню" id="412"/>
+							<ExtendedTooltip name="ТочностьОкругленияРасширеннаяПодсказка" id="413"/>
+						</InputField>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаПорогиСрабатывания" id="159">
+					<Visible>false</Visible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ПорогиСрабатывания</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<ScrollOnCompress>false</ScrollOnCompress>
+					<ExtendedTooltip name="ГруппаПорогиСрабатыванияРасширеннаяПодсказка" id="160"/>
+					<ChildItems>
+						<Table name="ПорогиСрабатывания" id="161">
+							<Representation>List</Representation>
+							<RowSelectionMode>Cell</RowSelectionMode>
+							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ПорогиСрабатыванияКонтекстноеМеню" id="162"/>
+							<AutoCommandBar name="ПорогиСрабатыванияКоманднаяПанель" id="163"/>
+							<ExtendedTooltip name="ПорогиСрабатыванияРасширеннаяПодсказка" id="164"/>
+							<SearchStringAddition name="ПорогиСрабатыванияСтрокаПоиска" id="165">
+								<AdditionSource>
+									<Item>ПорогиСрабатывания</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПорогиСрабатыванияСтрокаПоискаКонтекстноеМеню" id="166"/>
+								<ExtendedTooltip name="ПорогиСрабатыванияСтрокаПоискаРасширеннаяПодсказка" id="167"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ПорогиСрабатыванияСостояниеПросмотра" id="168">
+								<AdditionSource>
+									<Item>ПорогиСрабатывания</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПорогиСрабатыванияСостояниеПросмотраКонтекстноеМеню" id="169"/>
+								<ExtendedTooltip name="ПорогиСрабатыванияСостояниеПросмотраРасширеннаяПодсказка" id="170"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ПорогиСрабатыванияУправлениеПоиском" id="171">
+								<AdditionSource>
+									<Item>ПорогиСрабатывания</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ПорогиСрабатыванияУправлениеПоискомКонтекстноеМеню" id="172"/>
+								<ExtendedTooltip name="ПорогиСрабатыванияУправлениеПоискомРасширеннаяПодсказка" id="173"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<InputField name="ПорогиСрабатыванияЦеноваяГруппа" id="383">
+									<ContextMenu name="ПорогиСрабатыванияЦеноваяГруппаКонтекстноеМеню" id="384"/>
+									<ExtendedTooltip name="ПорогиСрабатыванияЦеноваяГруппаРасширеннаяПодсказка" id="385"/>
+								</InputField>
+								<InputField name="ПорогиСрабатыванияПорогСрабатывания" id="386">
+									<SpinButton>true</SpinButton>
+									<ContextMenu name="ПорогиСрабатыванияПорогСрабатыванияКонтекстноеМеню" id="387"/>
+									<ExtendedTooltip name="ПорогиСрабатыванияПорогСрабатыванияРасширеннаяПодсказка" id="388"/>
+								</InputField>
+								<InputField name="ПорогиСрабатыванияПорогСрабатыванияПриУменьшении" id="389">
+									<SpinButton>true</SpinButton>
+									<ContextMenu name="ПорогиСрабатыванияПорогСрабатыванияПриУменьшенииКонтекстноеМеню" id="390"/>
+									<ExtendedTooltip name="ПорогиСрабатыванияПорогСрабатыванияПриУменьшенииРасширеннаяПодсказка" id="391"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаВалюты" id="222">
+					<Visible>false</Visible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ЦеновыеГруппы</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<ScrollOnCompress>false</ScrollOnCompress>
+					<ExtendedTooltip name="ГруппаВалютыРасширеннаяПодсказка" id="223"/>
+					<ChildItems>
+						<Table name="Валюты" id="224">
+							<Representation>List</Representation>
+							<RowSelectionMode>Cell</RowSelectionMode>
+							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ВалютыКонтекстноеМеню" id="225"/>
+							<AutoCommandBar name="ВалютыКоманднаяПанель" id="226"/>
+							<ExtendedTooltip name="ВалютыРасширеннаяПодсказка" id="227"/>
+							<SearchStringAddition name="ВалютыСтрокаПоиска" id="228">
+								<AdditionSource>
+									<Item>Валюты</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ВалютыСтрокаПоискаКонтекстноеМеню" id="229"/>
+								<ExtendedTooltip name="ВалютыСтрокаПоискаРасширеннаяПодсказка" id="230"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ВалютыСостояниеПросмотра" id="231">
+								<AdditionSource>
+									<Item>Валюты</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ВалютыСостояниеПросмотраКонтекстноеМеню" id="232"/>
+								<ExtendedTooltip name="ВалютыСостояниеПросмотраРасширеннаяПодсказка" id="233"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ВалютыУправлениеПоиском" id="234">
+								<AdditionSource>
+									<Item>Валюты</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ВалютыУправлениеПоискомКонтекстноеМеню" id="235"/>
+								<ExtendedTooltip name="ВалютыУправлениеПоискомРасширеннаяПодсказка" id="236"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<InputField name="ВалютыЦеноваяГруппа" id="392">
+									<ContextMenu name="ВалютыЦеноваяГруппаКонтекстноеМеню" id="393"/>
+									<ExtendedTooltip name="ВалютыЦеноваяГруппаРасширеннаяПодсказка" id="394"/>
+								</InputField>
+								<InputField name="ВалютыВалютаЦены" id="395">
+									<ContextMenu name="ВалютыВалютаЦеныКонтекстноеМеню" id="396"/>
+									<ExtendedTooltip name="ВалютыВалютаЦеныРасширеннаяПодсказка" id="397"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаПроцентыСкидокНаценок" id="267">
+					<Visible>false</Visible>
+					<Group>Vertical</Group>
+					<ScrollOnCompress>false</ScrollOnCompress>
+					<ExtendedTooltip name="ГруппаПроцентыСкидокНаценокРасширеннаяПодсказка" id="268"/>
+					<ChildItems>
+						<Table name="МаксимальныеПроцентыСкидокНаценок" id="306">
+							<Representation>List</Representation>
+							<RowSelectionMode>Cell</RowSelectionMode>
+							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
+							<FileDragMode>AsFile</FileDragMode>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="МаксимальныеПроцентыСкидокНаценокКонтекстноеМеню" id="308"/>
+							<AutoCommandBar name="МаксимальныеПроцентыСкидокНаценокКоманднаяПанель" id="307"/>
+							<ExtendedTooltip name="МаксимальныеПроцентыСкидокНаценокРасширеннаяПодсказка" id="309"/>
+							<SearchStringAddition name="МаксимальныеПроцентыСкидокНаценокСтрокаПоиска" id="310">
+								<AdditionSource>
+									<Item>МаксимальныеПроцентыСкидокНаценок</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="МаксимальныеПроцентыСкидокНаценокСтрокаПоискаКонтекстноеМеню" id="311"/>
+								<ExtendedTooltip name="МаксимальныеПроцентыСкидокНаценокСтрокаПоискаРасширеннаяПодсказка" id="312"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="МаксимальныеПроцентыСкидокНаценокСостояниеПросмотра" id="316">
+								<AdditionSource>
+									<Item>МаксимальныеПроцентыСкидокНаценок</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="МаксимальныеПроцентыСкидокНаценокСостояниеПросмотраКонтекстноеМеню" id="317"/>
+								<ExtendedTooltip name="МаксимальныеПроцентыСкидокНаценокСостояниеПросмотраРасширеннаяПодсказка" id="318"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="МаксимальныеПроцентыСкидокНаценокУправлениеПоиском" id="313">
+								<AdditionSource>
+									<Item>МаксимальныеПроцентыСкидокНаценок</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="МаксимальныеПроцентыСкидокНаценокУправлениеПоискомКонтекстноеМеню" id="314"/>
+								<ExtendedTooltip name="МаксимальныеПроцентыСкидокНаценокУправлениеПоискомРасширеннаяПодсказка" id="315"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<InputField name="МаксимальныеПроцентыСкидокНаценокЦеноваяГруппа" id="404">
+									<ContextMenu name="МаксимальныеПроцентыСкидокНаценокЦеноваяГруппаКонтекстноеМеню" id="405"/>
+									<ExtendedTooltip name="МаксимальныеПроцентыСкидокНаценокЦеноваяГруппаРасширеннаяПодсказка" id="406"/>
+								</InputField>
+								<InputField name="МаксимальныеПроцентыСкидокНаценокПроцентРучнойСкидки" id="398">
+									<SpinButton>true</SpinButton>
+									<ContextMenu name="МаксимальныеПроцентыСкидокНаценокПроцентРучнойСкидкиКонтекстноеМеню" id="399"/>
+									<ExtendedTooltip name="МаксимальныеПроцентыСкидокНаценокПроцентРучнойСкидкиРасширеннаяПодсказка" id="400"/>
+								</InputField>
+								<InputField name="МаксимальныеПроцентыСкидокНаценокПроцентРучнойНаценки" id="401">
+									<SpinButton>true</SpinButton>
+									<ContextMenu name="МаксимальныеПроцентыСкидокНаценокПроцентРучнойНаценкиКонтекстноеМеню" id="402"/>
+									<ExtendedTooltip name="МаксимальныеПроцентыСкидокНаценокПроцентРучнойНаценкиРасширеннаяПодсказка" id="403"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes/>
+	<BaseForm version="2.21">
+		<Title>
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Уточнение</v8:content>
+			</v8:item>
+		</Title>
+		<WindowOpeningMode>LockOwner</WindowOpeningMode>
+		<AutoTitle>false</AutoTitle>
+		<AutoURL>false</AutoURL>
+		<Group>Vertical</Group>
+		<CommandBarLocation>Bottom</CommandBarLocation>
+		<ConversationsRepresentation>DontShow</ConversationsRepresentation>
+		<ShowCommandBar>true</ShowCommandBar>
+		<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+			<HorizontalAlign>Right</HorizontalAlign>
+			<Autofill>false</Autofill>
+			<ChildItems>
+				<Button name="ФормаЗавершитьРедактирование" id="407">
+					<Type>CommandBarButton</Type>
+					<DefaultButton>true</DefaultButton>
+					<DefaultItem>true</DefaultItem>
+					<CommandName>0</CommandName>
+					<ButtonImportance>Main</ButtonImportance>
+					<ExtendedTooltip name="ФормаЗавершитьРедактированиеРасширеннаяПодсказка" id="408"/>
+				</Button>
+				<Button name="Отмена" id="409">
+					<Type>CommandBarButton</Type>
+					<CommandName>0</CommandName>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отмена</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ОтменаРасширеннаяПодсказка" id="410"/>
+				</Button>
+			</ChildItems>
+		</AutoCommandBar>
+		<ChildItems>
+			<Pages name="Страницы" id="79">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Страницы</v8:content>
+					</v8:item>
+				</Title>
+				<PagesRepresentation>None</PagesRepresentation>
+				<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="80"/>
+				<ChildItems>
+					<Page name="ГруппаЦеновыеГруппы" id="102">
+						<Visible>false</Visible>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>ЦеновыеГруппы</v8:content>
+							</v8:item>
+						</Title>
+						<Group>Vertical</Group>
+						<ScrollOnCompress>false</ScrollOnCompress>
+						<ExtendedTooltip name="ГруппаЦеновыеГруппыРасширеннаяПодсказка" id="103"/>
+						<ChildItems>
+							<Table name="ЦеновыеГруппы" id="104">
+								<Representation>List</Representation>
+								<RowSelectionMode>Cell</RowSelectionMode>
+								<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
+								<AutoInsertNewRow>true</AutoInsertNewRow>
+								<EnableStartDrag>true</EnableStartDrag>
+								<EnableDrag>true</EnableDrag>
+								<FileDragMode>AsFile</FileDragMode>
+								<RowFilter xsi:nil="true"/>
+								<ContextMenu name="ЦеновыеГруппыКонтекстноеМеню" id="105"/>
+								<AutoCommandBar name="ЦеновыеГруппыКоманднаяПанель" id="106"/>
+								<ExtendedTooltip name="ЦеновыеГруппыРасширеннаяПодсказка" id="107"/>
+								<SearchStringAddition name="ЦеновыеГруппыСтрокаПоиска" id="108">
+									<AdditionSource>
+										<Item>ЦеновыеГруппы</Item>
+										<Type>SearchStringRepresentation</Type>
+									</AdditionSource>
+									<ContextMenu name="ЦеновыеГруппыСтрокаПоискаКонтекстноеМеню" id="109"/>
+									<ExtendedTooltip name="ЦеновыеГруппыСтрокаПоискаРасширеннаяПодсказка" id="110"/>
+								</SearchStringAddition>
+								<ViewStatusAddition name="ЦеновыеГруппыСостояниеПросмотра" id="111">
+									<AdditionSource>
+										<Item>ЦеновыеГруппы</Item>
+										<Type>ViewStatusRepresentation</Type>
+									</AdditionSource>
+									<ContextMenu name="ЦеновыеГруппыСостояниеПросмотраКонтекстноеМеню" id="112"/>
+									<ExtendedTooltip name="ЦеновыеГруппыСостояниеПросмотраРасширеннаяПодсказка" id="113"/>
+								</ViewStatusAddition>
+								<SearchControlAddition name="ЦеновыеГруппыУправлениеПоиском" id="114">
+									<AdditionSource>
+										<Item>ЦеновыеГруппы</Item>
+										<Type>SearchControl</Type>
+									</AdditionSource>
+									<ContextMenu name="ЦеновыеГруппыУправлениеПоискомКонтекстноеМеню" id="115"/>
+									<ExtendedTooltip name="ЦеновыеГруппыУправлениеПоискомРасширеннаяПодсказка" id="116"/>
+								</SearchControlAddition>
+								<ChildItems>
+									<InputField name="ЦеновыеГруппыЦеноваяГруппа" id="331">
+										<ContextMenu name="ЦеновыеГруппыЦеноваяГруппаКонтекстноеМеню" id="332"/>
+										<ExtendedTooltip name="ЦеновыеГруппыЦеноваяГруппаРасширеннаяПодсказка" id="333"/>
+									</InputField>
+									<InputField name="ЦеновыеГруппыФормула" id="334">
+										<Visible>false</Visible>
+										<ChoiceButton>true</ChoiceButton>
+										<ContextMenu name="ЦеновыеГруппыФормулаКонтекстноеМеню" id="335"/>
+										<ExtendedTooltip name="ЦеновыеГруппыФормулаРасширеннаяПодсказка" id="336"/>
+									</InputField>
+									<InputField name="ЦеновыеГруппыБазовыйВидЦены" id="337">
+										<Visible>false</Visible>
+										<ContextMenu name="ЦеновыеГруппыБазовыйВидЦеныКонтекстноеМеню" id="338"/>
+										<ExtendedTooltip name="ЦеновыеГруппыБазовыйВидЦеныРасширеннаяПодсказка" id="339"/>
+									</InputField>
+									<InputField name="ЦеновыеГруппыНаценка" id="340">
+										<Visible>false</Visible>
+										<ContextMenu name="ЦеновыеГруппыНаценкаКонтекстноеМеню" id="341"/>
+										<ExtendedTooltip name="ЦеновыеГруппыНаценкаРасширеннаяПодсказка" id="342"/>
+									</InputField>
+								</ChildItems>
+							</Table>
+						</ChildItems>
+					</Page>
+					<Page name="ГруппаПравилаОкругленияЦены" id="132">
+						<Visible>false</Visible>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>ПравилаОкругленияЦены</v8:content>
+							</v8:item>
+						</Title>
+						<Group>Vertical</Group>
+						<ScrollOnCompress>false</ScrollOnCompress>
+						<ExtendedTooltip name="ГруппаПравилаОкругленияЦеныРасширеннаяПодсказка" id="133"/>
+						<ChildItems>
+							<Table name="ПравилаОкругленияЦены" id="134">
+								<Representation>List</Representation>
+								<RowSelectionMode>Cell</RowSelectionMode>
+								<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
+								<AutoInsertNewRow>true</AutoInsertNewRow>
+								<EnableStartDrag>true</EnableStartDrag>
+								<EnableDrag>true</EnableDrag>
+								<FileDragMode>AsFile</FileDragMode>
+								<RowFilter xsi:nil="true"/>
+								<ContextMenu name="ПравилаОкругленияЦеныКонтекстноеМеню" id="135"/>
+								<AutoCommandBar name="ПравилаОкругленияЦеныКоманднаяПанель" id="136">
+									<ChildItems>
+										<Button name="ПравилаОкругленияЦеныКонструкторОкругления" id="217">
+											<Type>CommandBarButton</Type>
+											<CommandName>0</CommandName>
+											<ExtendedTooltip name="ПравилаОкругленияЦеныКонструкторОкругленияРасширеннаяПодсказка" id="218"/>
+										</Button>
+									</ChildItems>
+								</AutoCommandBar>
+								<ExtendedTooltip name="ПравилаОкругленияЦеныРасширеннаяПодсказка" id="137"/>
+								<SearchStringAddition name="ПравилаОкругленияЦеныСтрокаПоиска" id="138">
+									<AdditionSource>
+										<Item>ПравилаОкругленияЦены</Item>
+										<Type>SearchStringRepresentation</Type>
+									</AdditionSource>
+									<ContextMenu name="ПравилаОкругленияЦеныСтрокаПоискаКонтекстноеМеню" id="139"/>
+									<ExtendedTooltip name="ПравилаОкругленияЦеныСтрокаПоискаРасширеннаяПодсказка" id="140"/>
+								</SearchStringAddition>
+								<ViewStatusAddition name="ПравилаОкругленияЦеныСостояниеПросмотра" id="141">
+									<AdditionSource>
+										<Item>ПравилаОкругленияЦены</Item>
+										<Type>ViewStatusRepresentation</Type>
+									</AdditionSource>
+									<ContextMenu name="ПравилаОкругленияЦеныСостояниеПросмотраКонтекстноеМеню" id="142"/>
+									<ExtendedTooltip name="ПравилаОкругленияЦеныСостояниеПросмотраРасширеннаяПодсказка" id="143"/>
+								</ViewStatusAddition>
+								<SearchControlAddition name="ПравилаОкругленияЦеныУправлениеПоиском" id="144">
+									<AdditionSource>
+										<Item>ПравилаОкругленияЦены</Item>
+										<Type>SearchControl</Type>
+									</AdditionSource>
+									<ContextMenu name="ПравилаОкругленияЦеныУправлениеПоискомКонтекстноеМеню" id="145"/>
+									<ExtendedTooltip name="ПравилаОкругленияЦеныУправлениеПоискомРасширеннаяПодсказка" id="146"/>
+								</SearchControlAddition>
+								<ChildItems>
+									<InputField name="НижняяГраницаДиапазонаЦен" id="368">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Нижняя граница</v8:content>
+											</v8:item>
+										</Title>
+										<ContextMenu name="НижняяГраницаДиапазонаЦенКонтекстноеМеню" id="369"/>
+										<ExtendedTooltip name="НижняяГраницаДиапазонаЦенРасширеннаяПодсказка" id="370"/>
+									</InputField>
+									<InputField name="ЦеновойДиапазон" id="377">
+										<ReadOnly>true</ReadOnly>
+										<ContextMenu name="ЦеновойДиапазонКонтекстноеМеню" id="378"/>
+										<ExtendedTooltip name="ЦеновойДиапазонРасширеннаяПодсказка" id="379"/>
+									</InputField>
+									<InputField name="ПравилаОкругленияЦеныТочностьОкругления" id="371">
+										<DropListButton>true</DropListButton>
+										<ContextMenu name="ПравилаОкругленияЦеныТочностьОкругленияКонтекстноеМеню" id="372"/>
+										<ExtendedTooltip name="ПравилаОкругленияЦеныТочностьОкругленияРасширеннаяПодсказка" id="373"/>
+									</InputField>
+									<InputField name="ПсихологическоеОкругление" id="374">
+										<ContextMenu name="ПсихологическоеОкруглениеКонтекстноеМеню" id="375"/>
+										<ExtendedTooltip name="ПсихологическоеОкруглениеРасширеннаяПодсказка" id="376"/>
+									</InputField>
+									<InputField name="Подсказка" id="380">
+										<ReadOnly>true</ReadOnly>
+										<ContextMenu name="ПодсказкаКонтекстноеМеню" id="381"/>
+										<ExtendedTooltip name="ПодсказкаРасширеннаяПодсказка" id="382"/>
+									</InputField>
+								</ChildItems>
+							</Table>
+							<InputField name="ВариантОкругления" id="219">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Округлять</v8:content>
+									</v8:item>
+								</Title>
+								<Width>20</Width>
+								<AutoMaxWidth>false</AutoMaxWidth>
+								<MaxWidth>20</MaxWidth>
+								<ContextMenu name="ВариантОкругленияКонтекстноеМеню" id="220"/>
+								<ExtendedTooltip name="ВариантОкругленияРасширеннаяПодсказка" id="221"/>
+							</InputField>
+							<InputField name="ТочностьОкругления" id="411">
+								<Visible>false</Visible>
+								<ContextMenu name="ТочностьОкругленияКонтекстноеМеню" id="412"/>
+								<ExtendedTooltip name="ТочностьОкругленияРасширеннаяПодсказка" id="413"/>
+							</InputField>
+						</ChildItems>
+					</Page>
+					<Page name="ГруппаПорогиСрабатывания" id="159">
+						<Visible>false</Visible>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>ПорогиСрабатывания</v8:content>
+							</v8:item>
+						</Title>
+						<Group>Vertical</Group>
+						<ScrollOnCompress>false</ScrollOnCompress>
+						<ExtendedTooltip name="ГруппаПорогиСрабатыванияРасширеннаяПодсказка" id="160"/>
+						<ChildItems>
+							<Table name="ПорогиСрабатывания" id="161">
+								<Representation>List</Representation>
+								<RowSelectionMode>Cell</RowSelectionMode>
+								<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
+								<AutoInsertNewRow>true</AutoInsertNewRow>
+								<EnableStartDrag>true</EnableStartDrag>
+								<EnableDrag>true</EnableDrag>
+								<FileDragMode>AsFile</FileDragMode>
+								<RowFilter xsi:nil="true"/>
+								<ContextMenu name="ПорогиСрабатыванияКонтекстноеМеню" id="162"/>
+								<AutoCommandBar name="ПорогиСрабатыванияКоманднаяПанель" id="163"/>
+								<ExtendedTooltip name="ПорогиСрабатыванияРасширеннаяПодсказка" id="164"/>
+								<SearchStringAddition name="ПорогиСрабатыванияСтрокаПоиска" id="165">
+									<AdditionSource>
+										<Item>ПорогиСрабатывания</Item>
+										<Type>SearchStringRepresentation</Type>
+									</AdditionSource>
+									<ContextMenu name="ПорогиСрабатыванияСтрокаПоискаКонтекстноеМеню" id="166"/>
+									<ExtendedTooltip name="ПорогиСрабатыванияСтрокаПоискаРасширеннаяПодсказка" id="167"/>
+								</SearchStringAddition>
+								<ViewStatusAddition name="ПорогиСрабатыванияСостояниеПросмотра" id="168">
+									<AdditionSource>
+										<Item>ПорогиСрабатывания</Item>
+										<Type>ViewStatusRepresentation</Type>
+									</AdditionSource>
+									<ContextMenu name="ПорогиСрабатыванияСостояниеПросмотраКонтекстноеМеню" id="169"/>
+									<ExtendedTooltip name="ПорогиСрабатыванияСостояниеПросмотраРасширеннаяПодсказка" id="170"/>
+								</ViewStatusAddition>
+								<SearchControlAddition name="ПорогиСрабатыванияУправлениеПоиском" id="171">
+									<AdditionSource>
+										<Item>ПорогиСрабатывания</Item>
+										<Type>SearchControl</Type>
+									</AdditionSource>
+									<ContextMenu name="ПорогиСрабатыванияУправлениеПоискомКонтекстноеМеню" id="172"/>
+									<ExtendedTooltip name="ПорогиСрабатыванияУправлениеПоискомРасширеннаяПодсказка" id="173"/>
+								</SearchControlAddition>
+								<ChildItems>
+									<InputField name="ПорогиСрабатыванияЦеноваяГруппа" id="383">
+										<ContextMenu name="ПорогиСрабатыванияЦеноваяГруппаКонтекстноеМеню" id="384"/>
+										<ExtendedTooltip name="ПорогиСрабатыванияЦеноваяГруппаРасширеннаяПодсказка" id="385"/>
+									</InputField>
+									<InputField name="ПорогиСрабатыванияПорогСрабатывания" id="386">
+										<SpinButton>true</SpinButton>
+										<ContextMenu name="ПорогиСрабатыванияПорогСрабатыванияКонтекстноеМеню" id="387"/>
+										<ExtendedTooltip name="ПорогиСрабатыванияПорогСрабатыванияРасширеннаяПодсказка" id="388"/>
+									</InputField>
+									<InputField name="ПорогиСрабатыванияПорогСрабатыванияПриУменьшении" id="389">
+										<SpinButton>true</SpinButton>
+										<ContextMenu name="ПорогиСрабатыванияПорогСрабатыванияПриУменьшенииКонтекстноеМеню" id="390"/>
+										<ExtendedTooltip name="ПорогиСрабатыванияПорогСрабатыванияПриУменьшенииРасширеннаяПодсказка" id="391"/>
+									</InputField>
+								</ChildItems>
+							</Table>
+						</ChildItems>
+					</Page>
+					<Page name="ГруппаВалюты" id="222">
+						<Visible>false</Visible>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>ЦеновыеГруппы</v8:content>
+							</v8:item>
+						</Title>
+						<Group>Vertical</Group>
+						<ScrollOnCompress>false</ScrollOnCompress>
+						<ExtendedTooltip name="ГруппаВалютыРасширеннаяПодсказка" id="223"/>
+						<ChildItems>
+							<Table name="Валюты" id="224">
+								<Representation>List</Representation>
+								<RowSelectionMode>Cell</RowSelectionMode>
+								<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
+								<EnableStartDrag>true</EnableStartDrag>
+								<EnableDrag>true</EnableDrag>
+								<FileDragMode>AsFile</FileDragMode>
+								<RowFilter xsi:nil="true"/>
+								<ContextMenu name="ВалютыКонтекстноеМеню" id="225"/>
+								<AutoCommandBar name="ВалютыКоманднаяПанель" id="226"/>
+								<ExtendedTooltip name="ВалютыРасширеннаяПодсказка" id="227"/>
+								<SearchStringAddition name="ВалютыСтрокаПоиска" id="228">
+									<AdditionSource>
+										<Item>Валюты</Item>
+										<Type>SearchStringRepresentation</Type>
+									</AdditionSource>
+									<ContextMenu name="ВалютыСтрокаПоискаКонтекстноеМеню" id="229"/>
+									<ExtendedTooltip name="ВалютыСтрокаПоискаРасширеннаяПодсказка" id="230"/>
+								</SearchStringAddition>
+								<ViewStatusAddition name="ВалютыСостояниеПросмотра" id="231">
+									<AdditionSource>
+										<Item>Валюты</Item>
+										<Type>ViewStatusRepresentation</Type>
+									</AdditionSource>
+									<ContextMenu name="ВалютыСостояниеПросмотраКонтекстноеМеню" id="232"/>
+									<ExtendedTooltip name="ВалютыСостояниеПросмотраРасширеннаяПодсказка" id="233"/>
+								</ViewStatusAddition>
+								<SearchControlAddition name="ВалютыУправлениеПоиском" id="234">
+									<AdditionSource>
+										<Item>Валюты</Item>
+										<Type>SearchControl</Type>
+									</AdditionSource>
+									<ContextMenu name="ВалютыУправлениеПоискомКонтекстноеМеню" id="235"/>
+									<ExtendedTooltip name="ВалютыУправлениеПоискомРасширеннаяПодсказка" id="236"/>
+								</SearchControlAddition>
+								<ChildItems>
+									<InputField name="ВалютыЦеноваяГруппа" id="392">
+										<ContextMenu name="ВалютыЦеноваяГруппаКонтекстноеМеню" id="393"/>
+										<ExtendedTooltip name="ВалютыЦеноваяГруппаРасширеннаяПодсказка" id="394"/>
+									</InputField>
+									<InputField name="ВалютыВалютаЦены" id="395">
+										<ContextMenu name="ВалютыВалютаЦеныКонтекстноеМеню" id="396"/>
+										<ExtendedTooltip name="ВалютыВалютаЦеныРасширеннаяПодсказка" id="397"/>
+									</InputField>
+								</ChildItems>
+							</Table>
+						</ChildItems>
+					</Page>
+					<Page name="ГруппаПроцентыСкидокНаценок" id="267">
+						<Visible>false</Visible>
+						<Group>Vertical</Group>
+						<ScrollOnCompress>false</ScrollOnCompress>
+						<ExtendedTooltip name="ГруппаПроцентыСкидокНаценокРасширеннаяПодсказка" id="268"/>
+						<ChildItems>
+							<Table name="МаксимальныеПроцентыСкидокНаценок" id="306">
+								<Representation>List</Representation>
+								<RowSelectionMode>Cell</RowSelectionMode>
+								<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
+								<FileDragMode>AsFile</FileDragMode>
+								<RowFilter xsi:nil="true"/>
+								<ContextMenu name="МаксимальныеПроцентыСкидокНаценокКонтекстноеМеню" id="308"/>
+								<AutoCommandBar name="МаксимальныеПроцентыСкидокНаценокКоманднаяПанель" id="307"/>
+								<ExtendedTooltip name="МаксимальныеПроцентыСкидокНаценокРасширеннаяПодсказка" id="309"/>
+								<SearchStringAddition name="МаксимальныеПроцентыСкидокНаценокСтрокаПоиска" id="310">
+									<AdditionSource>
+										<Item>МаксимальныеПроцентыСкидокНаценок</Item>
+										<Type>SearchStringRepresentation</Type>
+									</AdditionSource>
+									<ContextMenu name="МаксимальныеПроцентыСкидокНаценокСтрокаПоискаКонтекстноеМеню" id="311"/>
+									<ExtendedTooltip name="МаксимальныеПроцентыСкидокНаценокСтрокаПоискаРасширеннаяПодсказка" id="312"/>
+								</SearchStringAddition>
+								<ViewStatusAddition name="МаксимальныеПроцентыСкидокНаценокСостояниеПросмотра" id="316">
+									<AdditionSource>
+										<Item>МаксимальныеПроцентыСкидокНаценок</Item>
+										<Type>ViewStatusRepresentation</Type>
+									</AdditionSource>
+									<ContextMenu name="МаксимальныеПроцентыСкидокНаценокСостояниеПросмотраКонтекстноеМеню" id="317"/>
+									<ExtendedTooltip name="МаксимальныеПроцентыСкидокНаценокСостояниеПросмотраРасширеннаяПодсказка" id="318"/>
+								</ViewStatusAddition>
+								<SearchControlAddition name="МаксимальныеПроцентыСкидокНаценокУправлениеПоиском" id="313">
+									<AdditionSource>
+										<Item>МаксимальныеПроцентыСкидокНаценок</Item>
+										<Type>SearchControl</Type>
+									</AdditionSource>
+									<ContextMenu name="МаксимальныеПроцентыСкидокНаценокУправлениеПоискомКонтекстноеМеню" id="314"/>
+									<ExtendedTooltip name="МаксимальныеПроцентыСкидокНаценокУправлениеПоискомРасширеннаяПодсказка" id="315"/>
+								</SearchControlAddition>
+								<ChildItems>
+									<InputField name="МаксимальныеПроцентыСкидокНаценокЦеноваяГруппа" id="404">
+										<ContextMenu name="МаксимальныеПроцентыСкидокНаценокЦеноваяГруппаКонтекстноеМеню" id="405"/>
+										<ExtendedTooltip name="МаксимальныеПроцентыСкидокНаценокЦеноваяГруппаРасширеннаяПодсказка" id="406"/>
+									</InputField>
+									<InputField name="МаксимальныеПроцентыСкидокНаценокПроцентРучнойСкидки" id="398">
+										<SpinButton>true</SpinButton>
+										<ContextMenu name="МаксимальныеПроцентыСкидокНаценокПроцентРучнойСкидкиКонтекстноеМеню" id="399"/>
+										<ExtendedTooltip name="МаксимальныеПроцентыСкидокНаценокПроцентРучнойСкидкиРасширеннаяПодсказка" id="400"/>
+									</InputField>
+									<InputField name="МаксимальныеПроцентыСкидокНаценокПроцентРучнойНаценки" id="401">
+										<SpinButton>true</SpinButton>
+										<ContextMenu name="МаксимальныеПроцентыСкидокНаценокПроцентРучнойНаценкиКонтекстноеМеню" id="402"/>
+										<ExtendedTooltip name="МаксимальныеПроцентыСкидокНаценокПроцентРучнойНаценкиРасширеннаяПодсказка" id="403"/>
+									</InputField>
+								</ChildItems>
+							</Table>
+						</ChildItems>
+					</Page>
+				</ChildItems>
+			</Pages>
+		</ChildItems>
+		<Attributes/>
+	</BaseForm>
+</Form>

@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<InformationRegister uuid="3fe3cf29-0925-4e60-868d-7184f2dbb341">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.СуммыДокументовВВалютахУчета" category="Record">
+				<xr:TypeId>db1c9732-4681-42a5-ac95-0cc5e56c454e</xr:TypeId>
+				<xr:ValueId>8adf1c5f-3f84-4b20-9ddd-0bd81962923f</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.СуммыДокументовВВалютахУчета" category="Manager">
+				<xr:TypeId>192cf38d-eb7b-4b74-b269-1046131e205a</xr:TypeId>
+				<xr:ValueId>7e44befa-3cf2-4dff-b4c5-22c8bde5ea33</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.СуммыДокументовВВалютахУчета" category="Selection">
+				<xr:TypeId>a7d51747-939f-4317-a942-4a9cabc4f12f</xr:TypeId>
+				<xr:ValueId>ed1e6be7-9047-4b57-9dac-0dd082d5ad7d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.СуммыДокументовВВалютахУчета" category="List">
+				<xr:TypeId>ea722ded-ac04-45e3-903e-0507f56cb11f</xr:TypeId>
+				<xr:ValueId>c5f87dbf-018c-4b18-b51c-2ed6b3f99919</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.СуммыДокументовВВалютахУчета" category="RecordSet">
+				<xr:TypeId>ebade56f-0491-4773-8949-a6861c196fa1</xr:TypeId>
+				<xr:ValueId>a0f94812-6118-4f93-babe-acc03cd685b5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.СуммыДокументовВВалютахУчета" category="RecordKey">
+				<xr:TypeId>3ec582d4-67a7-46a8-9587-e23b9d5b44b0</xr:TypeId>
+				<xr:ValueId>ee446ed0-aef5-42e7-bd44-4ddd74fcd44a</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.СуммыДокументовВВалютахУчета" category="RecordManager">
+				<xr:TypeId>70ea09d1-d1a3-4ea4-ab1d-968bf10290a4</xr:TypeId>
+				<xr:ValueId>e7d31676-f5aa-4256-8713-07ba813f6338</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:PropertyState>
+				<xr:Property>ManagerModule</xr:Property>
+				<xr:State>Extended</xr:State>
+			</xr:PropertyState>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>СуммыДокументовВВалютахУчета</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>326119f1-7cb9-45f3-b3c9-98b65181c2f8</ExtendedConfigurationObject>
+			<InformationRegisterPeriodicity>RecorderPosition</InformationRegisterPeriodicity>
+			<WriteMode>RecorderSubordinate</WriteMode>
+		</Properties>
+		<ChildObjects/>
+	</InformationRegister>
+</MetaDataObject>

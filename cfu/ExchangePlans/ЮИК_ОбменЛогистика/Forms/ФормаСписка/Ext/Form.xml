@@ -1,0 +1,355 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>DontBlock</WindowOpeningMode>
+	<Group>Vertical</Group>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="СписокКомпоновщикНастроекПользовательскиеНастройки" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа пользовательских настроек</v8:content>
+				</v8:item>
+			</Title>
+			<VerticalStretch>false</VerticalStretch>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>WeakSeparation</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="СписокКомпоновщикНастроекПользовательскиеНастройкиРасширеннаяПодсказка" id="2"/>
+		</UsualGroup>
+		<Table name="Список" id="3">
+			<Representation>List</Representation>
+			<CommandBarLocation>None</CommandBarLocation>
+			<DefaultItem>true</DefaultItem>
+			<RowSelectionMode>Cell</RowSelectionMode>
+			<InitialTreeView>ExpandTopLevel</InitialTreeView>
+			<EnableStartDrag>true</EnableStartDrag>
+			<DataPath>Список</DataPath>
+			<RowPictureDataPath>Список.DefaultPicture</RowPictureDataPath>
+			<AutoRefresh>false</AutoRefresh>
+			<AutoRefreshPeriod>60</AutoRefreshPeriod>
+			<Period>
+				<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+				<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+				<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+			</Period>
+			<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+			<RestoreCurrentRow>false</RestoreCurrentRow>
+			<TopLevelParent xsi:nil="true"/>
+			<ShowRoot>true</ShowRoot>
+			<AllowRootChoice>false</AllowRootChoice>
+			<UpdateOnDataChange>Auto</UpdateOnDataChange>
+			<UserSettingsGroup>СписокКомпоновщикНастроекПользовательскиеНастройки</UserSettingsGroup>
+			<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+			<ContextMenu name="СписокКонтекстноеМеню" id="4"/>
+			<AutoCommandBar name="СписокКоманднаяПанель" id="5">
+				<Autofill>false</Autofill>
+			</AutoCommandBar>
+			<ExtendedTooltip name="СписокРасширеннаяПодсказка" id="6"/>
+			<SearchStringAddition name="СписокСтрокаПоиска" id="7">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСтрокаПоискаКонтекстноеМеню" id="8"/>
+				<ExtendedTooltip name="СписокСтрокаПоискаРасширеннаяПодсказка" id="9"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="СписокСостояниеПросмотра" id="10">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСостояниеПросмотраКонтекстноеМеню" id="11"/>
+				<ExtendedTooltip name="СписокСостояниеПросмотраРасширеннаяПодсказка" id="12"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="СписокУправлениеПоиском" id="13">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокУправлениеПоискомКонтекстноеМеню" id="14"/>
+				<ExtendedTooltip name="СписокУправлениеПоискомРасширеннаяПодсказка" id="15"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="Код" id="16">
+					<DataPath>Список.Код</DataPath>
+					<ContextMenu name="КодКонтекстноеМеню" id="17"/>
+					<ExtendedTooltip name="КодРасширеннаяПодсказка" id="18"/>
+				</LabelField>
+				<LabelField name="Наименование" id="19">
+					<DataPath>Список.Наименование</DataPath>
+					<DefaultItem>true</DefaultItem>
+					<ContextMenu name="НаименованиеКонтекстноеМеню" id="20"/>
+					<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="21"/>
+				</LabelField>
+				<ColumnGroup name="СписокРезультатЗагрузки" id="22">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Загрузка данных</v8:content>
+						</v8:item>
+					</Title>
+					<TitleFont ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Загрузка данных</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<ShowInHeader>true</ShowInHeader>
+					<ExtendedTooltip name="СписокРезультатЗагрузкиРасширеннаяПодсказка" id="23"/>
+					<ChildItems>
+						<PictureField name="РезультатЗагрузки" id="27">
+							<DataPath>Список.РезультатЗагрузки</DataPath>
+							<TitleLocation>None</TitleLocation>
+							<ValuesPicture>
+								<xr:Ref>CommonPicture.ЮИК_СостоянияОбменЛогитсика</xr:Ref>
+								<xr:LoadTransparent>true</xr:LoadTransparent>
+							</ValuesPicture>
+							<ContextMenu name="РезультатЗагрузкиКонтекстноеМеню" id="28"/>
+							<ExtendedTooltip name="РезультатЗагрузкиРасширеннаяПодсказка" id="29"/>
+						</PictureField>
+						<LabelField name="ДатаНачалаЗагрузки" id="44">
+							<DataPath>Список.ДатаНачалаЗагрузки</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Начало</v8:content>
+								</v8:item>
+							</Title>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>16</MaxWidth>
+							<ContextMenu name="ДатаНачалаЗагрузкиКонтекстноеМеню" id="45"/>
+							<ExtendedTooltip name="ДатаНачалаЗагрузкиРасширеннаяПодсказка" id="46"/>
+						</LabelField>
+						<LabelField name="ДатаОкончанияЗагрузки" id="47">
+							<DataPath>Список.ДатаОкончанияЗагрузки</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Окончание</v8:content>
+								</v8:item>
+							</Title>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>16</MaxWidth>
+							<ContextMenu name="ДатаОкончанияЗагрузкиКонтекстноеМеню" id="48"/>
+							<ExtendedTooltip name="ДатаОкончанияЗагрузкиРасширеннаяПодсказка" id="49"/>
+						</LabelField>
+						<LabelField name="НомерПринятого" id="55">
+							<DataPath>Список.НомерПринятого</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Сообщение</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="НомерПринятогоКонтекстноеМеню" id="56"/>
+							<ExtendedTooltip name="НомерПринятогоРасширеннаяПодсказка" id="57"/>
+						</LabelField>
+					</ChildItems>
+				</ColumnGroup>
+				<ColumnGroup name="СписокРезультатВыгрузки" id="30">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Выгрузка данных</v8:content>
+						</v8:item>
+					</Title>
+					<TitleFont ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Выгрузка данных</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<ShowInHeader>true</ShowInHeader>
+					<ExtendedTooltip name="СписокРезультатВыгрузкиРасширеннаяПодсказка" id="31"/>
+					<ChildItems>
+						<PictureField name="РезультатВыгрузки" id="32">
+							<DataPath>Список.РезультатВыгрузки</DataPath>
+							<TitleLocation>None</TitleLocation>
+							<ValuesPicture>
+								<xr:Ref>CommonPicture.ЮИК_СостоянияОбменЛогитсика</xr:Ref>
+								<xr:LoadTransparent>true</xr:LoadTransparent>
+							</ValuesPicture>
+							<ContextMenu name="РезультатВыгрузкиКонтекстноеМеню" id="33"/>
+							<ExtendedTooltip name="РезультатВыгрузкиРасширеннаяПодсказка" id="34"/>
+						</PictureField>
+						<LabelField name="ДатаНачалаВыгрузки" id="35">
+							<DataPath>Список.ДатаНачалаВыгрузки</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Начало</v8:content>
+								</v8:item>
+							</Title>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>16</MaxWidth>
+							<ContextMenu name="ДатаНачалаВыгрузкиКонтекстноеМеню" id="36"/>
+							<ExtendedTooltip name="ДатаНачалаВыгрузкиРасширеннаяПодсказка" id="37"/>
+						</LabelField>
+						<LabelField name="ДатаОкончанияВыгрузки" id="41">
+							<DataPath>Список.ДатаОкончанияВыгрузки</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Окончание</v8:content>
+								</v8:item>
+							</Title>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<MaxWidth>16</MaxWidth>
+							<ContextMenu name="ДатаОкончанияВыгрузкиКонтекстноеМеню" id="42"/>
+							<ExtendedTooltip name="ДатаОкончанияВыгрузкиРасширеннаяПодсказка" id="43"/>
+						</LabelField>
+						<LabelField name="НомерОтправленного" id="52">
+							<DataPath>Список.НомерОтправленного</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Сообщение</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="НомерОтправленногоКонтекстноеМеню" id="53"/>
+							<ExtendedTooltip name="НомерОтправленногоРасширеннаяПодсказка" id="54"/>
+						</LabelField>
+					</ChildItems>
+				</ColumnGroup>
+				<LabelField name="Ссылка" id="38">
+					<DataPath>Список.Ссылка</DataPath>
+					<Visible>false</Visible>
+					<ContextMenu name="СсылкаКонтекстноеМеню" id="39"/>
+					<ExtendedTooltip name="СсылкаРасширеннаяПодсказка" id="40"/>
+				</LabelField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Список" id="1">
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>false</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	ПланОбменаОбменЛогистика.Ссылка КАК Ссылка,
+	ПланОбменаОбменЛогистика.ПометкаУдаления КАК ПометкаУдаления,
+	ПланОбменаОбменЛогистика.ЭтотУзел КАК ЭтотУзел,
+	ПланОбменаОбменЛогистика.Код КАК Код,
+	ПланОбменаОбменЛогистика.Наименование КАК Наименование,
+	ПланОбменаОбменЛогистика.НомерОтправленного КАК НомерОтправленного,
+	ПланОбменаОбменЛогистика.НомерПринятого КАК НомерПринятого,
+	ЕСТЬNULL(СостояниеВыгрузки.ДатаНачала, ДАТАВРЕМЯ(1, 1, 1)) КАК ДатаНачалаВыгрузки,
+	ЕСТЬNULL(СостояниеЗагрузки.ДатаНачала, ДАТАВРЕМЯ(1, 1, 1)) КАК ДатаНачалаЗагрузки,
+	ЕСТЬNULL(СостояниеВыгрузки.ДатаОкончания, ДАТАВРЕМЯ(1, 1, 1)) КАК ДатаОкончанияВыгрузки,
+	ЕСТЬNULL(СостояниеЗагрузки.ДатаОкончания, ДАТАВРЕМЯ(1, 1, 1)) КАК ДатаОкончанияЗагрузки,
+	ВЫБОР
+		КОГДА СостояниеВыгрузки.РезультатВыполненияОбмена ЕСТЬ NULL
+			ТОГДА 0
+		КОГДА СостояниеВыгрузки.РезультатВыполненияОбмена = ЗНАЧЕНИЕ(Перечисление.ЮИК_РезультатыОбменаСЛогистика.Выполняется)
+			ТОГДА 1
+		КОГДА СостояниеВыгрузки.РезультатВыполненияОбмена = ЗНАЧЕНИЕ(Перечисление.ЮИК_РезультатыОбменаСЛогистика.Выполнено)
+			ТОГДА 2
+		КОГДА СостояниеВыгрузки.РезультатВыполненияОбмена = ЗНАЧЕНИЕ(Перечисление.ЮИК_РезультатыОбменаСЛогистика.Ошибка)
+			ТОГДА 3
+		ИНАЧЕ 4
+	КОНЕЦ КАК РезультатВыгрузки,
+	ВЫБОР
+		КОГДА СостояниеЗагрузки.РезультатВыполненияОбмена ЕСТЬ NULL
+			ТОГДА 0
+		КОГДА СостояниеЗагрузки.РезультатВыполненияОбмена = ЗНАЧЕНИЕ(Перечисление.ЮИК_РезультатыОбменаСЛогистика.Выполняется)
+			ТОГДА 1
+		КОГДА СостояниеЗагрузки.РезультатВыполненияОбмена = ЗНАЧЕНИЕ(Перечисление.ЮИК_РезультатыОбменаСЛогистика.Выполнено)
+			ТОГДА 2
+		КОГДА СостояниеЗагрузки.РезультатВыполненияОбмена = ЗНАЧЕНИЕ(Перечисление.ЮИК_РезультатыОбменаСЛогистика.Ошибка)
+			ТОГДА 3
+		ИНАЧЕ 4
+	КОНЕЦ КАК РезультатЗагрузки
+ИЗ
+	ПланОбмена.ЮИК_ОбменЛогистика КАК ПланОбменаОбменЛогистика
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.ЮИК_СостояниеОбменовЛогистика КАК СостояниеВыгрузки
+		ПО ПланОбменаОбменЛогистика.Ссылка = СостояниеВыгрузки.УзелИнформационнойБазы
+			И ПланОбменаОбменЛогистика.НомерОтправленного = СостояниеВыгрузки.НомерСообщения
+			И (СостояниеВыгрузки.ДействиеПриОбмене = ЗНАЧЕНИЕ(Перечисление.ЮИК_ДействияПриОбменеСЛогистика.ВыгрузкаДанных))
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.ЮИК_СостояниеОбменовЛогистика КАК СостояниеЗагрузки
+		ПО ПланОбменаОбменЛогистика.Ссылка = СостояниеЗагрузки.УзелИнформационнойБазы
+			И ПланОбменаОбменЛогистика.НомерПринятого = СостояниеЗагрузки.НомерСообщения
+			И (СостояниеЗагрузки.ДействиеПриОбмене = ЗНАЧЕНИЕ(Перечисление.ЮИК_ДействияПриОбменеСЛогистика.ЗагрузкаДанных))
+ГДЕ
+	НЕ ПланОбменаОбменЛогистика.Ссылка = &amp;ЭтотУзел</QueryText>
+				<MainTable>ExchangePlan.ЮИК_ОбменЛогистика</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<ConditionalAppearance>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ДатаНачалаВыгрузки</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ДатаОкончанияВыгрузки</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Список.РезультатВыгрузки</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:decimal">3</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветТекста</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">style:SpecialTextColor</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ДатаНачалаЗагрузки</dcsset:field>
+					</dcsset:item>
+					<dcsset:item>
+						<dcsset:field>ДатаОкончанияЗагрузки</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Список.РезультатЗагрузки</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:decimal">3</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветТекста</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">style:SpecialTextColor</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+		</ConditionalAppearance>
+	</Attributes>
+</Form>

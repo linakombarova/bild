@@ -1,0 +1,679 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Валюты и курс документа</v8:content>
+		</v8:item>
+	</Title>
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
+	<AutoTitle>false</AutoTitle>
+	<Group>Vertical</Group>
+	<CommandBarLocation>Bottom</CommandBarLocation>
+	<ShowCommandBar>true</ShowCommandBar>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<HorizontalAlign>Right</HorizontalAlign>
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<ChildItems>
+		<UsualGroup name="ГруппаКоманднаяПанель" id="129">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Командная панель</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Horizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаКоманднаяПанельРасширеннаяПодсказка" id="130"/>
+			<ChildItems>
+				<CommandBar name="ГруппаОсновныеКоманды" id="127">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Основные команды</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаОсновныеКомандыРасширеннаяПодсказка" id="128"/>
+					<ChildItems>
+						<Button name="ФормаПеренестиВДокумент" id="43">
+							<Type>CommandBarButton</Type>
+							<DefaultButton>true</DefaultButton>
+							<CommandName>0</CommandName>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Перенести в документ</v8:content>
+								</v8:item>
+							</Title>
+							<ButtonImportance>Main</ButtonImportance>
+							<ExtendedTooltip name="ФормаПеренестиВДокументРасширеннаяПодсказка" id="44"/>
+						</Button>
+						<Button name="ФормаОтмена" id="45">
+							<Type>CommandBarButton</Type>
+							<CommandName>0</CommandName>
+							<ExtendedTooltip name="ФормаОтменаРасширеннаяПодсказка" id="46"/>
+						</Button>
+					</ChildItems>
+				</CommandBar>
+				<CommandBar name="ГруппаСтандартныеКоманды" id="125">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Стандартные команды</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаСтандартныеКомандыРасширеннаяПодсказка" id="126"/>
+					<ChildItems>
+						<Button name="ИзменитьФорму" id="121">
+							<Type>CommandBarButton</Type>
+							<Representation>Picture</Representation>
+							<CommandName>0</CommandName>
+							<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+							<ExtendedTooltip name="ИзменитьФормуРасширеннаяПодсказка" id="122"/>
+						</Button>
+						<Button name="Справка" id="123">
+							<Type>CommandBarButton</Type>
+							<Representation>Picture</Representation>
+							<CommandName>0</CommandName>
+							<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+							<ExtendedTooltip name="СправкаРасширеннаяПодсказка" id="124"/>
+						</Button>
+					</ChildItems>
+				</CommandBar>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаОбщая" id="94">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Общая</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Horizontal</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаОбщаяРасширеннаяПодсказка" id="95"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаЛево" id="87">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Лево</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаЛевоРасширеннаяПодсказка" id="88"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаСуммаДокумента" id="35">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Сумма документа</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа валюта документа</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаСуммаДокументаРасширеннаяПодсказка" id="36"/>
+							<ChildItems>
+								<LabelDecoration name="ЗаголовокСуммаДокумента" id="37">
+									<Width>15</Width>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Сумма документа:</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ЗаголовокСуммаДокументаКонтекстноеМеню" id="38"/>
+									<ExtendedTooltip name="ЗаголовокСуммаДокументаРасширеннаяПодсказка" id="39"/>
+								</LabelDecoration>
+								<LabelField name="ПолеСуммаДокумента" id="105">
+									<TitleLocation>None</TitleLocation>
+									<Width>12</Width>
+									<TextColor>style:ТекстИнформационнойНадписи</TextColor>
+									<ContextMenu name="ПолеСуммаДокументаКонтекстноеМеню" id="106"/>
+									<ExtendedTooltip name="ПолеСуммаДокументаРасширеннаяПодсказка" id="107"/>
+								</LabelField>
+								<InputField name="ВалютаДокумента" id="67">
+									<TitleLocation>None</TitleLocation>
+									<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+									<MarkRequiredComplete>true</MarkRequiredComplete>
+									<Width>5</Width>
+									<HorizontalStretch>false</HorizontalStretch>
+									<AutoMarkIncomplete>true</AutoMarkIncomplete>
+									<ContextMenu name="ВалютаДокументаКонтекстноеМеню" id="68"/>
+									<ExtendedTooltip name="ВалютаДокументаРасширеннаяПодсказка" id="69"/>
+								</InputField>
+								<LabelDecoration name="ЗаголовокКурсДокумента" id="108">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Курс:</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ЗаголовокКурсДокументаКонтекстноеМеню" id="109"/>
+									<ExtendedTooltip name="ЗаголовокКурсДокументаРасширеннаяПодсказка" id="110"/>
+								</LabelDecoration>
+								<InputField name="ЧислительВалютыДокумента" id="78">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>по курсу</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>None</TitleLocation>
+									<Width>7</Width>
+									<DropListButton>true</DropListButton>
+									<ChoiceButton>false</ChoiceButton>
+									<ContextMenu name="ЧислительВалютыДокументаКонтекстноеМеню" id="79"/>
+									<ExtendedTooltip name="ЧислительВалютыДокументаРасширеннаяПодсказка" id="80"/>
+								</InputField>
+								<LabelField name="ЧислительВалютыДокументаНадпись" id="143">
+									<TitleLocation>None</TitleLocation>
+									<Width>5</Width>
+									<HorizontalStretch>false</HorizontalStretch>
+									<ContextMenu name="ЧислительВалютыДокументаНадписьКонтекстноеМеню" id="144"/>
+									<ExtendedTooltip name="ЧислительВалютыДокументаНадписьРасширеннаяПодсказка" id="145"/>
+								</LabelField>
+								<InputField name="ЗнаменательВалютыДокумента" id="146">
+									<TitleLocation>None</TitleLocation>
+									<Width>7</Width>
+									<DropListButton>true</DropListButton>
+									<ChoiceButton>false</ChoiceButton>
+									<ContextMenu name="ЗнаменательВалютыДокументаКонтекстноеМеню" id="147"/>
+									<ExtendedTooltip name="ЗнаменательВалютыДокументаРасширеннаяПодсказка" id="148"/>
+								</InputField>
+								<LabelField name="ЗнаменательВалютыДокументаНадпись" id="134">
+									<TitleLocation>None</TitleLocation>
+									<Width>3</Width>
+									<HorizontalStretch>false</HorizontalStretch>
+									<ContextMenu name="ЗнаменательВалютыДокументаНадписьКонтекстноеМеню" id="135"/>
+									<ExtendedTooltip name="ЗнаменательВалютыДокументаНадписьРасширеннаяПодсказка" id="136"/>
+								</LabelField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаСуммаВзаиморасчетов" id="50">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа валюта документа</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Horizontal</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаСуммаВзаиморасчетовРасширеннаяПодсказка" id="51"/>
+							<ChildItems>
+								<LabelDecoration name="ЗаголовокСуммаВзаиморасчетов" id="61">
+									<Width>15</Width>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Сумма взаиморасчетов:</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ЗаголовокСуммаВзаиморасчетовКонтекстноеМеню" id="62"/>
+									<ExtendedTooltip name="ЗаголовокСуммаВзаиморасчетовРасширеннаяПодсказка" id="63"/>
+								</LabelDecoration>
+								<InputField name="СуммаВзаиморасчетов" id="84">
+									<TitleLocation>None</TitleLocation>
+									<Width>11</Width>
+									<ChoiceButton>false</ChoiceButton>
+									<ContextMenu name="СуммаВзаиморасчетовКонтекстноеМеню" id="85"/>
+									<ExtendedTooltip name="СуммаВзаиморасчетовРасширеннаяПодсказка" id="86"/>
+								</InputField>
+								<InputField name="ВалютаВзаиморасчетов" id="32">
+									<TitleLocation>None</TitleLocation>
+									<MarkRequiredComplete>true</MarkRequiredComplete>
+									<Width>5</Width>
+									<HorizontalStretch>false</HorizontalStretch>
+									<AutoMarkIncomplete>true</AutoMarkIncomplete>
+									<ContextMenu name="ВалютаВзаиморасчетовКонтекстноеМеню" id="33"/>
+									<ExtendedTooltip name="ВалютаВзаиморасчетовРасширеннаяПодсказка" id="34"/>
+								</InputField>
+								<LabelDecoration name="ЗаголовокЧислительВалютыВзаиморасчетов" id="111">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Курс:</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ЗаголовокЧислительВалютыВзаиморасчетовКонтекстноеМеню" id="112"/>
+									<ExtendedTooltip name="ЗаголовокЧислительВалютыВзаиморасчетовРасширеннаяПодсказка" id="113"/>
+								</LabelDecoration>
+								<InputField name="ЧислительВалютыВзаиморасчетов" id="13">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>по курсу</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>None</TitleLocation>
+									<Width>7</Width>
+									<DropListButton>true</DropListButton>
+									<ChoiceButton>false</ChoiceButton>
+									<ContextMenu name="ЧислительВалютыВзаиморасчетовКонтекстноеМеню" id="14"/>
+									<ExtendedTooltip name="ЧислительВалютыВзаиморасчетовРасширеннаяПодсказка" id="15"/>
+								</InputField>
+								<LabelField name="ЧислительВалютыВзаиморасчетовНадпись" id="140">
+									<TitleLocation>None</TitleLocation>
+									<Width>5</Width>
+									<HorizontalStretch>false</HorizontalStretch>
+									<ContextMenu name="ЧислительВалютыВзаиморасчетовНадписьКонтекстноеМеню" id="141"/>
+									<ExtendedTooltip name="ЧислительВалютыВзаиморасчетовНадписьРасширеннаяПодсказка" id="142"/>
+								</LabelField>
+								<InputField name="ЗнаменательВалютыВзаиморасчетов" id="137">
+									<TitleLocation>None</TitleLocation>
+									<Width>7</Width>
+									<HorizontalStretch>false</HorizontalStretch>
+									<DropListButton>true</DropListButton>
+									<ChoiceButton>false</ChoiceButton>
+									<ContextMenu name="ЗнаменательВалютыВзаиморасчетовКонтекстноеМеню" id="138"/>
+									<ExtendedTooltip name="ЗнаменательВалютыВзаиморасчетовРасширеннаяПодсказка" id="139"/>
+								</InputField>
+								<LabelField name="ЗнаменательВалютыВзаиморасчетовНадпись" id="131">
+									<TitleLocation>None</TitleLocation>
+									<Width>3</Width>
+									<HorizontalStretch>false</HorizontalStretch>
+									<ContextMenu name="ЗнаменательВалютыВзаиморасчетовНадписьКонтекстноеМеню" id="132"/>
+									<ExtendedTooltip name="ЗнаменательВалютыВзаиморасчетовНадписьРасширеннаяПодсказка" id="133"/>
+								</LabelField>
+							</ChildItems>
+						</UsualGroup>
+						<LabelField name="ВариантКурсаДоговора" id="160">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Курс</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ВариантКурсаДоговораКонтекстноеМеню" id="161"/>
+							<ExtendedTooltip name="ВариантКурсаДоговораРасширеннаяПодсказка" id="162"/>
+						</LabelField>
+						<UsualGroup name="ГруппаДатаКурсаВалютыДокумента" id="152">
+							<Visible>false</Visible>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа дата курса валюты документа</v8:content>
+								</v8:item>
+							</Title>
+							<Group>HorizontalIfPossible</Group>
+							<Behavior>Usual</Behavior>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаДатаКурсаВалютыДокументаРасширеннаяПодсказка" id="153"/>
+							<ChildItems>
+								<CheckBoxField name="ОтразитьПоКурсуНаДату" id="154">
+									<TitleLocation>Right</TitleLocation>
+									<ContextMenu name="ОтразитьПоКурсуНаДатуКонтекстноеМеню" id="155"/>
+									<ExtendedTooltip name="ОтразитьПоКурсуНаДатуРасширеннаяПодсказка" id="156"/>
+								</CheckBoxField>
+								<InputField name="ДатаКурсаВалютыДокумента" id="149">
+									<TitleLocation>None</TitleLocation>
+									<ContextMenu name="ДатаКурсаВалютыДокументаКонтекстноеМеню" id="150"/>
+									<ExtendedTooltip name="ДатаКурсаВалютыДокументаРасширеннаяПодсказка" id="151"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes/>
+	<BaseForm version="2.21">
+		<Title>
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Валюты и курс документа</v8:content>
+			</v8:item>
+		</Title>
+		<WindowOpeningMode>LockOwner</WindowOpeningMode>
+		<AutoTitle>false</AutoTitle>
+		<Group>Vertical</Group>
+		<CommandBarLocation>Bottom</CommandBarLocation>
+		<ShowCommandBar>true</ShowCommandBar>
+		<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+			<HorizontalAlign>Right</HorizontalAlign>
+			<Autofill>false</Autofill>
+		</AutoCommandBar>
+		<ChildItems>
+			<UsualGroup name="ГруппаКоманднаяПанель" id="129">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Командная панель</v8:content>
+					</v8:item>
+				</Title>
+				<Group>Horizontal</Group>
+				<Behavior>Usual</Behavior>
+				<Representation>None</Representation>
+				<ShowTitle>false</ShowTitle>
+				<ExtendedTooltip name="ГруппаКоманднаяПанельРасширеннаяПодсказка" id="130"/>
+				<ChildItems>
+					<CommandBar name="ГруппаОсновныеКоманды" id="127">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Основные команды</v8:content>
+							</v8:item>
+						</Title>
+						<ExtendedTooltip name="ГруппаОсновныеКомандыРасширеннаяПодсказка" id="128"/>
+						<ChildItems>
+							<Button name="ФормаПеренестиВДокумент" id="43">
+								<Type>CommandBarButton</Type>
+								<DefaultButton>true</DefaultButton>
+								<CommandName>0</CommandName>
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Перенести в документ</v8:content>
+									</v8:item>
+								</Title>
+								<ButtonImportance>Main</ButtonImportance>
+								<ExtendedTooltip name="ФормаПеренестиВДокументРасширеннаяПодсказка" id="44"/>
+							</Button>
+							<Button name="ФормаОтмена" id="45">
+								<Type>CommandBarButton</Type>
+								<CommandName>0</CommandName>
+								<ExtendedTooltip name="ФормаОтменаРасширеннаяПодсказка" id="46"/>
+							</Button>
+						</ChildItems>
+					</CommandBar>
+					<CommandBar name="ГруппаСтандартныеКоманды" id="125">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Стандартные команды</v8:content>
+							</v8:item>
+						</Title>
+						<ExtendedTooltip name="ГруппаСтандартныеКомандыРасширеннаяПодсказка" id="126"/>
+						<ChildItems>
+							<Button name="ИзменитьФорму" id="121">
+								<Type>CommandBarButton</Type>
+								<Representation>Picture</Representation>
+								<CommandName>0</CommandName>
+								<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+								<ExtendedTooltip name="ИзменитьФормуРасширеннаяПодсказка" id="122"/>
+							</Button>
+							<Button name="Справка" id="123">
+								<Type>CommandBarButton</Type>
+								<Representation>Picture</Representation>
+								<CommandName>0</CommandName>
+								<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+								<ExtendedTooltip name="СправкаРасширеннаяПодсказка" id="124"/>
+							</Button>
+						</ChildItems>
+					</CommandBar>
+				</ChildItems>
+			</UsualGroup>
+			<UsualGroup name="ГруппаОбщая" id="94">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Общая</v8:content>
+					</v8:item>
+				</Title>
+				<Group>Horizontal</Group>
+				<Behavior>Usual</Behavior>
+				<Representation>None</Representation>
+				<ShowTitle>false</ShowTitle>
+				<ExtendedTooltip name="ГруппаОбщаяРасширеннаяПодсказка" id="95"/>
+				<ChildItems>
+					<UsualGroup name="ГруппаЛево" id="87">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Лево</v8:content>
+							</v8:item>
+						</Title>
+						<Group>Vertical</Group>
+						<Behavior>Usual</Behavior>
+						<Representation>None</Representation>
+						<ShowTitle>false</ShowTitle>
+						<ExtendedTooltip name="ГруппаЛевоРасширеннаяПодсказка" id="88"/>
+						<ChildItems>
+							<UsualGroup name="ГруппаСуммаДокумента" id="35">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Сумма документа</v8:content>
+									</v8:item>
+								</Title>
+								<ToolTip>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа валюта документа</v8:content>
+									</v8:item>
+								</ToolTip>
+								<Group>Horizontal</Group>
+								<Behavior>Usual</Behavior>
+								<Representation>None</Representation>
+								<ShowTitle>false</ShowTitle>
+								<ExtendedTooltip name="ГруппаСуммаДокументаРасширеннаяПодсказка" id="36"/>
+								<ChildItems>
+									<LabelDecoration name="ЗаголовокСуммаДокумента" id="37">
+										<Width>15</Width>
+										<Title formatted="false">
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Сумма документа:</v8:content>
+											</v8:item>
+										</Title>
+										<ContextMenu name="ЗаголовокСуммаДокументаКонтекстноеМеню" id="38"/>
+										<ExtendedTooltip name="ЗаголовокСуммаДокументаРасширеннаяПодсказка" id="39"/>
+									</LabelDecoration>
+									<LabelField name="ПолеСуммаДокумента" id="105">
+										<TitleLocation>None</TitleLocation>
+										<Width>12</Width>
+										<TextColor>style:ТекстИнформационнойНадписи</TextColor>
+										<ContextMenu name="ПолеСуммаДокументаКонтекстноеМеню" id="106"/>
+										<ExtendedTooltip name="ПолеСуммаДокументаРасширеннаяПодсказка" id="107"/>
+									</LabelField>
+									<InputField name="ВалютаДокумента" id="67">
+										<TitleLocation>None</TitleLocation>
+										<GroupHorizontalAlign>Right</GroupHorizontalAlign>
+										<MarkRequiredComplete>true</MarkRequiredComplete>
+										<Width>5</Width>
+										<HorizontalStretch>false</HorizontalStretch>
+										<AutoMarkIncomplete>true</AutoMarkIncomplete>
+										<ContextMenu name="ВалютаДокументаКонтекстноеМеню" id="68"/>
+										<ExtendedTooltip name="ВалютаДокументаРасширеннаяПодсказка" id="69"/>
+									</InputField>
+									<LabelDecoration name="ЗаголовокКурсДокумента" id="108">
+										<Title formatted="false">
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Курс:</v8:content>
+											</v8:item>
+										</Title>
+										<ContextMenu name="ЗаголовокКурсДокументаКонтекстноеМеню" id="109"/>
+										<ExtendedTooltip name="ЗаголовокКурсДокументаРасширеннаяПодсказка" id="110"/>
+									</LabelDecoration>
+									<InputField name="ЧислительВалютыДокумента" id="78">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>по курсу</v8:content>
+											</v8:item>
+										</Title>
+										<TitleLocation>None</TitleLocation>
+										<Width>7</Width>
+										<DropListButton>true</DropListButton>
+										<ChoiceButton>false</ChoiceButton>
+										<ContextMenu name="ЧислительВалютыДокументаКонтекстноеМеню" id="79"/>
+										<ExtendedTooltip name="ЧислительВалютыДокументаРасширеннаяПодсказка" id="80"/>
+									</InputField>
+									<LabelField name="ЧислительВалютыДокументаНадпись" id="143">
+										<TitleLocation>None</TitleLocation>
+										<Width>5</Width>
+										<HorizontalStretch>false</HorizontalStretch>
+										<ContextMenu name="ЧислительВалютыДокументаНадписьКонтекстноеМеню" id="144"/>
+										<ExtendedTooltip name="ЧислительВалютыДокументаНадписьРасширеннаяПодсказка" id="145"/>
+									</LabelField>
+									<InputField name="ЗнаменательВалютыДокумента" id="146">
+										<TitleLocation>None</TitleLocation>
+										<Width>7</Width>
+										<DropListButton>true</DropListButton>
+										<ChoiceButton>false</ChoiceButton>
+										<ContextMenu name="ЗнаменательВалютыДокументаКонтекстноеМеню" id="147"/>
+										<ExtendedTooltip name="ЗнаменательВалютыДокументаРасширеннаяПодсказка" id="148"/>
+									</InputField>
+									<LabelField name="ЗнаменательВалютыДокументаНадпись" id="134">
+										<TitleLocation>None</TitleLocation>
+										<Width>3</Width>
+										<HorizontalStretch>false</HorizontalStretch>
+										<ContextMenu name="ЗнаменательВалютыДокументаНадписьКонтекстноеМеню" id="135"/>
+										<ExtendedTooltip name="ЗнаменательВалютыДокументаНадписьРасширеннаяПодсказка" id="136"/>
+									</LabelField>
+								</ChildItems>
+							</UsualGroup>
+							<UsualGroup name="ГруппаСуммаВзаиморасчетов" id="50">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа валюта документа</v8:content>
+									</v8:item>
+								</Title>
+								<Group>Horizontal</Group>
+								<Behavior>Usual</Behavior>
+								<Representation>None</Representation>
+								<ShowTitle>false</ShowTitle>
+								<ExtendedTooltip name="ГруппаСуммаВзаиморасчетовРасширеннаяПодсказка" id="51"/>
+								<ChildItems>
+									<LabelDecoration name="ЗаголовокСуммаВзаиморасчетов" id="61">
+										<Width>15</Width>
+										<Title formatted="false">
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Сумма взаиморасчетов:</v8:content>
+											</v8:item>
+										</Title>
+										<ContextMenu name="ЗаголовокСуммаВзаиморасчетовКонтекстноеМеню" id="62"/>
+										<ExtendedTooltip name="ЗаголовокСуммаВзаиморасчетовРасширеннаяПодсказка" id="63"/>
+									</LabelDecoration>
+									<InputField name="СуммаВзаиморасчетов" id="84">
+										<TitleLocation>None</TitleLocation>
+										<Width>11</Width>
+										<ChoiceButton>false</ChoiceButton>
+										<ContextMenu name="СуммаВзаиморасчетовКонтекстноеМеню" id="85"/>
+										<ExtendedTooltip name="СуммаВзаиморасчетовРасширеннаяПодсказка" id="86"/>
+									</InputField>
+									<InputField name="ВалютаВзаиморасчетов" id="32">
+										<TitleLocation>None</TitleLocation>
+										<MarkRequiredComplete>true</MarkRequiredComplete>
+										<Width>5</Width>
+										<HorizontalStretch>false</HorizontalStretch>
+										<AutoMarkIncomplete>true</AutoMarkIncomplete>
+										<ContextMenu name="ВалютаВзаиморасчетовКонтекстноеМеню" id="33"/>
+										<ExtendedTooltip name="ВалютаВзаиморасчетовРасширеннаяПодсказка" id="34"/>
+									</InputField>
+									<LabelDecoration name="ЗаголовокЧислительВалютыВзаиморасчетов" id="111">
+										<Title formatted="false">
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>Курс:</v8:content>
+											</v8:item>
+										</Title>
+										<ContextMenu name="ЗаголовокЧислительВалютыВзаиморасчетовКонтекстноеМеню" id="112"/>
+										<ExtendedTooltip name="ЗаголовокЧислительВалютыВзаиморасчетовРасширеннаяПодсказка" id="113"/>
+									</LabelDecoration>
+									<InputField name="ЧислительВалютыВзаиморасчетов" id="13">
+										<Title>
+											<v8:item>
+												<v8:lang>ru</v8:lang>
+												<v8:content>по курсу</v8:content>
+											</v8:item>
+										</Title>
+										<TitleLocation>None</TitleLocation>
+										<Width>7</Width>
+										<DropListButton>true</DropListButton>
+										<ChoiceButton>false</ChoiceButton>
+										<ContextMenu name="ЧислительВалютыВзаиморасчетовКонтекстноеМеню" id="14"/>
+										<ExtendedTooltip name="ЧислительВалютыВзаиморасчетовРасширеннаяПодсказка" id="15"/>
+									</InputField>
+									<LabelField name="ЧислительВалютыВзаиморасчетовНадпись" id="140">
+										<TitleLocation>None</TitleLocation>
+										<Width>5</Width>
+										<HorizontalStretch>false</HorizontalStretch>
+										<ContextMenu name="ЧислительВалютыВзаиморасчетовНадписьКонтекстноеМеню" id="141"/>
+										<ExtendedTooltip name="ЧислительВалютыВзаиморасчетовНадписьРасширеннаяПодсказка" id="142"/>
+									</LabelField>
+									<InputField name="ЗнаменательВалютыВзаиморасчетов" id="137">
+										<TitleLocation>None</TitleLocation>
+										<Width>7</Width>
+										<HorizontalStretch>false</HorizontalStretch>
+										<DropListButton>true</DropListButton>
+										<ChoiceButton>false</ChoiceButton>
+										<ContextMenu name="ЗнаменательВалютыВзаиморасчетовКонтекстноеМеню" id="138"/>
+										<ExtendedTooltip name="ЗнаменательВалютыВзаиморасчетовРасширеннаяПодсказка" id="139"/>
+									</InputField>
+									<LabelField name="ЗнаменательВалютыВзаиморасчетовНадпись" id="131">
+										<TitleLocation>None</TitleLocation>
+										<Width>3</Width>
+										<HorizontalStretch>false</HorizontalStretch>
+										<ContextMenu name="ЗнаменательВалютыВзаиморасчетовНадписьКонтекстноеМеню" id="132"/>
+										<ExtendedTooltip name="ЗнаменательВалютыВзаиморасчетовНадписьРасширеннаяПодсказка" id="133"/>
+									</LabelField>
+								</ChildItems>
+							</UsualGroup>
+							<LabelField name="ВариантКурсаДоговора" id="160">
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Курс</v8:content>
+									</v8:item>
+								</Title>
+								<ContextMenu name="ВариантКурсаДоговораКонтекстноеМеню" id="161"/>
+								<ExtendedTooltip name="ВариантКурсаДоговораРасширеннаяПодсказка" id="162"/>
+							</LabelField>
+							<UsualGroup name="ГруппаДатаКурсаВалютыДокумента" id="152">
+								<Visible>false</Visible>
+								<Title>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Группа дата курса валюты документа</v8:content>
+									</v8:item>
+								</Title>
+								<Group>HorizontalIfPossible</Group>
+								<Behavior>Usual</Behavior>
+								<Representation>None</Representation>
+								<ShowTitle>false</ShowTitle>
+								<ExtendedTooltip name="ГруппаДатаКурсаВалютыДокументаРасширеннаяПодсказка" id="153"/>
+								<ChildItems>
+									<CheckBoxField name="ОтразитьПоКурсуНаДату" id="154">
+										<TitleLocation>Right</TitleLocation>
+										<ContextMenu name="ОтразитьПоКурсуНаДатуКонтекстноеМеню" id="155"/>
+										<ExtendedTooltip name="ОтразитьПоКурсуНаДатуРасширеннаяПодсказка" id="156"/>
+									</CheckBoxField>
+									<InputField name="ДатаКурсаВалютыДокумента" id="149">
+										<TitleLocation>None</TitleLocation>
+										<ContextMenu name="ДатаКурсаВалютыДокументаКонтекстноеМеню" id="150"/>
+										<ExtendedTooltip name="ДатаКурсаВалютыДокументаРасширеннаяПодсказка" id="151"/>
+									</InputField>
+								</ChildItems>
+							</UsualGroup>
+						</ChildItems>
+					</UsualGroup>
+				</ChildItems>
+			</UsualGroup>
+		</ChildItems>
+		<Attributes/>
+	</BaseForm>
+</Form>

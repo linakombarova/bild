@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Document uuid="7c84e439-de14-4962-b427-e5bc00c88160">
+		<InternalInfo>
+			<xr:GeneratedType name="DocumentObject.ПередачаТоваровХранителю" category="Object">
+				<xr:TypeId>7a742511-984a-4b2a-a5ff-1ce57cfc9156</xr:TypeId>
+				<xr:ValueId>90c8697e-7dc4-4562-9fff-c7cab2d1bacc</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentRef.ПередачаТоваровХранителю" category="Ref">
+				<xr:TypeId>f64e9fda-c01e-4b52-8b0b-b72dfa518fbc</xr:TypeId>
+				<xr:ValueId>014de07e-d15c-4891-811b-00b47c81ea63</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentSelection.ПередачаТоваровХранителю" category="Selection">
+				<xr:TypeId>3615703f-1733-40eb-9644-1b1171f69324</xr:TypeId>
+				<xr:ValueId>cbeab414-c9aa-478a-8adb-ef9dbaea7a6e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentList.ПередачаТоваровХранителю" category="List">
+				<xr:TypeId>0f17eb30-4979-4202-adec-2c51e2f651e4</xr:TypeId>
+				<xr:ValueId>75cf5b88-5ce8-4b0f-a520-277c86c0ef7e</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DocumentManager.ПередачаТоваровХранителю" category="Manager">
+				<xr:TypeId>7421ae9e-adec-43b8-b687-96863cb9aa6c</xr:TypeId>
+				<xr:ValueId>07a0f43a-7cef-455a-97aa-570bd8e21a9a</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ПередачаТоваровХранителю</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>c7c0ead6-40db-47cd-85f3-e065d7c82f48</ExtendedConfigurationObject>
+			<RegisterRecords/>
+		</Properties>
+		<ChildObjects>
+			<Form>ФормаДокумента</Form>
+		</ChildObjects>
+	</Document>
+</MetaDataObject>

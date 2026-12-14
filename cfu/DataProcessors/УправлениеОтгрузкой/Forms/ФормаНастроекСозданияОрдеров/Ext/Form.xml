@@ -1,0 +1,319 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Оформление расходных ордеров</v8:content>
+		</v8:item>
+	</Title>
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
+	<AutoTitle>false</AutoTitle>
+	<Group>Vertical</Group>
+	<Customizable>false</Customizable>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<ChildItems>
+		<UsualGroup name="СтраницаРасходныеОрдера" id="73">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страница расходные ордера</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="СтраницаРасходныеОрдераРасширеннаяПодсказка" id="74"/>
+			<ChildItems>
+				<Table name="ОформленныеРасходныеОрдера" id="75">
+					<Representation>List</Representation>
+					<ReadOnly>true</ReadOnly>
+					<RowSelectionMode>Cell</RowSelectionMode>
+					<HorizontalLinesBWA>false</HorizontalLinesBWA>
+					<VerticalLinesBWA>false</VerticalLinesBWA>
+					<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
+					<AutoInsertNewRow>true</AutoInsertNewRow>
+					<EnableStartDrag>true</EnableStartDrag>
+					<EnableDrag>true</EnableDrag>
+					<FileDragMode>AsFile</FileDragMode>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Оформленные расходные ордера</v8:content>
+						</v8:item>
+					</Title>
+					<RowFilter xsi:nil="true"/>
+					<ContextMenu name="ОформленныеРасходныеОрдераКонтекстноеМеню" id="76"/>
+					<AutoCommandBar name="ОформленныеРасходныеОрдераКоманднаяПанель" id="77">
+						<ChildItems>
+							<Button name="ОформленныеРасходныеОрдераРедактировать" id="109">
+								<Type>CommandBarButton</Type>
+								<CommandName>0</CommandName>
+								<ExtendedTooltip name="ОформленныеРасходныеОрдераРедактироватьРасширеннаяПодсказка" id="110"/>
+							</Button>
+						</ChildItems>
+					</AutoCommandBar>
+					<ExtendedTooltip name="ОформленныеРасходныеОрдераРасширеннаяПодсказка" id="78"/>
+					<SearchStringAddition name="ОформленныеРасходныеОрдераСтрокаПоиска" id="79">
+						<AdditionSource>
+							<Item>ОформленныеРасходныеОрдера</Item>
+							<Type>SearchStringRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="ОформленныеРасходныеОрдераСтрокаПоискаКонтекстноеМеню" id="80"/>
+						<ExtendedTooltip name="ОформленныеРасходныеОрдераСтрокаПоискаРасширеннаяПодсказка" id="81"/>
+					</SearchStringAddition>
+					<ViewStatusAddition name="ОформленныеРасходныеОрдераСостояниеПросмотра" id="82">
+						<AdditionSource>
+							<Item>ОформленныеРасходныеОрдера</Item>
+							<Type>ViewStatusRepresentation</Type>
+						</AdditionSource>
+						<HorizontalLocation>Left</HorizontalLocation>
+						<ContextMenu name="ОформленныеРасходныеОрдераСостояниеПросмотраКонтекстноеМеню" id="83"/>
+						<ExtendedTooltip name="ОформленныеРасходныеОрдераСостояниеПросмотраРасширеннаяПодсказка" id="84"/>
+					</ViewStatusAddition>
+					<SearchControlAddition name="ОформленныеРасходныеОрдераУправлениеПоиском" id="85">
+						<AdditionSource>
+							<Item>ОформленныеРасходныеОрдера</Item>
+							<Type>SearchControl</Type>
+						</AdditionSource>
+						<ContextMenu name="ОформленныеРасходныеОрдераУправлениеПоискомКонтекстноеМеню" id="86"/>
+						<ExtendedTooltip name="ОформленныеРасходныеОрдераУправлениеПоискомРасширеннаяПодсказка" id="87"/>
+					</SearchControlAddition>
+					<ChildItems>
+						<InputField name="РасходныеОрдер" id="88">
+							<Visible>false</Visible>
+							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
+							<ContextMenu name="РасходныеОрдерКонтекстноеМеню" id="89"/>
+							<ExtendedTooltip name="РасходныеОрдерРасширеннаяПодсказка" id="90"/>
+						</InputField>
+						<InputField name="Номер" id="94">
+							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
+							<ContextMenu name="НомерКонтекстноеМеню" id="95"/>
+							<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="96"/>
+						</InputField>
+						<InputField name="ДатаОтгрузки" id="97">
+							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
+							<ContextMenu name="ДатаОтгрузкиКонтекстноеМеню" id="98"/>
+							<ExtendedTooltip name="ДатаОтгрузкиРасширеннаяПодсказка" id="99"/>
+						</InputField>
+						<InputField name="Склад" id="100">
+							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
+							<ContextMenu name="СкладКонтекстноеМеню" id="101"/>
+							<ExtendedTooltip name="СкладРасширеннаяПодсказка" id="102"/>
+						</InputField>
+						<InputField name="Помещение" id="103">
+							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
+							<ContextMenu name="ПомещениеКонтекстноеМеню" id="104"/>
+							<ExtendedTooltip name="ПомещениеРасширеннаяПодсказка" id="105"/>
+						</InputField>
+						<InputField name="Получатель" id="91">
+							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
+							<ContextMenu name="ПолучательКонтекстноеМеню" id="92"/>
+							<ExtendedTooltip name="ПолучательРасширеннаяПодсказка" id="93"/>
+						</InputField>
+						<InputField name="Действие" id="106">
+							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
+							<ContextMenu name="ДействиеКонтекстноеМеню" id="107"/>
+							<ExtendedTooltip name="ДействиеРасширеннаяПодсказка" id="108"/>
+						</InputField>
+					</ChildItems>
+				</Table>
+			</ChildItems>
+		</UsualGroup>
+		<CommandBar name="КоманднаяПанельФормы" id="37">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Командная панель формы</v8:content>
+				</v8:item>
+			</Title>
+			<HorizontalLocation>Right</HorizontalLocation>
+			<ExtendedTooltip name="КоманднаяПанельФормыРасширеннаяПодсказка" id="43"/>
+			<ChildItems>
+				<Button name="Закрыть" id="21">
+					<Type>CommandBarButton</Type>
+					<DefaultButton>true</DefaultButton>
+					<SkipOnInput>false</SkipOnInput>
+					<CommandName>0</CommandName>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Закрыть</v8:content>
+						</v8:item>
+					</Title>
+					<ButtonImportance>Main</ButtonImportance>
+					<ExtendedTooltip name="ЗакрытьРасширеннаяПодсказка" id="44"/>
+				</Button>
+			</ChildItems>
+		</CommandBar>
+	</ChildItems>
+	<Attributes/>
+	<BaseForm version="2.21">
+		<Title>
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Оформление расходных ордеров</v8:content>
+			</v8:item>
+		</Title>
+		<WindowOpeningMode>LockOwner</WindowOpeningMode>
+		<AutoTitle>false</AutoTitle>
+		<Group>Vertical</Group>
+		<Customizable>false</Customizable>
+		<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+			<Autofill>false</Autofill>
+		</AutoCommandBar>
+		<ChildItems>
+			<UsualGroup name="СтраницаРасходныеОрдера" id="73">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Страница расходные ордера</v8:content>
+					</v8:item>
+				</Title>
+				<Group>Vertical</Group>
+				<Behavior>Usual</Behavior>
+				<Representation>None</Representation>
+				<ShowTitle>false</ShowTitle>
+				<ExtendedTooltip name="СтраницаРасходныеОрдераРасширеннаяПодсказка" id="74"/>
+				<ChildItems>
+					<Table name="ОформленныеРасходныеОрдера" id="75">
+						<Representation>List</Representation>
+						<ReadOnly>true</ReadOnly>
+						<RowSelectionMode>Cell</RowSelectionMode>
+						<HorizontalLinesBWA>false</HorizontalLinesBWA>
+						<VerticalLinesBWA>false</VerticalLinesBWA>
+						<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
+						<AutoInsertNewRow>true</AutoInsertNewRow>
+						<EnableStartDrag>true</EnableStartDrag>
+						<EnableDrag>true</EnableDrag>
+						<FileDragMode>AsFile</FileDragMode>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Оформленные расходные ордера</v8:content>
+							</v8:item>
+						</Title>
+						<RowFilter xsi:nil="true"/>
+						<ContextMenu name="ОформленныеРасходныеОрдераКонтекстноеМеню" id="76"/>
+						<AutoCommandBar name="ОформленныеРасходныеОрдераКоманднаяПанель" id="77">
+							<ChildItems>
+								<Button name="ОформленныеРасходныеОрдераРедактировать" id="109">
+									<Type>CommandBarButton</Type>
+									<CommandName>0</CommandName>
+									<ExtendedTooltip name="ОформленныеРасходныеОрдераРедактироватьРасширеннаяПодсказка" id="110"/>
+								</Button>
+							</ChildItems>
+						</AutoCommandBar>
+						<ExtendedTooltip name="ОформленныеРасходныеОрдераРасширеннаяПодсказка" id="78"/>
+						<SearchStringAddition name="ОформленныеРасходныеОрдераСтрокаПоиска" id="79">
+							<AdditionSource>
+								<Item>ОформленныеРасходныеОрдера</Item>
+								<Type>SearchStringRepresentation</Type>
+							</AdditionSource>
+							<ContextMenu name="ОформленныеРасходныеОрдераСтрокаПоискаКонтекстноеМеню" id="80"/>
+							<ExtendedTooltip name="ОформленныеРасходныеОрдераСтрокаПоискаРасширеннаяПодсказка" id="81"/>
+						</SearchStringAddition>
+						<ViewStatusAddition name="ОформленныеРасходныеОрдераСостояниеПросмотра" id="82">
+							<AdditionSource>
+								<Item>ОформленныеРасходныеОрдера</Item>
+								<Type>ViewStatusRepresentation</Type>
+							</AdditionSource>
+							<HorizontalLocation>Left</HorizontalLocation>
+							<ContextMenu name="ОформленныеРасходныеОрдераСостояниеПросмотраКонтекстноеМеню" id="83"/>
+							<ExtendedTooltip name="ОформленныеРасходныеОрдераСостояниеПросмотраРасширеннаяПодсказка" id="84"/>
+						</ViewStatusAddition>
+						<SearchControlAddition name="ОформленныеРасходныеОрдераУправлениеПоиском" id="85">
+							<AdditionSource>
+								<Item>ОформленныеРасходныеОрдера</Item>
+								<Type>SearchControl</Type>
+							</AdditionSource>
+							<ContextMenu name="ОформленныеРасходныеОрдераУправлениеПоискомКонтекстноеМеню" id="86"/>
+							<ExtendedTooltip name="ОформленныеРасходныеОрдераУправлениеПоискомРасширеннаяПодсказка" id="87"/>
+						</SearchControlAddition>
+						<ChildItems>
+							<InputField name="РасходныеОрдер" id="88">
+								<Visible>false</Visible>
+								<EditMode>EnterOnInput</EditMode>
+								<AutoEditMode>true</AutoEditMode>
+								<ContextMenu name="РасходныеОрдерКонтекстноеМеню" id="89"/>
+								<ExtendedTooltip name="РасходныеОрдерРасширеннаяПодсказка" id="90"/>
+							</InputField>
+							<InputField name="Номер" id="94">
+								<EditMode>EnterOnInput</EditMode>
+								<AutoEditMode>true</AutoEditMode>
+								<ContextMenu name="НомерКонтекстноеМеню" id="95"/>
+								<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="96"/>
+							</InputField>
+							<InputField name="ДатаОтгрузки" id="97">
+								<EditMode>EnterOnInput</EditMode>
+								<AutoEditMode>true</AutoEditMode>
+								<ContextMenu name="ДатаОтгрузкиКонтекстноеМеню" id="98"/>
+								<ExtendedTooltip name="ДатаОтгрузкиРасширеннаяПодсказка" id="99"/>
+							</InputField>
+							<InputField name="Склад" id="100">
+								<EditMode>EnterOnInput</EditMode>
+								<AutoEditMode>true</AutoEditMode>
+								<ContextMenu name="СкладКонтекстноеМеню" id="101"/>
+								<ExtendedTooltip name="СкладРасширеннаяПодсказка" id="102"/>
+							</InputField>
+							<InputField name="Помещение" id="103">
+								<EditMode>EnterOnInput</EditMode>
+								<AutoEditMode>true</AutoEditMode>
+								<ContextMenu name="ПомещениеКонтекстноеМеню" id="104"/>
+								<ExtendedTooltip name="ПомещениеРасширеннаяПодсказка" id="105"/>
+							</InputField>
+							<InputField name="Получатель" id="91">
+								<EditMode>EnterOnInput</EditMode>
+								<AutoEditMode>true</AutoEditMode>
+								<ContextMenu name="ПолучательКонтекстноеМеню" id="92"/>
+								<ExtendedTooltip name="ПолучательРасширеннаяПодсказка" id="93"/>
+							</InputField>
+							<InputField name="Действие" id="106">
+								<EditMode>EnterOnInput</EditMode>
+								<AutoEditMode>true</AutoEditMode>
+								<ContextMenu name="ДействиеКонтекстноеМеню" id="107"/>
+								<ExtendedTooltip name="ДействиеРасширеннаяПодсказка" id="108"/>
+							</InputField>
+						</ChildItems>
+					</Table>
+				</ChildItems>
+			</UsualGroup>
+			<CommandBar name="КоманднаяПанельФормы" id="37">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Командная панель формы</v8:content>
+					</v8:item>
+				</Title>
+				<HorizontalLocation>Right</HorizontalLocation>
+				<ExtendedTooltip name="КоманднаяПанельФормыРасширеннаяПодсказка" id="43"/>
+				<ChildItems>
+					<Button name="Закрыть" id="21">
+						<Type>CommandBarButton</Type>
+						<DefaultButton>true</DefaultButton>
+						<SkipOnInput>false</SkipOnInput>
+						<CommandName>0</CommandName>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Закрыть</v8:content>
+							</v8:item>
+						</Title>
+						<ButtonImportance>Main</ButtonImportance>
+						<ExtendedTooltip name="ЗакрытьРасширеннаяПодсказка" id="44"/>
+					</Button>
+				</ChildItems>
+			</CommandBar>
+		</ChildItems>
+		<Attributes/>
+	</BaseForm>
+</Form>
