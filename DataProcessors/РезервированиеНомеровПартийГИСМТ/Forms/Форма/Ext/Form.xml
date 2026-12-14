@@ -1,0 +1,389 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>DontBlock</WindowOpeningMode>
+	<Group>Vertical</Group>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ЗарезервироватьИЗакрыть" id="354">
+				<Type>CommandBarButton</Type>
+				<DefaultButton>true</DefaultButton>
+				<CommandName>Form.Command.ЗарезервироватьИЗакрыть</CommandName>
+				<ButtonImportance>Main</ButtonImportance>
+				<ExtendedTooltip name="ЗарезервироватьИЗакрытьРасширеннаяПодсказка" id="355"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="ChoiceProcessing">ОбработкаВыбора</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="ExternalEvent">ВнешнееСобытие</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="OnClose">ПриЗакрытии</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Организация" id="1">
+			<DataPath>Объект.Организация</DataPath>
+			<TypeDomainEnabled>false</TypeDomainEnabled>
+			<ContextMenu name="ОрганизацияКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="ТоварнаяГруппа" id="141">
+			<DataPath>Объект.ТоварнаяГруппа</DataPath>
+			<TypeDomainEnabled>false</TypeDomainEnabled>
+			<ContextMenu name="ТоварнаяГруппаКонтекстноеМеню" id="142"/>
+			<ExtendedTooltip name="ТоварнаяГруппаРасширеннаяПодсказка" id="143"/>
+			<Events>
+				<Event name="OnChange">ТоварнаяГруппаПриИзменении</Event>
+				<Event name="ChoiceProcessing">ТоварнаяГруппаОбработкаВыбора</Event>
+			</Events>
+		</InputField>
+		<Table name="Товары" id="194">
+			<Representation>List</Representation>
+			<RowSelectionMode>Cell</RowSelectionMode>
+			<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>Объект.Товары</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ТоварыКонтекстноеМеню" id="196"/>
+			<AutoCommandBar name="ТоварыКоманднаяПанель" id="195">
+				<ChildItems>
+					<Button name="ТоварыПоискПоШтрихкоду" id="358">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.ПоискПоШтрихкоду</CommandName>
+						<ExtendedTooltip name="ТоварыПоискПоШтрихкодуРасширеннаяПодсказка" id="359"/>
+					</Button>
+					<Button name="ТоварыДобавить" id="360">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.Товары.StandardCommand.Add</CommandName>
+						<ExtendedTooltip name="ТоварыДобавитьРасширеннаяПодсказка" id="361"/>
+					</Button>
+					<Popup name="ТоварыГруппаПодменюЗаполнить" id="242">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Заполнить</v8:content>
+							</v8:item>
+						</Title>
+						<ExtendedTooltip name="ТоварыГруппаПодменюЗаполнитьРасширеннаяПодсказка" id="243"/>
+						<ChildItems>
+							<Button name="ТоварыОткрытьПодбор" id="244">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.ОткрытьПодбор</CommandName>
+								<ExtendedTooltip name="ТоварыОткрытьПодборРасширеннаяПодсказка" id="245"/>
+							</Button>
+							<Button name="ЗаполнитьДоступныеGTIN" id="246">
+								<Type>CommandBarButton</Type>
+								<CommandName>Form.Command.ЗаполнитьДоступныеGTIN</CommandName>
+								<ExtendedTooltip name="ЗаполнитьДоступныеGTINРасширеннаяПодсказка" id="247"/>
+							</Button>
+						</ChildItems>
+					</Popup>
+					<Button name="ТоварыИзменитьФорму" id="350">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.StandardCommand.CustomizeForm</CommandName>
+						<ExtendedTooltip name="ТоварыИзменитьФормуРасширеннаяПодсказка" id="351"/>
+					</Button>
+					<Button name="ТоварыПереместитьВверх" id="362">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.Товары.StandardCommand.MoveUp</CommandName>
+						<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+						<ExtendedTooltip name="ТоварыПереместитьВверхРасширеннаяПодсказка" id="363"/>
+					</Button>
+					<Button name="ТоварыПереместитьВниз" id="364">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.Товары.StandardCommand.MoveDown</CommandName>
+						<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+						<ExtendedTooltip name="ТоварыПереместитьВнизРасширеннаяПодсказка" id="365"/>
+					</Button>
+				</ChildItems>
+			</AutoCommandBar>
+			<ExtendedTooltip name="ТоварыРасширеннаяПодсказка" id="197"/>
+			<SearchStringAddition name="ТоварыСтрокаПоиска" id="198">
+				<AdditionSource>
+					<Item>Товары</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТоварыСтрокаПоискаКонтекстноеМеню" id="199"/>
+				<ExtendedTooltip name="ТоварыСтрокаПоискаРасширеннаяПодсказка" id="200"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ТоварыСостояниеПросмотра" id="204">
+				<AdditionSource>
+					<Item>Товары</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТоварыСостояниеПросмотраКонтекстноеМеню" id="205"/>
+				<ExtendedTooltip name="ТоварыСостояниеПросмотраРасширеннаяПодсказка" id="206"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ТоварыУправлениеПоиском" id="201">
+				<AdditionSource>
+					<Item>Товары</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ТоварыУправлениеПоискомКонтекстноеМеню" id="202"/>
+				<ExtendedTooltip name="ТоварыУправлениеПоискомРасширеннаяПодсказка" id="203"/>
+			</SearchControlAddition>
+			<Events>
+				<Event name="OnStartEdit">ТоварыПриНачалеРедактирования</Event>
+			</Events>
+			<ChildItems>
+				<InputField name="ТоварыНомерСтроки" id="207">
+					<DataPath>Объект.Товары.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
+					<ContextMenu name="ТоварыНомерСтрокиКонтекстноеМеню" id="208"/>
+					<ExtendedTooltip name="ТоварыНомерСтрокиРасширеннаяПодсказка" id="209"/>
+				</InputField>
+				<InputField name="ТоварыНоменклатура" id="210">
+					<DataPath>Объект.Товары.Номенклатура</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
+					<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
+					<ContextMenu name="ТоварыНоменклатураКонтекстноеМеню" id="211"/>
+					<ExtendedTooltip name="ТоварыНоменклатураРасширеннаяПодсказка" id="212"/>
+					<Events>
+						<Event name="OnChange">ТоварыНоменклатураПриИзменении</Event>
+						<Event name="StartChoice">ТоварыНоменклатураНачалоВыбора</Event>
+					</Events>
+				</InputField>
+				<InputField name="ТоварыХарактеристика" id="213">
+					<DataPath>Объект.Товары.Характеристика</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
+					<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
+					<ContextMenu name="ТоварыХарактеристикаКонтекстноеМеню" id="214"/>
+					<ExtendedTooltip name="ТоварыХарактеристикаРасширеннаяПодсказка" id="215"/>
+					<Events>
+						<Event name="OnChange">ТоварыХарактеристикаПриИзменении</Event>
+						<Event name="StartChoice">ТоварыХарактеристикаНачалоВыбора</Event>
+					</Events>
+				</InputField>
+				<InputField name="ТоварыСерия" id="219">
+					<DataPath>Объект.Товары.Серия</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
+					<ChoiceHistoryOnInput>DontUse</ChoiceHistoryOnInput>
+					<ContextMenu name="ТоварыСерияКонтекстноеМеню" id="220"/>
+					<ExtendedTooltip name="ТоварыСерияРасширеннаяПодсказка" id="221"/>
+					<Events>
+						<Event name="OnChange">ТоварыСерияПриИзменении</Event>
+						<Event name="StartChoice">ТоварыСерияНачалоВыбора</Event>
+					</Events>
+				</InputField>
+				<InputField name="ТоварыВидУпаковки" id="231">
+					<DataPath>Объект.Товары.ВидУпаковки</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
+					<ListChoiceMode>true</ListChoiceMode>
+					<ContextMenu name="ТоварыВидУпаковкиКонтекстноеМеню" id="232"/>
+					<ExtendedTooltip name="ТоварыВидУпаковкиРасширеннаяПодсказка" id="233"/>
+					<Events>
+						<Event name="OnChange">ТоварыВидУпаковкиПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ТоварыGTIN" id="228">
+					<DataPath>Объект.Товары.GTIN</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
+					<ListChoiceMode>true</ListChoiceMode>
+					<ContextMenu name="ТоварыGTINКонтекстноеМеню" id="229"/>
+					<ExtendedTooltip name="ТоварыGTINРасширеннаяПодсказка" id="230"/>
+					<Events>
+						<Event name="StartChoice">ТоварыGTINНачалоВыбора</Event>
+					</Events>
+				</InputField>
+				<InputField name="ТоварыДатаПроизводства" id="225">
+					<DataPath>Объект.Товары.ДатаПроизводства</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
+					<ContextMenu name="ТоварыДатаПроизводстваКонтекстноеМеню" id="226"/>
+					<ExtendedTooltip name="ТоварыДатаПроизводстваРасширеннаяПодсказка" id="227"/>
+				</InputField>
+				<InputField name="ТоварыВнутреннийНомерПартии" id="222">
+					<DataPath>Объект.Товары.ВнутреннийНомерПартии</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
+					<ContextMenu name="ТоварыВнутреннийНомерПартииКонтекстноеМеню" id="223"/>
+					<ExtendedTooltip name="ТоварыВнутреннийНомерПартииРасширеннаяПодсказка" id="224"/>
+				</InputField>
+				<InputField name="ТоварыКоличествоНомеровПартий" id="216">
+					<DataPath>Объект.Товары.КоличествоНомеровПартий</DataPath>
+					<UserVisible>
+						<xr:Common>false</xr:Common>
+					</UserVisible>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
+					<ContextMenu name="ТоварыКоличествоНомеровПартийКонтекстноеМеню" id="217"/>
+					<ExtendedTooltip name="ТоварыКоличествоНомеровПартийРасширеннаяПодсказка" id="218"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="ПараметрыУказанияСерий" id="22">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Параметры указания серий</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="Объект" id="25">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Объект</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.РезервированиеНомеровПартийГИСМТ</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ИспользоватьПодключаемоеОборудование" id="34">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать подключаемое оборудование</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="КодМаркировкиДляУточнения" id="35">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Код маркировки для уточнения</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="КэшМаркируемойПродукции" id="36">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Кэш маркируемой продукции</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПоддерживаемыеТипыПодключаемогоОборудования" id="37">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поддерживаемые типы подключаемого оборудования</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПодключаемоеОборудованиеБПО" id="38">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подключаемое оборудование БПО</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="РедактироватьТовары" id="39">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Редактировать товары</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ЗарезервироватьИЗакрыть" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Зарезервировать и закрыть</v8:content>
+				</v8:item>
+			</Title>
+			<Picture>
+				<xr:Ref>StdPicture.Print</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ЗарезервироватьИЗакрыть</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+		<Command name="ОткрытьПодбор" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть подбор</v8:content>
+				</v8:item>
+			</Title>
+			<Picture>
+				<xr:Ref>CommonPicture.ПодобратьТовары</xr:Ref>
+				<xr:LoadTransparent>false</xr:LoadTransparent>
+			</Picture>
+			<Action>ОткрытьПодбор</Action>
+		</Command>
+		<Command name="ЗаполнитьДоступныеGTIN" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Доступные GTIN</v8:content>
+				</v8:item>
+			</Title>
+			<Picture>
+				<xr:Ref>CommonPicture.Штрихкод</xr:Ref>
+				<xr:LoadTransparent>false</xr:LoadTransparent>
+			</Picture>
+			<Action>ЗаполнитьДоступныеGTIN</Action>
+		</Command>
+		<Command name="ПоискПоШтрихкоду" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поиск по штрихкоду</v8:content>
+				</v8:item>
+			</Title>
+			<Picture>
+				<xr:Ref>CommonPicture.НовыйПоШтрихкоду</xr:Ref>
+				<xr:LoadTransparent>false</xr:LoadTransparent>
+			</Picture>
+			<Action>ПоискПоШтрихкоду</Action>
+		</Command>
+	</Commands>
+	<Parameters>
+		<Parameter name="ВидПродукции">
+			<Type>
+				<v8:Type>cfg:CatalogRef.ВидыПродукцииИС</v8:Type>
+				<v8:Type>cfg:CatalogRef.КлючиВидовПродукцииИС</v8:Type>
+				<v8:Type>cfg:CatalogRef.ТоварныеГруппыГИСМТ</v8:Type>
+			</Type>
+		</Parameter>
+		<Parameter name="Товары">
+			<Type/>
+		</Parameter>
+		<Parameter name="Организация">
+			<Type/>
+		</Parameter>
+		<Parameter name="РедактироватьТовары">
+			<Type/>
+		</Parameter>
+	</Parameters>
+</Form>
